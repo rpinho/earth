@@ -48,47 +48,147 @@ def quantize_pal256_and_check(src_png, dst_png):
     return png_b, jpg_b, ratio
 
 
-def draw_cargo_ship_blueprint(ax, x_center, y_waterline, scale_x=1.0, scale_y=1.0):
-    """Draw a sleek to-scale cargo ship silhouette (18 m bridge above waterline, 21.5 m mast).
-    Vertically true-to-scale in meters on the y-axis."""
+def draw_container_ship_blueprint(ax, y_keel):
+    """Draw a crisp, to-scale side-profile container ship architectural silhouette
+    spanning t = 21..49 s, sitting cleanly on y_keel (-10.72 m trough baseline).
+    Vertically true-to-scale in meters on the y-axis:
+      - Keel: y_keel (-10.72 m)
+      - Main deck: -3.50 m
+      - 4 stacked shipping-container bays: -3.50 m to +3.00 m
+      - Aft bridge roof: y_keel + 18.0 m (+7.28 m)
+      - Radar mast tip: y_keel + 21.5 m (+10.78 m)
+    Bow faces left into the oncoming rogue wave; aft bridge/mast sit clear on the right."""
+    y_deck = -3.50
+    y_wl = -7.20
+    y_cont_top = 3.00
+    y_bridge_top = y_keel + 18.0   # +7.28 m (18.0 m above keel)
+    y_mast_top = y_keel + 21.5     # +10.78 m (21.5 m above keel)
+
+    # 1. Hull: bulbous bow + sweeping flared bow sheer + flat long deck + transom stern
     hull = np.array([
-        [-4.2, -1.5],
-        [3.6, -1.5],
-        [4.5, 5.2],
-        [4.8, 7.0],
-        [3.2, 6.2],
-        [-3.8, 6.2],
-        [-4.5, 5.4],
+        [22.4, y_keel],
+        [46.8, y_keel],
+        [47.2, y_keel + 1.0],
+        [47.2, y_keel + 2.5],
+        [48.4, y_wl],
+        [49.0, -5.2],
+        [49.0, y_deck],
+        [24.4, y_deck],
+        [23.8, -2.5],
+        [21.4, -1.7],
+        [20.6, -1.3],
+        [21.5, -3.4],
+        [22.3, -5.6],
+        [22.7, y_wl],
+        [22.4, -8.2],
+        [21.4, -8.4],
+        [20.9, -9.1],
+        [21.1, -9.9],
+        [21.8, -10.5],
     ])
-    c1 = np.array([[-1.6, 6.2], [2.8, 6.2], [2.8, 11.4], [-1.6, 11.4]])
-    bridge = np.array([
-        [-3.6, 6.2],
-        [-1.8, 6.2],
-        [-1.8, 15.8],
-        [-1.5, 16.5],
-        [-1.5, 18.0],
-        [-3.4, 18.0],
-        [-3.6, 15.8],
+    ax.add_patch(Polygon(hull, closed=True, facecolor="#1B426C", edgecolor="none",
+                         alpha=0.72, zorder=5))
+    ax.plot(np.append(hull[:, 0], hull[0, 0]), np.append(hull[:, 1], hull[0, 1]),
+            color="#E0F2FE", linewidth=1.55, alpha=0.96, zorder=6)
+
+    # Waterline mark along the hull
+    ax.plot([22.7, 48.4], [y_wl, y_wl], color="#7DD3FC", linewidth=1.1,
+            linestyle="--", alpha=0.82, zorder=6)
+    # Forecastle deck sheer line & bow breakwater detail
+    ax.plot([21.3, 24.4], [-2.55, -2.55], color="#BAE6FD", linewidth=0.75, alpha=0.55, zorder=6)
+    ax.plot([24.4, 49.0], [y_deck, y_deck], color="#E0F2FE", linewidth=1.3, alpha=0.90, zorder=6)
+
+    # 2. Four distinct stacked shipping-container bays (-3.5 m to +3.0 m)
+    bays = [
+        (24.85, 28.25),
+        (28.70, 32.10),
+        (32.55, 35.95),
+        (36.40, 39.80),
+    ]
+    tiers = np.linspace(y_deck, y_cont_top, 4)  # 3 tiers of stacked containers
+    shades = ["#214B78", "#2B5E91", "#1D426A", "#30689E"]
+    for b_idx, (x0, x1) in enumerate(bays):
+        xm = 0.5 * (x0 + x1)
+        for t_idx in range(3):
+            y0, y1 = tiers[t_idx], tiers[t_idx + 1]
+            for c_idx, (cx0, cx1) in enumerate([(x0, xm), (xm, x1)]):
+                fc = shades[(b_idx + t_idx + c_idx) % len(shades)]
+                ax.add_patch(Rectangle((cx0, y0), cx1 - cx0, y1 - y0,
+                                       facecolor=fc, edgecolor="#BAE6FD",
+                                       linewidth=0.75, alpha=0.76, zorder=5))
+        # Crisp outer bay outline
+        ax.add_patch(Rectangle((x0, y_deck), x1 - x0, y_cont_top - y_deck,
+                               facecolor="none", edgecolor="#E0F2FE",
+                               linewidth=1.35, alpha=0.95, zorder=6))
+
+    # 3. Aft superstructure & navigation bridge (rises from main deck to y_keel + 18.0 m)
+    # Lower accommodation block (-3.5 m to +3.0 m)
+    acc_lower = Rectangle((40.5, y_deck), 4.7, y_cont_top - y_deck,
+                          facecolor="#255380", edgecolor="#E0F2FE",
+                          linewidth=1.35, alpha=0.80, zorder=5)
+    ax.add_patch(acc_lower)
+    for y_sub in [-1.33, 0.83]:
+        ax.plot([40.5, 45.2], [y_sub, y_sub], color="#BAE6FD", linewidth=0.75, alpha=0.65, zorder=6)
+        for wx in [41.2, 42.1, 43.0, 43.9]:
+            ax.add_patch(Rectangle((wx, y_sub - 0.65), 0.45, 0.35,
+                                   facecolor="#BAE6FD", edgecolor="none", alpha=0.60, zorder=6))
+
+    # Upper bridge tower (+3.0 m to +5.75 m)
+    y_wing = 5.75
+    acc_upper = Rectangle((40.8, y_cont_top), 3.8, y_wing - y_cont_top,
+                          facecolor="#2B5E91", edgecolor="#E0F2FE",
+                          linewidth=1.35, alpha=0.84, zorder=5)
+    ax.add_patch(acc_upper)
+    ax.plot([40.8, 44.6], [4.35, 4.35], color="#BAE6FD", linewidth=0.75, alpha=0.65, zorder=6)
+    for wx in [41.3, 42.2, 43.1]:
+        ax.add_patch(Rectangle((wx, 4.80), 0.48, 0.35,
+                               facecolor="#BAE6FD", edgecolor="none", alpha=0.65, zorder=6))
+
+    # Cantilevered navigation bridge (+5.75 m to +7.28 m = 18.0 m above keel)
+    bridge_head = np.array([
+        [40.3, y_wing],
+        [44.8, y_wing],
+        [44.8, y_bridge_top],
+        [39.9, y_bridge_top],
     ])
-    mast = np.array([[-2.7, 18.0], [-2.5, 18.0], [-2.5, 21.5], [-2.7, 21.5]])
+    ax.add_patch(Polygon(bridge_head, closed=True, facecolor="#32699E", edgecolor="none",
+                         alpha=0.88, zorder=5))
+    ax.plot(np.append(bridge_head[:, 0], bridge_head[0, 0]),
+            np.append(bridge_head[:, 1], bridge_head[0, 1]),
+            color="#E0F2FE", linewidth=1.45, alpha=0.98, zorder=6)
 
-    for pts, alpha in [(hull, 0.28), (c1, 0.22), (bridge, 0.30), (mast, 0.45)]:
-        p = pts.copy()
-        p[:, 0] = x_center + p[:, 0] * scale_x
-        p[:, 1] = y_waterline + p[:, 1] * scale_y
-        poly = Polygon(p, closed=True, facecolor="#E0F2FE", edgecolor="#E0F2FE",
-                       alpha=alpha, linewidth=1.3, zorder=5)
-        ax.add_patch(poly)
-        ax.plot(np.append(p[:, 0], p[0, 0]), np.append(p[:, 1], p[0, 1]),
-                color="#E0F2FE", linewidth=1.2, alpha=0.92, zorder=6)
+    # Crisp bridge windows strip
+    ax.add_patch(Rectangle((40.25, 6.22), 4.20, 0.62,
+                           facecolor="#E0F2FE", edgecolor="#0B1F3A",
+                           linewidth=0.7, alpha=0.92, zorder=7))
+    for mx in [41.1, 41.95, 42.8, 43.65]:
+        ax.plot([mx, mx], [6.22, 6.84], color="#0B1F3A", linewidth=0.9, zorder=7)
 
-    for dx in [-0.5, 0.6, 1.7]:
-        ax.plot([x_center + dx * scale_x, x_center + dx * scale_x],
-                [y_waterline + 6.2 * scale_y, y_waterline + 11.4 * scale_y],
-                color="#BAE6FD", linewidth=0.7, alpha=0.65, zorder=6)
-    ax.plot([x_center - 1.6 * scale_x, x_center + 2.8 * scale_x],
-            [y_waterline + 8.8 * scale_y, y_waterline + 8.8 * scale_y],
-            color="#BAE6FD", linewidth=0.7, alpha=0.65, zorder=6)
+    # Aft engine-room casing supporting the funnel down to main deck
+    ax.add_patch(Rectangle((45.2, y_deck), 1.6, 1.8 - y_deck,
+                           facecolor="#1E456E", edgecolor="#E0F2FE",
+                           linewidth=1.3, alpha=0.82, zorder=5))
+    # Angled funnel (smokestack) seated solidly on the engine-room casing
+    funnel = np.array([
+        [45.1, 1.8],
+        [46.8, 1.8],
+        [47.2, 6.5],
+        [45.5, 6.5],
+    ])
+    ax.add_patch(Polygon(funnel, closed=True, facecolor="#193A5E", edgecolor="none",
+                         alpha=0.86, zorder=5))
+    ax.plot(np.append(funnel[:, 0], funnel[0, 0]), np.append(funnel[:, 1], funnel[0, 1]),
+            color="#E0F2FE", linewidth=1.35, alpha=0.95, zorder=6)
+    # Funnel casing top band
+    ax.plot([45.44, 47.14], [5.75, 5.75], color="#38BDF8", linewidth=1.4, alpha=0.90, zorder=6)
+
+    # Thin radar mast reaching +10.8 m (21.5 m above keel)
+    mast_x = 42.4
+    ax.plot([mast_x, mast_x], [y_bridge_top, y_mast_top], color="#E0F2FE", linewidth=1.7, alpha=0.96, zorder=6)
+    ax.plot([mast_x, mast_x + 0.85], [y_bridge_top + 1.5, y_bridge_top], color="#BAE6FD", linewidth=0.95, alpha=0.80, zorder=6)
+    ax.plot([mast_x - 0.85, mast_x + 0.85], [9.45, 9.45], color="#E0F2FE", linewidth=1.45, alpha=0.95, zorder=6)
+    ax.plot([mast_x - 0.45, mast_x + 0.45], [10.15, 10.15], color="#BAE6FD", linewidth=1.05, alpha=0.88, zorder=6)
+    ax.scatter([mast_x], [y_mast_top], color="#E0F2FE", s=14, zorder=7)
 
 
 def render_card1_papa_blueprint():
@@ -156,14 +256,13 @@ def render_card1_papa_blueprint():
     ax.scatter([t[foll_idx]], [foll_val], color=CORAL, s=120, edgecolor=BG, linewidth=2.0, zorder=7)
     ax.scatter([t[prec_idx]], [prec_val], color=CYAN, s=75, edgecolor=BG, linewidth=1.5, zorder=7)
 
-    # To-scale cargo ship silhouette placed cleanly in the open right quadrant
-    ship_x = 39.0
-    draw_cargo_ship_blueprint(ax, ship_x, foll_val, scale_x=1.85, scale_y=1.0)
-    ax.plot([t[foll_idx], ship_x + 9.0], [foll_val, foll_val], color=CORAL, lw=1.0, ls=":", alpha=0.75, zorder=4)
-    ax.text(ship_x, foll_val - 1.35,
-            "TO-SCALE CARGO SHIP IN TROUGH\n(18 m bridge / 21.5 m mast vs 24.13 m wave)",
-            fontsize=8.3, fontweight="bold", color="#E0F2FE", ha="center", va="top",
-            bbox=dict(boxstyle="round,pad=0.25", facecolor="#08162B", edgecolor="#3B6998", lw=0.9),
+    # To-scale container ship silhouette placed cleanly in the open right quadrant (t = 21..49 s)
+    draw_container_ship_blueprint(ax, foll_val)
+    ax.plot([t[foll_idx], 49.0], [foll_val, foll_val], color=CORAL, lw=1.0, ls=":", alpha=0.75, zorder=4)
+    ax.text(35.0, foll_val - 1.05,
+            "TO-SCALE CONTAINER SHIP\n(18 m bridge / 21.5 m mast vs. 24.13 m wave)",
+            fontsize=8.5, fontweight="bold", color="#E0F2FE", ha="center", va="top",
+            bbox=dict(boxstyle="round,pad=0.28", facecolor="#08162B", edgecolor="#3B6998", lw=0.95),
             zorder=8)
 
     # Crest annotation
@@ -265,8 +364,8 @@ def render_card1_papa_blueprint():
         fontsize=9.8, fontweight="bold", color=TEXT_MUTE, ha="right",
     )
 
-    raw_png = os.path.join(OUT_DIR, "rogue_wave_blueprint_papa_24m_v2_raw.png")
-    pal_png = os.path.join(OUT_DIR, "rogue_wave_blueprint_papa_24m_v2_pal256.png")
+    raw_png = os.path.join(OUT_DIR, "rogue_wave_blueprint_papa_24m_v3_raw.png")
+    pal_png = os.path.join(OUT_DIR, "rogue_wave_blueprint_papa_24m_v3_pal256.png")
     fig.savefig(raw_png, dpi=100, facecolor=BG)
     plt.close(fig)
     quantize_pal256_and_check(raw_png, pal_png)

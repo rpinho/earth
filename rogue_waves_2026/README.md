@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25698947.svg)](https://doi.org/10.5281/zenodo.25698947)
 
-![Ocean Station Papa 24.13 m Rogue-Wave Candidate Blueprint](assets/rogue_wave_blueprint_papa_24m_v2_pal256.png)
+![Ocean Station Papa 24.13 m Rogue-Wave Candidate Blueprint](assets/rogue_wave_blueprint_papa_24m_v3_pal256.png)
 
 **Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)) | **X:** [`@rpinho_sci`](https://x.com/rpinho_sci) | **License:** CC-BY-4.0  
 **Date:** December 27, 2026  
