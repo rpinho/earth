@@ -1,3 +1,5 @@
+> **Canonical home:** This marine study now lives canonically at **[`rpinho/ocean/rogue_waves_2026`](https://github.com/rpinho/ocean/tree/main/rogue_waves_2026)**. This frozen copy remains in `rpinho/earth` so existing commit and DOI links stay unbroken.
+
 # Six Deep-Water Extreme & Rogue-Wave Candidates in Scripps CDIP 1.28 Hz Buoy Telemetry (2022-2026)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25698947.svg)](https://doi.org/10.5281/zenodo.25698947)
