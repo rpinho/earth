@@ -10,7 +10,7 @@ All existing standalone repositories remain live at their original URLs so publi
 
 **Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)) · **X:** [`@rpinho_sci`](https://x.com/rpinho_sci) · **License:** [CC-BY-4.0](LICENSE)
 
-Sister hubs: [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [aliens](https://github.com/rpinho/aliens)
+Sister hubs: [ocean](https://github.com/rpinho/ocean) · [mh370](https://github.com/rpinho/mh370) · [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [aliens](https://github.com/rpinho/aliens)
 
 ## Indexed Earth & Ocean Studies (8 Zenodo-Protected Releases)
 
