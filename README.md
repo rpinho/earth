@@ -4,7 +4,7 @@
 
 **Open-science hub for Earth, ocean, bathymetry, methane, and climate audits.**
 
-This repository indexes seven Zenodo-archived open-science releases covering seafloor bathymetry, seabed wreck audits, NASA EMIT methane cross-matches, maritime casualty tests, eclipse river-temperature signatures, and long-horizon historical weather records.
+This repository indexes eight Zenodo-archived open-science releases covering seafloor bathymetry, deep-water rogue-wave candidates, seabed wreck audits, NASA EMIT methane cross-matches, maritime casualty tests, eclipse river-temperature signatures, and long-horizon historical weather records.
 
 All existing standalone repositories remain live at their original URLs so published links and Zenodo DOIs stay intact. Going forward, new Earth, ocean, and climate studies will be added as subfolders inside this hub.
 
@@ -12,10 +12,11 @@ All existing standalone repositories remain live at their original URLs so publi
 
 Sister hubs: [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [aliens](https://github.com/rpinho/aliens)
 
-## Indexed Earth & Ocean Studies (7 Zenodo-Protected Releases)
+## Indexed Earth & Ocean Studies (8 Zenodo-Protected Releases)
 
 | Study | Summary | Zenodo DOI | Repository |
 |---|---|---|---|
+| **Deep-Water Rogue-Wave Candidates (2022-2026)** | Six point-estimate deep-water extreme & rogue-wave candidates in raw 1.28 Hz Scripps CDIP telemetry, including a 24.13 m (79.2 ft) Ocean Station Papa wave (2022-10-18) and a 16.19 m Christmas Eve 2026 Umpqua wave. | [`10.5281/zenodo.25698947`](https://doi.org/10.5281/zenodo.25698947) | [`rogue_waves_2026/`](rogue_waves_2026/) |
 | **Antarctic Seamount Audit (v2)** | Uncataloged ~1.1 to 1.4 km seamount off West Antarctica in public bathymetry grids, with an audit of 25 candidates. | [`10.5281/zenodo.25105098`](https://doi.org/10.5281/zenodo.25105098) | [`antarctic-seamount-2026`](https://github.com/rpinho/antarctic-seamount-2026) |
 | **Bermuda Triangle Shipping Audit** | Pre-registered test of recorded US Coast Guard ship casualties per unit of shipping intensity, Bermuda Triangle vs. nearby ocean (2002-2013). Inconclusive; method gate not validated. | [`10.5281/zenodo.25134699`](https://doi.org/10.5281/zenodo.25134699) | [`bermuda-triangle-shipping-2026`](https://github.com/rpinho/bermuda-triangle-shipping-2026) |
 | **EMIT Methane vs. EPA GHGRP Cross-Match** | Pre-registered open cross-match (counts only) of NASA EMIT methane plumes sitting on US facilities that report little or no methane to EPA GHGRP. | [`10.5281/zenodo.25244657`](https://doi.org/10.5281/zenodo.25244657) | [`emit-methane-ghgrp-crossmatch-2026`](https://github.com/rpinho/emit-methane-ghgrp-crossmatch-2026) |
