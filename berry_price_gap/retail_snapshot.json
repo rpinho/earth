@@ -1,0 +1,264 @@
+{
+ "about": "Shelf prices and shop checks taken from saved web pages by analyze.py. The pages themselves are not redistributed. Each row carries the SHA-256 of its page.",
+ "license": "CC-BY-4.0 for this table. The underlying product information remains under the retailers' terms.",
+ "snapshot_date": "2026-12-27",
+ "checksum_rule": "SHA-256 of json.dumps(table, sort_keys=True) in Python. It detects accidental changes, not deliberate ones.",
+ "table_sha256": "e365e579e5b3cf7342f061777cbce141c34026a6dfd61536cdb5d65d7e5b9fc7",
+ "table": {
+  "listings": [
+   {
+    "sku": "9893",
+    "brand": "none stated",
+    "class": "fresh_cultivated_import",
+    "note": "",
+    "evidence_on_page": [
+     "Färska odlade blåbär",
+     "Ursprungsland Marocko"
+    ],
+    "pack_g": 125,
+    "price_sek": 42.95,
+    "regular_price_sek": 42.95,
+    "sek_per_kg_inc_vat": 343.6,
+    "sek_per_kg_ex_vat_6pct": 324.15,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 306.79,
+    "regular_sek_per_kg_inc_vat": 343.6,
+    "url": "https://www.mathem.se/se/products/9893-blabar-klass1/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:10Z",
+    "sha256": "65b191bd7730a6c4bcba03c9c7160e71234cfa73c21d8f204ede4c03d7f26512"
+   },
+   {
+    "sku": "15864",
+    "brand": "none stated",
+    "class": "fresh_cultivated_import",
+    "note": "Cultivation is inferred from South African origin, the page does not state it",
+    "evidence_on_page": [
+     "Ursprungsland Sydafrika"
+    ],
+    "pack_g": 300,
+    "price_sek": 96.95,
+    "regular_price_sek": 96.95,
+    "sek_per_kg_inc_vat": 323.17,
+    "sek_per_kg_ex_vat_6pct": 304.87,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 288.54,
+    "regular_sek_per_kg_inc_vat": 323.17,
+    "url": "https://www.mathem.se/se/products/15864-blabar-klass1/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "sha256": "84dc6256c33880c0e934615122ee7d30d33c51c41e2fff3f987c148b1cb19422"
+   },
+   {
+    "sku": "9173",
+    "brand": "Magnihill",
+    "class": "frozen_wild_swedish",
+    "note": "",
+    "evidence_on_page": [
+     "vilda osötade blåbär som är plockade i de norrländska skogarna"
+    ],
+    "pack_g": 500,
+    "price_sek": 82.95,
+    "regular_price_sek": 82.95,
+    "sek_per_kg_inc_vat": 165.9,
+    "sek_per_kg_ex_vat_6pct": 156.51,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 148.12,
+    "regular_sek_per_kg_inc_vat": 165.9,
+    "url": "https://www.mathem.se/se/products/9173-magnihill-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:13Z",
+    "sha256": "e0c4e5cf8ebe93ace979509a9cbe324e232929da93b000a3e6ecd82851b4e163"
+   },
+   {
+    "sku": "13435",
+    "brand": "Magnihill",
+    "class": "frozen_wild_swedish",
+    "note": "organic",
+    "evidence_on_page": [
+     "vilda blåbär kommer från skogarna i norra Sverige"
+    ],
+    "pack_g": 250,
+    "price_sek": 49.95,
+    "regular_price_sek": 49.95,
+    "sek_per_kg_inc_vat": 199.8,
+    "sek_per_kg_ex_vat_6pct": 188.49,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 178.39,
+    "regular_sek_per_kg_inc_vat": 199.8,
+    "url": "https://www.mathem.se/se/products/13435-magnihill-blabar-frysta-eko-krav/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:15Z",
+    "sha256": "4776f01e6175383dfb1083fab0033e0050a14afe5da1a72bf1222e59b91a78c4"
+   },
+   {
+    "sku": "6588",
+    "brand": "Garant Eko",
+    "class": "frozen_wild_swedish",
+    "note": "organic, on temporary discount",
+    "evidence_on_page": [
+     "blåbär plockade i svenska skogar"
+    ],
+    "pack_g": 225,
+    "price_sek": 35.0,
+    "regular_price_sek": 39.5,
+    "sek_per_kg_inc_vat": 155.56,
+    "sek_per_kg_ex_vat_6pct": 146.75,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 138.89,
+    "regular_sek_per_kg_inc_vat": 175.56,
+    "url": "https://www.mathem.se/se/products/6588-garant-eko-blabar-eko-krav-fryst/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:16Z",
+    "sha256": "4225c900fe4daf6938986499addf6669a1f73b2a175c3fcbd8a226ba1d4ecfd4"
+   },
+   {
+    "sku": "69936",
+    "brand": "Finnerödja",
+    "class": "frozen_wild_swedish",
+    "note": "organic",
+    "evidence_on_page": [
+     "Vilda Blåbär",
+     "Ursprungsland Sverige"
+    ],
+    "pack_g": 1000,
+    "price_sek": 159.0,
+    "regular_price_sek": 159.0,
+    "sek_per_kg_inc_vat": 159.0,
+    "sek_per_kg_ex_vat_6pct": 150.0,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 141.96,
+    "regular_sek_per_kg_inc_vat": 159.0,
+    "url": "https://www.mathem.se/se/products/69936-finnerodja-vilda-blabar-eko-krav-fryst/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:18Z",
+    "sha256": "ea425c3660c4165c90a4c1ba5738428fad8438595e1f01bd2ef4480084207ab3"
+   },
+   {
+    "sku": "8915",
+    "brand": "Eldorado",
+    "class": "frozen_wild_origin_unstated",
+    "note": "",
+    "evidence_on_page": [
+     "Blåbär (vildplockade)",
+     "Tillverkningsland Polen"
+    ],
+    "pack_g": 450,
+    "price_sek": 47.95,
+    "regular_price_sek": 47.95,
+    "sek_per_kg_inc_vat": 106.56,
+    "sek_per_kg_ex_vat_6pct": 100.52,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 95.14,
+    "regular_sek_per_kg_inc_vat": 106.56,
+    "url": "https://www.mathem.se/se/products/8915-eldorado-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:19Z",
+    "sha256": "ddb992e2a8ab7589ab75258c38521fadb39fce499000306df0a9cdba828828cd"
+   },
+   {
+    "sku": "5457",
+    "brand": "Garant",
+    "class": "frozen_uncertain",
+    "note": "neither wild or cultivated nor berry origin is stated",
+    "evidence_on_page": [
+     "Ingredienser Blåbär.",
+     "Tillverkningsland Sverige"
+    ],
+    "pack_g": 225,
+    "price_sek": 29.95,
+    "regular_price_sek": 29.95,
+    "sek_per_kg_inc_vat": 133.11,
+    "sek_per_kg_ex_vat_6pct": 125.58,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 118.85,
+    "regular_sek_per_kg_inc_vat": 133.11,
+    "url": "https://www.mathem.se/se/products/5457-garant-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:21Z",
+    "sha256": "c47d437fbac204f5f7262bb45b4c43a7f124d183d38c1811c1bbfb011f000e3b"
+   },
+   {
+    "sku": "64825",
+    "brand": "Eldorado",
+    "class": "frozen_cultivated",
+    "note": "",
+    "evidence_on_page": [
+     "Odlade blåbär",
+     "Tillverkningsland Polen"
+    ],
+    "pack_g": 500,
+    "price_sek": 41.95,
+    "regular_price_sek": 41.95,
+    "sek_per_kg_inc_vat": 83.9,
+    "sek_per_kg_ex_vat_6pct": 79.15,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 74.91,
+    "regular_sek_per_kg_inc_vat": 83.9,
+    "url": "https://www.mathem.se/se/products/64825-eldorado-odlade-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:23Z",
+    "sha256": "9e2e467619101284957fff5767404a1a3fbae05e5f9e0893e8b1e9e494bede3d"
+   },
+   {
+    "sku": "5578",
+    "brand": "Garant",
+    "class": "frozen_cultivated",
+    "note": "",
+    "evidence_on_page": [
+     "Odlade blåbär",
+     "Tillverkningsland Polen"
+    ],
+    "pack_g": 225,
+    "price_sek": 25.5,
+    "regular_price_sek": 25.5,
+    "sek_per_kg_inc_vat": 113.33,
+    "sek_per_kg_ex_vat_6pct": 106.92,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 101.19,
+    "regular_sek_per_kg_inc_vat": 113.33,
+    "url": "https://www.mathem.se/se/products/5578-garant-stora-blabar-odlade-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:24Z",
+    "sha256": "cd7fd64a9e90fc51ae5965dd0a6930da46fe91e689ad678ffbf7a961962a8778"
+   }
+  ],
+  "shops_without_price_match": [
+   {
+    "shop": "coop_fresh",
+    "url": "https://www.coop.se/handla/varor/frukt-gronsaker/frukt-bar/bar/blabar-7340007910807",
+    "http_status": 200,
+    "sha256": "f44b927266d6ab234495f88099dff155ab6975a69f753d74570daa85ed124b5d",
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "coop_frozen_swedish",
+    "url": "https://www.coop.se/handla/varor/frys/bar-frukt/blabar/svenska-blabar-eko-7340191174337",
+    "http_status": 200,
+    "sha256": "0111bcc18d49c8d43534e7bd57c9b4fc2c751d68ffd16295d137cc6677826f98",
+    "retrieved_utc": "2026-12-27T22:07:12Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "hemkop",
+    "url": "https://www.hemkop.se/produkt/Blabar-100658012_ST",
+    "http_status": 200,
+    "sha256": "95f6ce660e0e4cc1c25550169a48a0cab020a5186fa36a14a7deed029cec8b42",
+    "retrieved_utc": "2026-12-27T22:07:10Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "citygross",
+    "url": "https://www.citygross.se/matvaror/fryst/frysta-bar-och-frukt",
+    "http_status": 200,
+    "sha256": "9523b087144311f400e3f4d3250962d3d17564b6a0a396e466e3b51c7db5f176",
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "ica",
+    "url": "https://handlaprivatkund.ica.se/stores/1003777/search?q=bl%C3%A5b%C3%A4r",
+    "http_status": 403,
+    "sha256": "1151cfb83e879cbc888a2015c478e14a3ee52140400c53c1ced44188b1384b23",
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   }
+  ]
+ }
+}

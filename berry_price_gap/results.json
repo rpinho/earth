@@ -1,0 +1,3606 @@
+{
+ "study": "Nordic wild bilberry price audit",
+ "snapshot_date": "2026-12-27",
+ "comext_updated": "2026-12-16T11:00:00+0100",
+ "analysis_1_retail_vs_first_sale": {
+  "vat": {
+   "applied": 0.06,
+   "why": "Swedish food VAT was cut from 12% to 6% for 2026-04-01 to 2027-12-31",
+   "counterfactual_shown": 0.12
+  },
+  "listing_selection": {
+   "entries_screened": 113,
+   "screen": "all Mathem sitemap product URLs with 'blabar' in the slug",
+   "inclusion_rule": "a pack of plain whole blueberries or bilberries, fresh or frozen, with nothing else in it",
+   "review_status": "reviewed",
+   "included": 10,
+   "excluded": 103,
+   "excluded_by_reason": {
+    "mixes with other fruit": 3,
+    "dried or freeze-dried blueberries": 2,
+    "blueberry only as an ingredient, flavour or scent (dairy, jam, drinks, cereal, baby food, sweets, tea, soap)": 98
+   },
+   "basis": "Sorted by the AI research agent from the URL slugs. Pages of excluded items were not saved. The reasons were written down after the selection. A product without 'blabar' in its URL would be missed."
+  },
+  "retail_listings": [
+   {
+    "sku": "9893",
+    "brand": "none stated",
+    "class": "fresh_cultivated_import",
+    "note": "",
+    "evidence_on_page": [
+     "Färska odlade blåbär",
+     "Ursprungsland Marocko"
+    ],
+    "pack_g": 125,
+    "price_sek": 42.95,
+    "regular_price_sek": 42.95,
+    "sek_per_kg_inc_vat": 343.6,
+    "sek_per_kg_ex_vat_6pct": 324.15,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 306.79,
+    "regular_sek_per_kg_inc_vat": 343.6,
+    "url": "https://www.mathem.se/se/products/9893-blabar-klass1/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:10Z",
+    "sha256": "65b191bd7730a6c4bcba03c9c7160e71234cfa73c21d8f204ede4c03d7f26512"
+   },
+   {
+    "sku": "15864",
+    "brand": "none stated",
+    "class": "fresh_cultivated_import",
+    "note": "Cultivation is inferred from South African origin, the page does not state it",
+    "evidence_on_page": [
+     "Ursprungsland Sydafrika"
+    ],
+    "pack_g": 300,
+    "price_sek": 96.95,
+    "regular_price_sek": 96.95,
+    "sek_per_kg_inc_vat": 323.17,
+    "sek_per_kg_ex_vat_6pct": 304.87,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 288.54,
+    "regular_sek_per_kg_inc_vat": 323.17,
+    "url": "https://www.mathem.se/se/products/15864-blabar-klass1/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "sha256": "84dc6256c33880c0e934615122ee7d30d33c51c41e2fff3f987c148b1cb19422"
+   },
+   {
+    "sku": "9173",
+    "brand": "Magnihill",
+    "class": "frozen_wild_swedish",
+    "note": "",
+    "evidence_on_page": [
+     "vilda osötade blåbär som är plockade i de norrländska skogarna"
+    ],
+    "pack_g": 500,
+    "price_sek": 82.95,
+    "regular_price_sek": 82.95,
+    "sek_per_kg_inc_vat": 165.9,
+    "sek_per_kg_ex_vat_6pct": 156.51,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 148.12,
+    "regular_sek_per_kg_inc_vat": 165.9,
+    "url": "https://www.mathem.se/se/products/9173-magnihill-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:13Z",
+    "sha256": "e0c4e5cf8ebe93ace979509a9cbe324e232929da93b000a3e6ecd82851b4e163"
+   },
+   {
+    "sku": "13435",
+    "brand": "Magnihill",
+    "class": "frozen_wild_swedish",
+    "note": "organic",
+    "evidence_on_page": [
+     "vilda blåbär kommer från skogarna i norra Sverige"
+    ],
+    "pack_g": 250,
+    "price_sek": 49.95,
+    "regular_price_sek": 49.95,
+    "sek_per_kg_inc_vat": 199.8,
+    "sek_per_kg_ex_vat_6pct": 188.49,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 178.39,
+    "regular_sek_per_kg_inc_vat": 199.8,
+    "url": "https://www.mathem.se/se/products/13435-magnihill-blabar-frysta-eko-krav/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:15Z",
+    "sha256": "4776f01e6175383dfb1083fab0033e0050a14afe5da1a72bf1222e59b91a78c4"
+   },
+   {
+    "sku": "6588",
+    "brand": "Garant Eko",
+    "class": "frozen_wild_swedish",
+    "note": "organic, on temporary discount",
+    "evidence_on_page": [
+     "blåbär plockade i svenska skogar"
+    ],
+    "pack_g": 225,
+    "price_sek": 35.0,
+    "regular_price_sek": 39.5,
+    "sek_per_kg_inc_vat": 155.56,
+    "sek_per_kg_ex_vat_6pct": 146.75,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 138.89,
+    "regular_sek_per_kg_inc_vat": 175.56,
+    "url": "https://www.mathem.se/se/products/6588-garant-eko-blabar-eko-krav-fryst/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:16Z",
+    "sha256": "4225c900fe4daf6938986499addf6669a1f73b2a175c3fcbd8a226ba1d4ecfd4"
+   },
+   {
+    "sku": "69936",
+    "brand": "Finnerödja",
+    "class": "frozen_wild_swedish",
+    "note": "organic",
+    "evidence_on_page": [
+     "Vilda Blåbär",
+     "Ursprungsland Sverige"
+    ],
+    "pack_g": 1000,
+    "price_sek": 159.0,
+    "regular_price_sek": 159.0,
+    "sek_per_kg_inc_vat": 159.0,
+    "sek_per_kg_ex_vat_6pct": 150.0,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 141.96,
+    "regular_sek_per_kg_inc_vat": 159.0,
+    "url": "https://www.mathem.se/se/products/69936-finnerodja-vilda-blabar-eko-krav-fryst/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:18Z",
+    "sha256": "ea425c3660c4165c90a4c1ba5738428fad8438595e1f01bd2ef4480084207ab3"
+   },
+   {
+    "sku": "8915",
+    "brand": "Eldorado",
+    "class": "frozen_wild_origin_unstated",
+    "note": "",
+    "evidence_on_page": [
+     "Blåbär (vildplockade)",
+     "Tillverkningsland Polen"
+    ],
+    "pack_g": 450,
+    "price_sek": 47.95,
+    "regular_price_sek": 47.95,
+    "sek_per_kg_inc_vat": 106.56,
+    "sek_per_kg_ex_vat_6pct": 100.52,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 95.14,
+    "regular_sek_per_kg_inc_vat": 106.56,
+    "url": "https://www.mathem.se/se/products/8915-eldorado-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:19Z",
+    "sha256": "ddb992e2a8ab7589ab75258c38521fadb39fce499000306df0a9cdba828828cd"
+   },
+   {
+    "sku": "5457",
+    "brand": "Garant",
+    "class": "frozen_uncertain",
+    "note": "neither wild or cultivated nor berry origin is stated",
+    "evidence_on_page": [
+     "Ingredienser Blåbär.",
+     "Tillverkningsland Sverige"
+    ],
+    "pack_g": 225,
+    "price_sek": 29.95,
+    "regular_price_sek": 29.95,
+    "sek_per_kg_inc_vat": 133.11,
+    "sek_per_kg_ex_vat_6pct": 125.58,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 118.85,
+    "regular_sek_per_kg_inc_vat": 133.11,
+    "url": "https://www.mathem.se/se/products/5457-garant-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:21Z",
+    "sha256": "c47d437fbac204f5f7262bb45b4c43a7f124d183d38c1811c1bbfb011f000e3b"
+   },
+   {
+    "sku": "64825",
+    "brand": "Eldorado",
+    "class": "frozen_cultivated",
+    "note": "",
+    "evidence_on_page": [
+     "Odlade blåbär",
+     "Tillverkningsland Polen"
+    ],
+    "pack_g": 500,
+    "price_sek": 41.95,
+    "regular_price_sek": 41.95,
+    "sek_per_kg_inc_vat": 83.9,
+    "sek_per_kg_ex_vat_6pct": 79.15,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 74.91,
+    "regular_sek_per_kg_inc_vat": 83.9,
+    "url": "https://www.mathem.se/se/products/64825-eldorado-odlade-blabar-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:23Z",
+    "sha256": "9e2e467619101284957fff5767404a1a3fbae05e5f9e0893e8b1e9e494bede3d"
+   },
+   {
+    "sku": "5578",
+    "brand": "Garant",
+    "class": "frozen_cultivated",
+    "note": "",
+    "evidence_on_page": [
+     "Odlade blåbär",
+     "Tillverkningsland Polen"
+    ],
+    "pack_g": 225,
+    "price_sek": 25.5,
+    "regular_price_sek": 25.5,
+    "sek_per_kg_inc_vat": 113.33,
+    "sek_per_kg_ex_vat_6pct": 106.92,
+    "sek_per_kg_ex_vat_12pct_counterfactual": 101.19,
+    "regular_sek_per_kg_inc_vat": 113.33,
+    "url": "https://www.mathem.se/se/products/5578-garant-stora-blabar-odlade-frysta/",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-27T22:07:24Z",
+    "sha256": "cd7fd64a9e90fc51ae5965dd0a6930da46fe91e689ad678ffbf7a961962a8778"
+   }
+  ],
+  "shops_checked_without_price_match": [
+   {
+    "shop": "coop_fresh",
+    "url": "https://www.coop.se/handla/varor/frukt-gronsaker/frukt-bar/bar/blabar-7340007910807",
+    "http_status": 200,
+    "sha256": "f44b927266d6ab234495f88099dff155ab6975a69f753d74570daa85ed124b5d",
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "coop_frozen_swedish",
+    "url": "https://www.coop.se/handla/varor/frys/bar-frukt/blabar/svenska-blabar-eko-7340191174337",
+    "http_status": 200,
+    "sha256": "0111bcc18d49c8d43534e7bd57c9b4fc2c751d68ffd16295d137cc6677826f98",
+    "retrieved_utc": "2026-12-27T22:07:12Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "hemkop",
+    "url": "https://www.hemkop.se/produkt/Blabar-100658012_ST",
+    "http_status": 200,
+    "sha256": "95f6ce660e0e4cc1c25550169a48a0cab020a5186fa36a14a7deed029cec8b42",
+    "retrieved_utc": "2026-12-27T22:07:10Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "citygross",
+    "url": "https://www.citygross.se/matvaror/fryst/frysta-bar-och-frukt",
+    "http_status": 200,
+    "sha256": "9523b087144311f400e3f4d3250962d3d17564b6a0a396e466e3b51c7db5f176",
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   },
+   {
+    "shop": "ica",
+    "url": "https://handlaprivatkund.ica.se/stores/1003777/search?q=bl%C3%A5b%C3%A4r",
+    "http_status": 403,
+    "sha256": "1151cfb83e879cbc888a2015c478e14a3ee52140400c53c1ced44188b1384b23",
+    "retrieved_utc": "2026-12-27T22:07:11Z",
+    "blueberry_named_in_visible_text": false,
+    "price_matched_in_visible_text": false
+   }
+  ],
+  "shops_checked_method": "One plain HTTP request per page. Scripts, styles and tags are stripped and the visible text is searched for a blueberry price. A price loaded or stored by a script would be missed.",
+  "shop_not_requested": "Willys: its robots.txt limits visits to 04:00-08:45 UTC, so fetch_data.py does not query it",
+  "shelf_decomposition": {
+   "class_medians_sek_per_kg_inc_vat": {
+    "fresh_cultivated_import": 333.38,
+    "frozen_wild_swedish": 162.45,
+    "frozen_wild_origin_unstated": 106.56,
+    "frozen_uncertain": 133.11,
+    "frozen_cultivated": 98.62
+   },
+   "raw_fresh_import_over_frozen_wild_swedish": 2.052,
+   "frozen_wild_swedish_median_sek_per_kg_ex_vat": 153.25,
+   "same_ratio_ex_vat": 2.052,
+   "step_fresh_to_frozen_fresh_import_over_frozen_cultivated": 3.381,
+   "step_frozen_wild_vs_cultivated_frozen_cultivated_over_frozen_wild_swedish": 0.607,
+   "frozen_wild_swedish_over_frozen_cultivated": 1.647,
+   "listing_pairs_frozen_wild_swedish_vs_frozen_cultivated": {
+    "pairs": 8,
+    "wild_swedish_dearer": 8,
+    "lowest_wild_swedish_sek_per_kg": 155.56,
+    "highest_cultivated_sek_per_kg": 113.33,
+    "outside_the_class": "Eldorado 8915 is wild-picked, but its page does not state where the berries grew, so it is in none of these pairs"
+   },
+   "steps_reading": "Descriptions of class medians, not causal effects. Fresh against frozen also changes origin, freight and pack size. Wild Swedish against cultivated also changes origin, organic status, brand and pack size.",
+   "equal_pack_size_frozen_wild_swedish_over_cultivated": {
+    "500 g: Magnihill 9173 over Eldorado 64825": 1.977,
+    "225 g: Garant Eko 6588 (organic, sale price) over Garant 5578": 1.373
+   },
+   "item_6588_class_basis": "Classed as wild from 'plockade i svenska skogar' (picked in Swedish forests). The visible page text never says wild, and its KRAV text says the berries are 'odlade' (grown) sustainably.",
+   "frozen_wild_swedish_over_frozen_cultivated_without_6588": 1.682,
+   "organic_among_frozen_wild_swedish": 3,
+   "non_organic_wild_swedish_9173_over_frozen_cultivated": 1.682,
+   "cheapest_wild_picked_8915_over_dearest_cultivated_5578": 0.94,
+   "original_pair_9893_over_9173": 2.071,
+   "within_brand_frozen_wild_over_cultivated": {
+    "Eldorado 8915 (450 g, origin unstated) over 64825 (500 g)": 1.27,
+    "Garant 6588 (225 g, organic, sale price) over 5578 (225 g)": 1.373,
+    "Garant 6588 at regular price over 5578": 1.549
+   }
+  },
+  "first_sale_eur_per_kg": {
+   "finland_2025_all": 2.39,
+   "finland_2025_uncleaned": 2.36,
+   "finland_2025_cleaned": 3.596,
+   "finland_2024_all": 2.31
+  },
+  "border_08119050": {
+   "SE imports, world": {
+    "oct2025_sep2026": {
+     "months_with_data": 12,
+     "tonnes": 3656.1,
+     "eur_per_kg": 3.743,
+     "sek_per_kg": 40.83
+    },
+    "jul_sep2026": {
+     "months_with_data": 3,
+     "tonnes": 629.5,
+     "eur_per_kg": 4.491,
+     "sek_per_kg": 49.97
+    }
+   },
+   "SE imports, from FI": {
+    "oct2025_sep2026": {
+     "months_with_data": 12,
+     "tonnes": 1424.7,
+     "eur_per_kg": 3.163,
+     "sek_per_kg": 34.38
+    },
+    "jul_sep2026": {
+     "months_with_data": 3,
+     "tonnes": 98.8,
+     "eur_per_kg": 4.476,
+     "sek_per_kg": 49.72
+    }
+   },
+   "SE exports, world": {
+    "oct2025_sep2026": {
+     "months_with_data": 12,
+     "tonnes": 3498.2,
+     "eur_per_kg": 5.285,
+     "sek_per_kg": 57.73
+    },
+    "jul_sep2026": {
+     "months_with_data": 3,
+     "tonnes": 955.7,
+     "eur_per_kg": 5.768,
+     "sek_per_kg": 64.21
+    }
+   },
+   "FI exports, world": {
+    "oct2025_sep2026": {
+     "months_with_data": 12,
+     "tonnes": 2914.3,
+     "eur_per_kg": 4.149,
+     "sek_per_kg": 45.23
+    },
+    "jul_sep2026": {
+     "months_with_data": 3,
+     "tonnes": 561.3,
+     "eur_per_kg": 3.335,
+     "sek_per_kg": 37.06
+    }
+   }
+  },
+  "benchmark_ratios_not_matched_pairs": {
+   "finland_2025_all": {
+    "benchmark_sek_per_kg": 26.45,
+    "median_ratio_ex_vat_6pct": 5.79,
+    "lowest_listing_ratio": 5.55,
+    "highest_listing_ratio": 7.13,
+    "median_ratio_ex_vat_12pct_counterfactual": 5.48,
+    "gap_sek_per_kg": 126.81
+   },
+   "finland_2025_uncleaned": {
+    "benchmark_sek_per_kg": 26.12,
+    "median_ratio_ex_vat_6pct": 5.87,
+    "lowest_listing_ratio": 5.62,
+    "highest_listing_ratio": 7.22,
+    "median_ratio_ex_vat_12pct_counterfactual": 5.55,
+    "gap_sek_per_kg": 127.14
+   },
+   "finland_2025_cleaned": {
+    "benchmark_sek_per_kg": 39.79,
+    "median_ratio_ex_vat_6pct": 3.85,
+    "lowest_listing_ratio": 3.69,
+    "highest_listing_ratio": 4.74,
+    "median_ratio_ex_vat_12pct_counterfactual": 3.64,
+    "gap_sek_per_kg": 113.46
+   },
+   "finland_2024_all": {
+    "benchmark_sek_per_kg": 26.41,
+    "median_ratio_ex_vat_6pct": 5.8,
+    "lowest_listing_ratio": 5.56,
+    "highest_listing_ratio": 7.14,
+    "median_ratio_ex_vat_12pct_counterfactual": 5.49,
+    "gap_sek_per_kg": 126.85
+   },
+   "SE imports, world, oct2025_sep2026": {
+    "benchmark_sek_per_kg": 40.83,
+    "median_ratio_ex_vat_6pct": 3.75,
+    "lowest_listing_ratio": 3.59,
+    "highest_listing_ratio": 4.62,
+    "median_ratio_ex_vat_12pct_counterfactual": 3.55,
+    "gap_sek_per_kg": 112.42
+   },
+   "SE imports, world, jul_sep2026": {
+    "benchmark_sek_per_kg": 49.97,
+    "median_ratio_ex_vat_6pct": 3.07,
+    "lowest_listing_ratio": 2.94,
+    "highest_listing_ratio": 3.77,
+    "median_ratio_ex_vat_12pct_counterfactual": 2.9,
+    "gap_sek_per_kg": 103.28
+   },
+   "SE imports, from FI, oct2025_sep2026": {
+    "benchmark_sek_per_kg": 34.38,
+    "median_ratio_ex_vat_6pct": 4.46,
+    "lowest_listing_ratio": 4.27,
+    "highest_listing_ratio": 5.48,
+    "median_ratio_ex_vat_12pct_counterfactual": 4.22,
+    "gap_sek_per_kg": 118.87
+   },
+   "SE imports, from FI, jul_sep2026": {
+    "benchmark_sek_per_kg": 49.72,
+    "median_ratio_ex_vat_6pct": 3.08,
+    "lowest_listing_ratio": 2.95,
+    "highest_listing_ratio": 3.79,
+    "median_ratio_ex_vat_12pct_counterfactual": 2.92,
+    "gap_sek_per_kg": 103.53
+   },
+   "SE exports, world, oct2025_sep2026": {
+    "benchmark_sek_per_kg": 57.73,
+    "median_ratio_ex_vat_6pct": 2.65,
+    "lowest_listing_ratio": 2.54,
+    "highest_listing_ratio": 3.27,
+    "median_ratio_ex_vat_12pct_counterfactual": 2.51,
+    "gap_sek_per_kg": 95.52
+   },
+   "SE exports, world, jul_sep2026": {
+    "benchmark_sek_per_kg": 64.21,
+    "median_ratio_ex_vat_6pct": 2.39,
+    "lowest_listing_ratio": 2.29,
+    "highest_listing_ratio": 2.94,
+    "median_ratio_ex_vat_12pct_counterfactual": 2.26,
+    "gap_sek_per_kg": 89.04
+   },
+   "FI exports, world, oct2025_sep2026": {
+    "benchmark_sek_per_kg": 45.23,
+    "median_ratio_ex_vat_6pct": 3.39,
+    "lowest_listing_ratio": 3.24,
+    "highest_listing_ratio": 4.17,
+    "median_ratio_ex_vat_12pct_counterfactual": 3.21,
+    "gap_sek_per_kg": 108.02
+   },
+   "FI exports, world, jul_sep2026": {
+    "benchmark_sek_per_kg": 37.06,
+    "median_ratio_ex_vat_6pct": 4.14,
+    "lowest_listing_ratio": 3.96,
+    "highest_listing_ratio": 5.09,
+    "median_ratio_ex_vat_12pct_counterfactual": 3.91,
+    "gap_sek_per_kg": 116.19
+   }
+  },
+  "lowest_ratio_of_any_listing_to_any_benchmark": {
+   "benchmark": "SE exports, world, jul_sep2026",
+   "ratio": 2.29
+  },
+  "cascade": [
+   {
+    "step": "Fresh cultivated import, shelf price inc. VAT, over 2025 picker price",
+    "ratio": 12.61
+   },
+   {
+    "step": "Switch to frozen wild Swedish (processing, species, origin, freight, organic status, brand and pack size)",
+    "ratio": 6.14
+   },
+   {
+    "step": "Remove 6% VAT",
+    "ratio": 5.79
+   },
+   {
+    "step": "Use the picker price for cleaned berries",
+    "ratio": 3.85
+   },
+   {
+    "step": "Use the Swedish import unit value, Oct 2025 to Sep 2026",
+    "ratio": 3.75
+   },
+   {
+    "step": "Use the Swedish export unit value, Oct 2025 to Sep 2026",
+    "ratio": 2.65
+   }
+  ],
+  "cascade_second_step_split": {
+   "fresh_cultivated_import": 12.61,
+   "frozen_cultivated": 3.73,
+   "frozen_wild_swedish": 6.14,
+   "reading": "Class median inc. VAT over the 2025 picker price. The frozen cultivated median is below the fresh one, and the frozen wild Swedish median is above the frozen cultivated one. This describes class medians and is not a causal split."
+  },
+  "trade_unit_values_world": [
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2015,
+    "tonnes": 101.2,
+    "eur_per_kg": 6.662,
+    "sek_per_kg": 62.32
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2016,
+    "tonnes": 193.4,
+    "eur_per_kg": 5.693,
+    "sek_per_kg": 53.91
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2017,
+    "tonnes": 273.4,
+    "eur_per_kg": 5.511,
+    "sek_per_kg": 53.1
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2018,
+    "tonnes": 806.2,
+    "eur_per_kg": 5.952,
+    "sek_per_kg": 61.06
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2019,
+    "tonnes": 1060.0,
+    "eur_per_kg": 8.104,
+    "sek_per_kg": 85.81
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2020,
+    "tonnes": 1147.4,
+    "eur_per_kg": 9.151,
+    "sek_per_kg": 95.95
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2021,
+    "tonnes": 1484.2,
+    "eur_per_kg": 8.279,
+    "sek_per_kg": 84.0
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2022,
+    "tonnes": 197.5,
+    "eur_per_kg": 7.027,
+    "sek_per_kg": 74.69
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2023,
+    "tonnes": 441.4,
+    "eur_per_kg": 9.237,
+    "sek_per_kg": 106.03
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2024,
+    "tonnes": 1565.2,
+    "eur_per_kg": 7.969,
+    "sek_per_kg": 91.11
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2025,
+    "tonnes": 1602.6,
+    "eur_per_kg": 8.174,
+    "sek_per_kg": 90.45
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2015,
+    "tonnes": 240.1,
+    "eur_per_kg": 8.082,
+    "sek_per_kg": 75.6
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2016,
+    "tonnes": 269.4,
+    "eur_per_kg": 9.105,
+    "sek_per_kg": 86.22
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2017,
+    "tonnes": 401.8,
+    "eur_per_kg": 7.672,
+    "sek_per_kg": 73.92
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2018,
+    "tonnes": 842.0,
+    "eur_per_kg": 6.614,
+    "sek_per_kg": 67.85
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2019,
+    "tonnes": 601.0,
+    "eur_per_kg": 6.359,
+    "sek_per_kg": 67.34
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2020,
+    "tonnes": 524.0,
+    "eur_per_kg": 7.415,
+    "sek_per_kg": 77.74
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2021,
+    "tonnes": 583.5,
+    "eur_per_kg": 6.964,
+    "sek_per_kg": 70.66
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2022,
+    "tonnes": 1421.6,
+    "eur_per_kg": 7.653,
+    "sek_per_kg": 81.35
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2023,
+    "tonnes": 885.5,
+    "eur_per_kg": 8.652,
+    "sek_per_kg": 99.32
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2024,
+    "tonnes": 856.8,
+    "eur_per_kg": 7.507,
+    "sek_per_kg": 85.83
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2025,
+    "tonnes": 802.2,
+    "eur_per_kg": 9.093,
+    "sek_per_kg": 100.63
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2015,
+    "tonnes": 2160.9,
+    "eur_per_kg": 3.042,
+    "sek_per_kg": 28.46
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2016,
+    "tonnes": 2816.7,
+    "eur_per_kg": 2.427,
+    "sek_per_kg": 22.98
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2017,
+    "tonnes": 1373.1,
+    "eur_per_kg": 2.913,
+    "sek_per_kg": 28.07
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2018,
+    "tonnes": 1256.1,
+    "eur_per_kg": 3.037,
+    "sek_per_kg": 31.15
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2019,
+    "tonnes": 1313.6,
+    "eur_per_kg": 3.301,
+    "sek_per_kg": 34.95
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2020,
+    "tonnes": 1869.4,
+    "eur_per_kg": 3.039,
+    "sek_per_kg": 31.86
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2021,
+    "tonnes": 1887.2,
+    "eur_per_kg": 3.44,
+    "sek_per_kg": 34.9
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2022,
+    "tonnes": 5306.4,
+    "eur_per_kg": 2.905,
+    "sek_per_kg": 30.88
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2023,
+    "tonnes": 2343.3,
+    "eur_per_kg": 3.053,
+    "sek_per_kg": 35.04
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2024,
+    "tonnes": 1511.2,
+    "eur_per_kg": 3.083,
+    "sek_per_kg": 35.24
+   },
+   {
+    "reporter": "FI",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2025,
+    "tonnes": 1171.0,
+    "eur_per_kg": 3.706,
+    "sek_per_kg": 41.01
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2015,
+    "tonnes": 445.2,
+    "eur_per_kg": 1.723,
+    "sek_per_kg": 16.12
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2016,
+    "tonnes": 1274.1,
+    "eur_per_kg": 1.563,
+    "sek_per_kg": 14.8
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2017,
+    "tonnes": 192.7,
+    "eur_per_kg": 2.135,
+    "sek_per_kg": 20.57
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2018,
+    "tonnes": 0.2,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2019,
+    "tonnes": 1.1,
+    "eur_per_kg": 11.205,
+    "sek_per_kg": 118.65
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2020,
+    "tonnes": 16.6,
+    "eur_per_kg": 11.217,
+    "sek_per_kg": 117.61
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2021,
+    "tonnes": 23.5,
+    "eur_per_kg": 9.797,
+    "sek_per_kg": 99.41
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2022,
+    "tonnes": 27.2,
+    "eur_per_kg": 9.461,
+    "sek_per_kg": 100.56
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2023,
+    "tonnes": 5.6,
+    "eur_per_kg": 10.34,
+    "sek_per_kg": 118.7
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2024,
+    "tonnes": 1.3,
+    "eur_per_kg": 12.342,
+    "sek_per_kg": 141.1
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2025,
+    "tonnes": 159.2,
+    "eur_per_kg": 5.143,
+    "sek_per_kg": 56.91
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2015,
+    "tonnes": 0.0,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2017,
+    "tonnes": 0.0,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2018,
+    "tonnes": 0.0,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2019,
+    "tonnes": 0.0,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2020,
+    "tonnes": 0.1,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2021,
+    "tonnes": 0.1,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2022,
+    "tonnes": 0.0,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2023,
+    "tonnes": 4.5,
+    "eur_per_kg": 12.616,
+    "sek_per_kg": 144.81
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2024,
+    "tonnes": 4.6,
+    "eur_per_kg": 7.864,
+    "sek_per_kg": 89.9
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2025,
+    "tonnes": 3.6,
+    "eur_per_kg": 10.582,
+    "sek_per_kg": 117.11
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2015,
+    "tonnes": 5190.4,
+    "eur_per_kg": 2.921,
+    "sek_per_kg": 27.33
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2016,
+    "tonnes": 3502.7,
+    "eur_per_kg": 2.643,
+    "sek_per_kg": 25.03
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2017,
+    "tonnes": 2477.0,
+    "eur_per_kg": 2.572,
+    "sek_per_kg": 24.78
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2018,
+    "tonnes": 1327.9,
+    "eur_per_kg": 3.564,
+    "sek_per_kg": 36.56
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2019,
+    "tonnes": 1823.3,
+    "eur_per_kg": 3.264,
+    "sek_per_kg": 34.56
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2020,
+    "tonnes": 903.3,
+    "eur_per_kg": 3.287,
+    "sek_per_kg": 34.47
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2021,
+    "tonnes": 2135.9,
+    "eur_per_kg": 2.143,
+    "sek_per_kg": 21.75
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2022,
+    "tonnes": 4829.3,
+    "eur_per_kg": 2.569,
+    "sek_per_kg": 27.31
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2023,
+    "tonnes": 2756.3,
+    "eur_per_kg": 3.552,
+    "sek_per_kg": 40.78
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2024,
+    "tonnes": 1490.4,
+    "eur_per_kg": 2.877,
+    "sek_per_kg": 32.89
+   },
+   {
+    "reporter": "FI",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2025,
+    "tonnes": 3260.9,
+    "eur_per_kg": 2.171,
+    "sek_per_kg": 24.02
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2015,
+    "tonnes": 826.5,
+    "eur_per_kg": 5.587,
+    "sek_per_kg": 52.26
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2016,
+    "tonnes": 1009.6,
+    "eur_per_kg": 4.659,
+    "sek_per_kg": 44.12
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2017,
+    "tonnes": 584.1,
+    "eur_per_kg": 7.371,
+    "sek_per_kg": 71.02
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2018,
+    "tonnes": 652.9,
+    "eur_per_kg": 6.984,
+    "sek_per_kg": 71.64
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2019,
+    "tonnes": 815.9,
+    "eur_per_kg": 6.159,
+    "sek_per_kg": 65.22
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2020,
+    "tonnes": 1338.2,
+    "eur_per_kg": 6.103,
+    "sek_per_kg": 63.98
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2021,
+    "tonnes": 1344.2,
+    "eur_per_kg": 6.856,
+    "sek_per_kg": 69.56
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2022,
+    "tonnes": 1594.6,
+    "eur_per_kg": 6.436,
+    "sek_per_kg": 68.41
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2023,
+    "tonnes": 958.0,
+    "eur_per_kg": 8.118,
+    "sek_per_kg": 93.19
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2024,
+    "tonnes": 980.0,
+    "eur_per_kg": 7.504,
+    "sek_per_kg": 85.79
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104030",
+    "year": 2025,
+    "tonnes": 2724.0,
+    "eur_per_kg": 5.759,
+    "sek_per_kg": 63.73
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2015,
+    "tonnes": 635.8,
+    "eur_per_kg": 8.956,
+    "sek_per_kg": 83.77
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2016,
+    "tonnes": 578.1,
+    "eur_per_kg": 9.946,
+    "sek_per_kg": 94.17
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2017,
+    "tonnes": 766.6,
+    "eur_per_kg": 9.179,
+    "sek_per_kg": 88.44
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2018,
+    "tonnes": 892.1,
+    "eur_per_kg": 8.576,
+    "sek_per_kg": 87.98
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2019,
+    "tonnes": 1195.5,
+    "eur_per_kg": 7.591,
+    "sek_per_kg": 80.39
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2020,
+    "tonnes": 1599.1,
+    "eur_per_kg": 7.585,
+    "sek_per_kg": 79.53
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2021,
+    "tonnes": 1715.4,
+    "eur_per_kg": 7.194,
+    "sek_per_kg": 72.99
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2022,
+    "tonnes": 1509.4,
+    "eur_per_kg": 7.036,
+    "sek_per_kg": 74.79
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2023,
+    "tonnes": 1310.6,
+    "eur_per_kg": 8.548,
+    "sek_per_kg": 98.12
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2024,
+    "tonnes": 1383.5,
+    "eur_per_kg": 8.26,
+    "sek_per_kg": 94.43
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08104050",
+    "year": 2025,
+    "tonnes": 2132.1,
+    "eur_per_kg": 8.803,
+    "sek_per_kg": 97.41
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2015,
+    "tonnes": 5455.6,
+    "eur_per_kg": 2.818,
+    "sek_per_kg": 26.36
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2016,
+    "tonnes": 4874.3,
+    "eur_per_kg": 2.587,
+    "sek_per_kg": 24.5
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2017,
+    "tonnes": 3502.2,
+    "eur_per_kg": 2.709,
+    "sek_per_kg": 26.1
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2018,
+    "tonnes": 2591.6,
+    "eur_per_kg": 3.131,
+    "sek_per_kg": 32.12
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2019,
+    "tonnes": 2819.9,
+    "eur_per_kg": 2.999,
+    "sek_per_kg": 31.76
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2020,
+    "tonnes": 2503.4,
+    "eur_per_kg": 2.915,
+    "sek_per_kg": 30.56
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2021,
+    "tonnes": 1779.5,
+    "eur_per_kg": 2.986,
+    "sek_per_kg": 30.3
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2022,
+    "tonnes": 2645.0,
+    "eur_per_kg": 2.801,
+    "sek_per_kg": 29.78
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2023,
+    "tonnes": 2372.3,
+    "eur_per_kg": 2.91,
+    "sek_per_kg": 33.41
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2024,
+    "tonnes": 2618.1,
+    "eur_per_kg": 2.949,
+    "sek_per_kg": 33.71
+   },
+   {
+    "reporter": "SE",
+    "flow": "import",
+    "cn8": "08119050",
+    "year": 2025,
+    "tonnes": 3625.5,
+    "eur_per_kg": 3.475,
+    "sek_per_kg": 38.45
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2015,
+    "tonnes": 4929.6,
+    "eur_per_kg": 1.694,
+    "sek_per_kg": 15.84
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2016,
+    "tonnes": 3151.0,
+    "eur_per_kg": 2.141,
+    "sek_per_kg": 20.27
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2017,
+    "tonnes": 3219.4,
+    "eur_per_kg": 2.407,
+    "sek_per_kg": 23.19
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2018,
+    "tonnes": 1004.6,
+    "eur_per_kg": 2.647,
+    "sek_per_kg": 27.15
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2019,
+    "tonnes": 1397.5,
+    "eur_per_kg": 2.702,
+    "sek_per_kg": 28.61
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2020,
+    "tonnes": 1608.0,
+    "eur_per_kg": 2.338,
+    "sek_per_kg": 24.51
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2021,
+    "tonnes": 1893.7,
+    "eur_per_kg": 2.445,
+    "sek_per_kg": 24.81
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2022,
+    "tonnes": 4521.1,
+    "eur_per_kg": 2.09,
+    "sek_per_kg": 22.22
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2023,
+    "tonnes": 2454.6,
+    "eur_per_kg": 1.93,
+    "sek_per_kg": 22.16
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2024,
+    "tonnes": 63.3,
+    "eur_per_kg": 4.066,
+    "sek_per_kg": 46.48
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104030",
+    "year": 2025,
+    "tonnes": 26.3,
+    "eur_per_kg": 8.179,
+    "sek_per_kg": 90.51
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2015,
+    "tonnes": 3.1,
+    "eur_per_kg": 5.359,
+    "sek_per_kg": 50.12
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2016,
+    "tonnes": 84.1,
+    "eur_per_kg": 2.5,
+    "sek_per_kg": 23.68
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2017,
+    "tonnes": 6.3,
+    "eur_per_kg": 8.713,
+    "sek_per_kg": 83.95
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2019,
+    "tonnes": 0.2,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2020,
+    "tonnes": 0.1,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2021,
+    "tonnes": 0.1,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2022,
+    "tonnes": 0.1,
+    "eur_per_kg": null,
+    "sek_per_kg": null
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2023,
+    "tonnes": 8.3,
+    "eur_per_kg": 8.055,
+    "sek_per_kg": 92.47
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2024,
+    "tonnes": 2.5,
+    "eur_per_kg": 8.466,
+    "sek_per_kg": 96.78
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08104050",
+    "year": 2025,
+    "tonnes": 506.0,
+    "eur_per_kg": 8.933,
+    "sek_per_kg": 98.86
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2015,
+    "tonnes": 5592.4,
+    "eur_per_kg": 2.981,
+    "sek_per_kg": 27.88
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2016,
+    "tonnes": 5409.3,
+    "eur_per_kg": 2.445,
+    "sek_per_kg": 23.15
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2017,
+    "tonnes": 5200.0,
+    "eur_per_kg": 2.895,
+    "sek_per_kg": 27.89
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2018,
+    "tonnes": 3526.3,
+    "eur_per_kg": 3.534,
+    "sek_per_kg": 36.25
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2019,
+    "tonnes": 3222.5,
+    "eur_per_kg": 3.34,
+    "sek_per_kg": 35.37
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2020,
+    "tonnes": 3847.3,
+    "eur_per_kg": 3.548,
+    "sek_per_kg": 37.2
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2021,
+    "tonnes": 6026.3,
+    "eur_per_kg": 3.513,
+    "sek_per_kg": 35.65
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2022,
+    "tonnes": 9618.7,
+    "eur_per_kg": 3.726,
+    "sek_per_kg": 39.6
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2023,
+    "tonnes": 5599.6,
+    "eur_per_kg": 3.288,
+    "sek_per_kg": 37.75
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2024,
+    "tonnes": 3397.8,
+    "eur_per_kg": 2.935,
+    "sek_per_kg": 33.56
+   },
+   {
+    "reporter": "SE",
+    "flow": "export",
+    "cn8": "08119050",
+    "year": 2025,
+    "tonnes": 3726.4,
+    "eur_per_kg": 4.182,
+    "sek_per_kg": 46.28
+   }
+  ],
+  "trade_unit_values_note": "Unit values are null for flows under 0.5 tonnes, which round to 0 t",
+  "finland_sweden_mirror_08119050": [
+   {
+    "year": 2020,
+    "sweden_reports_tonnes": 532.4,
+    "sweden_reports_eur_per_kg": 2.733,
+    "finland_reports_tonnes": 503.1,
+    "finland_reports_eur_per_kg": 2.78
+   },
+   {
+    "year": 2021,
+    "sweden_reports_tonnes": 833.2,
+    "sweden_reports_eur_per_kg": 2.848,
+    "finland_reports_tonnes": 374.1,
+    "finland_reports_eur_per_kg": 2.864
+   },
+   {
+    "year": 2022,
+    "sweden_reports_tonnes": 1553.0,
+    "sweden_reports_eur_per_kg": 2.064,
+    "finland_reports_tonnes": 1736.5,
+    "finland_reports_eur_per_kg": 1.882
+   },
+   {
+    "year": 2023,
+    "sweden_reports_tonnes": 825.9,
+    "sweden_reports_eur_per_kg": 1.849,
+    "finland_reports_tonnes": 827.7,
+    "finland_reports_eur_per_kg": 1.89
+   },
+   {
+    "year": 2024,
+    "sweden_reports_tonnes": 485.4,
+    "sweden_reports_eur_per_kg": 2.224,
+    "finland_reports_tonnes": 513.1,
+    "finland_reports_eur_per_kg": 1.912
+   },
+   {
+    "year": 2025,
+    "sweden_reports_tonnes": 1435.2,
+    "sweden_reports_eur_per_kg": 3.015,
+    "finland_reports_tonnes": 2532.1,
+    "finland_reports_eur_per_kg": 1.123
+   }
+  ],
+  "trade_anomaly": {
+   "flow": "Finland-reported exports to Sweden, August 2025",
+   "tonnes": 1703.8,
+   "eur_per_kg": 0.265,
+   "finland_exports_world_2025_eur_per_kg": 2.171,
+   "finland_exports_world_2025_eur_per_kg_without_it": 4.256,
+   "handling": "Kept in the tables as published. The 2026 benchmark windows start after it."
+  },
+  "fresh_wild_code_check": {
+   "what": "Swedish 2025 imports under 08104030, fresh V. myrtillus",
+   "from_finland_tonnes": 1185.3,
+   "from_finland_eur_per_kg": 2.565,
+   "from_elsewhere_tonnes": 1538.7,
+   "from_elsewhere_eur_per_kg": 8.22,
+   "cultivated_code_08104050_eur_per_kg": 8.803
+  },
+  "eur_sek": {
+   "2024": 11.4325,
+   "2025": 11.0663,
+   "2026-09": 11.2329,
+   "use": "annual averages for yearly figures, monthly averages for each month from 2025-10 to 2026-09"
+  },
+  "frozen_bar": {
+   "bar": "Require ten matched pairs and a lower confidence bound above one after documented costs. No inference about collusion from prices alone",
+   "required_matched_pairs": 10,
+   "lot_matched_pairs": 0,
+   "why_zero": "In the retrieved data and ten Mathem product pages read, no listing gives a harvest lot, harvest year or purchase price. We found no public Swedish first-sale price series, and the retrieved Finnish survey stops at the 2025 harvest. Other shops may display prices in a full browser.",
+   "frozen_wild_swedish_listings": 4,
+   "frozen_wild_swedish_brands": 3,
+   "shops_with_prices_retrieved": 1,
+   "fresh_wild_swedish_listings": 0,
+   "basis_of_zero_counts": "lot_matched_pairs and fresh_wild_swedish_listings come from reading the saved page text, not from a parser. They are tied to the page hashes in audit and are null for any other snapshot.",
+   "audit": {
+    "audited": true,
+    "audited_by": "Inspected by the AI research agent directly from the saved product page text. Not yet independently re-audited by a human.",
+    "lot_matched_pairs": 0,
+    "fresh_wild_swedish_listings": 0,
+    "files_differing_from_audit": [],
+    "audited_page_sha256": {
+     "data/mathem_9893-blabar-klass1.html": "65b191bd7730a6c4bcba03c9c7160e71234cfa73c21d8f204ede4c03d7f26512",
+     "data/mathem_15864-blabar-klass1.html": "84dc6256c33880c0e934615122ee7d30d33c51c41e2fff3f987c148b1cb19422",
+     "data/mathem_9173-magnihill-blabar-frysta.html": "e0c4e5cf8ebe93ace979509a9cbe324e232929da93b000a3e6ecd82851b4e163",
+     "data/mathem_13435-magnihill-blabar-frysta-eko-krav.html": "4776f01e6175383dfb1083fab0033e0050a14afe5da1a72bf1222e59b91a78c4",
+     "data/mathem_6588-garant-eko-blabar-eko-krav-fryst.html": "4225c900fe4daf6938986499addf6669a1f73b2a175c3fcbd8a226ba1d4ecfd4",
+     "data/mathem_69936-finnerodja-vilda-blabar-eko-krav-fryst.html": "ea425c3660c4165c90a4c1ba5738428fad8438595e1f01bd2ef4480084207ab3",
+     "data/mathem_8915-eldorado-blabar-frysta.html": "ddb992e2a8ab7589ab75258c38521fadb39fce499000306df0a9cdba828828cd",
+     "data/mathem_5457-garant-blabar-frysta.html": "c47d437fbac204f5f7262bb45b4c43a7f124d183d38c1811c1bbfb011f000e3b",
+     "data/mathem_64825-eldorado-odlade-blabar-frysta.html": "9e2e467619101284957fff5767404a1a3fbae05e5f9e0893e8b1e9e494bede3d",
+     "data/mathem_5578-garant-stora-blabar-odlade-frysta.html": "cd7fd64a9e90fc51ae5965dd0a6930da46fe91e689ad678ffbf7a961962a8778",
+     "data/mathem_sitemap_blabar_urls.txt": "8b84d47c3f72bca68095af853bddc833038c74310df46ab6dc14a87b99152fb7"
+    }
+   },
+   "best_case_pairs_if_every_listing_counted": 4,
+   "lower_confidence_bound": null,
+   "documented_costs": null,
+   "bar_met": false,
+   "verdict": "NULL: not testable with the retrieved data and ten Mathem product pages read on 2026-12-27"
+  }
+ },
+ "analysis_2_berries_vs_mushrooms": {
+  "status": "Specified post hoc after an earlier pilot inspected the MarSi series. Not part of the test in PROTOCOL.json.",
+  "main_2024_25_vs_2022_23": {
+   "berry_shift_pct": 75.4,
+   "mushroom_shift_pct": -0.4,
+   "did_log": 0.5655,
+   "did_pct": 76.0,
+   "species_shift_pct": {
+    "bilberry": 70.3,
+    "lingonberry": 96.1,
+    "cloudberry": 61.4,
+    "chanterelle": 0.3,
+    "boletes": -6.7,
+    "milkcaps": 5.7
+   },
+   "berry_shift_real_pct": 79.5,
+   "did_real_pct": 75.6,
+   "deflator": {
+    "name": "Kotimarkkinoiden perushintaindeksi (formerly tukkuhintaindeksi), Statistics Finland: basic price index for domestic supply, formerly the wholesale price index",
+    "source": "MarSi 2025, p. 64",
+    "implied_index_2025_100": {
+     "2019": 81.1,
+     "2020": 78.4,
+     "2021": 86.3,
+     "2022": 103.9,
+     "2023": 101.7,
+     "2024": 100.5,
+     "2025": 100.0
+    },
+    "change_2024_25_vs_2022_23_pct": -2.5
+   }
+  },
+  "rolling_windows": {
+   "berries_only": {
+    "windows": 23,
+    "rank": 1,
+    "rank_p": 0.0435,
+    "largest_earlier_window": "2018-2019",
+    "largest_earlier_shift_pct": 47.5
+   },
+   "berries_minus_mushrooms": {
+    "windows": 23,
+    "rank": 1,
+    "rank_p": 0.0435,
+    "largest_earlier_window": "2003-2004",
+    "largest_earlier_shift_pct": 59.8
+   },
+   "berries_minus_mushrooms_two_sided": {
+    "rank": 1,
+    "windows": 23,
+    "rank_p": 0.0435
+   },
+   "non_overlapping_outcome_periods": {
+    "windows": 12,
+    "rank": 1,
+    "rank_p": 0.0833,
+    "largest_earlier_window": "2010-2011",
+    "largest_earlier_shift_pct": 37.1,
+    "note": "Outcome years do not overlap, but the baseline of each window is the outcome period of the one before it"
+   },
+   "separate_four_year_blocks": {
+    "windows": 6,
+    "rank": 1,
+    "rank_p": 0.1667,
+    "largest_earlier_window": "2004-2005",
+    "largest_earlier_shift_pct": 29.7,
+    "note": "No year is used twice, baseline or outcome"
+   },
+   "sidedness": "rank_p is one-sided (largest first) everywhere except berries_minus_mushrooms_two_sided",
+   "series": [
+    {
+     "window": "2002-2003",
+     "berries_pct": 20.4,
+     "mushrooms_pct": 21.6,
+     "did_pct": -1.0
+    },
+    {
+     "window": "2003-2004",
+     "berries_pct": 20.5,
+     "mushrooms_pct": -24.6,
+     "did_pct": 59.8
+    },
+    {
+     "window": "2004-2005",
+     "berries_pct": -5.1,
+     "mushrooms_pct": -26.8,
+     "did_pct": 29.7
+    },
+    {
+     "window": "2005-2006",
+     "berries_pct": -9.3,
+     "mushrooms_pct": 11.2,
+     "did_pct": -18.4
+    },
+    {
+     "window": "2006-2007",
+     "berries_pct": 17.4,
+     "mushrooms_pct": 45.0,
+     "did_pct": -19.1
+    },
+    {
+     "window": "2007-2008",
+     "berries_pct": 19.4,
+     "mushrooms_pct": 11.8,
+     "did_pct": 6.9
+    },
+    {
+     "window": "2008-2009",
+     "berries_pct": 1.7,
+     "mushrooms_pct": -7.0,
+     "did_pct": 9.3
+    },
+    {
+     "window": "2009-2010",
+     "berries_pct": 2.9,
+     "mushrooms_pct": -10.7,
+     "did_pct": 15.2
+    },
+    {
+     "window": "2010-2011",
+     "berries_pct": 24.8,
+     "mushrooms_pct": -9.0,
+     "did_pct": 37.1
+    },
+    {
+     "window": "2011-2012",
+     "berries_pct": 32.5,
+     "mushrooms_pct": -5.6,
+     "did_pct": 40.3
+    },
+    {
+     "window": "2012-2013",
+     "berries_pct": -5.7,
+     "mushrooms_pct": -10.1,
+     "did_pct": 4.9
+    },
+    {
+     "window": "2013-2014",
+     "berries_pct": -20.2,
+     "mushrooms_pct": -4.1,
+     "did_pct": -16.8
+    },
+    {
+     "window": "2014-2015",
+     "berries_pct": -9.6,
+     "mushrooms_pct": 5.3,
+     "did_pct": -14.1
+    },
+    {
+     "window": "2015-2016",
+     "berries_pct": -16.5,
+     "mushrooms_pct": 0.7,
+     "did_pct": -17.1
+    },
+    {
+     "window": "2016-2017",
+     "berries_pct": -16.7,
+     "mushrooms_pct": -9.7,
+     "did_pct": -7.8
+    },
+    {
+     "window": "2017-2018",
+     "berries_pct": 22.3,
+     "mushrooms_pct": -0.6,
+     "did_pct": 23.0
+    },
+    {
+     "window": "2018-2019",
+     "berries_pct": 47.5,
+     "mushrooms_pct": 16.0,
+     "did_pct": 27.2
+    },
+    {
+     "window": "2019-2020",
+     "berries_pct": 11.1,
+     "mushrooms_pct": 10.0,
+     "did_pct": 1.1
+    },
+    {
+     "window": "2020-2021",
+     "berries_pct": -17.7,
+     "mushrooms_pct": -0.6,
+     "did_pct": -17.2
+    },
+    {
+     "window": "2021-2022",
+     "berries_pct": -27.9,
+     "mushrooms_pct": 5.8,
+     "did_pct": -31.8
+    },
+    {
+     "window": "2022-2023",
+     "berries_pct": -18.8,
+     "mushrooms_pct": 8.0,
+     "did_pct": -24.8
+    },
+    {
+     "window": "2023-2024",
+     "berries_pct": 27.5,
+     "mushrooms_pct": -2.2,
+     "did_pct": 30.4
+    },
+    {
+     "window": "2024-2025",
+     "berries_pct": 75.4,
+     "mushrooms_pct": -0.4,
+     "did_pct": 76.0
+    }
+   ]
+  },
+  "leave_one_species_out": {
+   "2 years": {
+    "without bilberry": {
+     "did_pct": 78.6,
+     "windows": 23,
+     "rank": 1,
+     "rank_p": 0.0435,
+     "largest_earlier_window": "2003-2004",
+     "largest_earlier_shift_pct": 70.0
+    },
+    "without lingonberry": {
+     "did_pct": 66.4,
+     "windows": 23,
+     "rank": 1,
+     "rank_p": 0.0435,
+     "largest_earlier_window": "2003-2004",
+     "largest_earlier_shift_pct": 58.9
+    },
+    "without cloudberry": {
+     "did_pct": 83.5,
+     "windows": 23,
+     "rank": 1,
+     "rank_p": 0.0435,
+     "largest_earlier_window": "2004-2005",
+     "largest_earlier_shift_pct": 52.6
+    },
+    "without chanterelle": {
+     "did_pct": 76.6,
+     "windows": 23,
+     "rank": 1,
+     "rank_p": 0.0435,
+     "largest_earlier_window": "2003-2004",
+     "largest_earlier_shift_pct": 63.2
+    },
+    "without boletes": {
+     "did_pct": 70.3,
+     "windows": 23,
+     "rank": 1,
+     "rank_p": 0.0435,
+     "largest_earlier_window": "2003-2004",
+     "largest_earlier_shift_pct": 69.5
+    },
+    "without milkcaps": {
+     "did_pct": 81.3,
+     "windows": 23,
+     "rank": 1,
+     "rank_p": 0.0435,
+     "largest_earlier_window": "2003-2004",
+     "largest_earlier_shift_pct": 47.4
+    }
+   },
+   "5 years": {
+    "without bilberry": {
+     "did_pct": 50.7,
+     "windows": 20,
+     "rank": 2,
+     "rank_p": 0.1,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 63.8
+    },
+    "without lingonberry": {
+     "did_pct": 35.5,
+     "windows": 20,
+     "rank": 2,
+     "rank_p": 0.1,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 56.2
+    },
+    "without cloudberry": {
+     "did_pct": 48.4,
+     "windows": 20,
+     "rank": 2,
+     "rank_p": 0.1,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 51.1
+    },
+    "without chanterelle": {
+     "did_pct": 41.8,
+     "windows": 20,
+     "rank": 3,
+     "rank_p": 0.15,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 57.1
+    },
+    "without boletes": {
+     "did_pct": 40.9,
+     "windows": 20,
+     "rank": 2,
+     "rank_p": 0.1,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 56.1
+    },
+    "without milkcaps": {
+     "did_pct": 51.7,
+     "windows": 20,
+     "rank": 2,
+     "rank_p": 0.1,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 57.6
+    }
+   },
+   "10 years": {
+    "without bilberry": {
+     "did_pct": 37.6,
+     "windows": 15,
+     "rank": 4,
+     "rank_p": 0.2667,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 68.3
+    },
+    "without lingonberry": {
+     "did_pct": 28.5,
+     "windows": 15,
+     "rank": 4,
+     "rank_p": 0.2667,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 63.6
+    },
+    "without cloudberry": {
+     "did_pct": 40.8,
+     "windows": 15,
+     "rank": 3,
+     "rank_p": 0.2,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 64.7
+    },
+    "without chanterelle": {
+     "did_pct": 30.7,
+     "windows": 15,
+     "rank": 4,
+     "rank_p": 0.2667,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 67.9
+    },
+    "without boletes": {
+     "did_pct": 27.8,
+     "windows": 15,
+     "rank": 4,
+     "rank_p": 0.2667,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 64.3
+    },
+    "without milkcaps": {
+     "did_pct": 49.0,
+     "windows": 15,
+     "rank": 2,
+     "rank_p": 0.1333,
+     "largest_earlier_window": "2011-2012",
+     "largest_earlier_shift_pct": 64.4
+    }
+   }
+  },
+  "baseline_length": {
+   "2 years": {
+    "did_pct": 76.0,
+    "berry_shift_pct": 75.4,
+    "windows": 23,
+    "rank": 1,
+    "rank_p": 0.0435,
+    "largest_earlier_window": "2003-2004",
+    "largest_earlier_shift_pct": 59.8
+   },
+   "5 years": {
+    "did_pct": 44.7,
+    "berry_shift_pct": 49.2,
+    "windows": 20,
+    "rank": 2,
+    "rank_p": 0.1,
+    "largest_earlier_window": "2011-2012",
+    "largest_earlier_shift_pct": 56.9
+   },
+   "10 years": {
+    "did_pct": 35.5,
+    "berry_shift_pct": 48.7,
+    "windows": 15,
+    "rank": 4,
+    "rank_p": 0.2667,
+    "largest_earlier_window": "2011-2012",
+    "largest_earlier_shift_pct": 65.5
+   }
+  },
+  "null_controls_by_baseline": {
+   "2 years": {
+    "species_label_permutation": {
+     "assignments": 20,
+     "at_least_as_large": 1,
+     "p": 0.05
+    },
+    "year_shuffle_p": 0.0092,
+    "bootstrap_of_annual_gap_changes_p": {
+     "block_1": 0.00105,
+     "block_2": 5e-05
+    },
+    "injected_jump_share_ranked_first": {
+     "+0%": 0.05,
+     "+25%": 0.23,
+     "+50%": 0.45,
+     "+75%": 0.64,
+     "+100%": 0.91
+    }
+   },
+   "5 years": {
+    "species_label_permutation": {
+     "assignments": 20,
+     "at_least_as_large": 1,
+     "p": 0.05
+    },
+    "year_shuffle_p": 0.0306,
+    "bootstrap_of_annual_gap_changes_p": {
+     "block_1": 0.15944,
+     "block_2": 0.13799
+    },
+    "injected_jump_share_ranked_first": {
+     "+0%": 0.05,
+     "+25%": 0.16,
+     "+50%": 0.42,
+     "+75%": 0.79,
+     "+100%": 0.84
+    }
+   },
+   "10 years": {
+    "species_label_permutation": {
+     "assignments": 20,
+     "at_least_as_large": 1,
+     "p": 0.05
+    },
+    "year_shuffle_p": 0.0501,
+    "bootstrap_of_annual_gap_changes_p": {
+     "block_1": 0.27529,
+     "block_2": 0.24539
+    },
+    "injected_jump_share_ranked_first": {
+     "+0%": 0.07,
+     "+25%": 0.21,
+     "+50%": 0.43,
+     "+75%": 0.71,
+     "+100%": 0.86
+    }
+   },
+   "draws": 20000,
+   "seed": 20261227,
+   "sidedness": "All p values here are one-sided: the share of draws at least as large as the observed contrast.",
+   "bootstrap_input": "Yearly changes in the berry-mushroom log gap, 2001 to 2023, with their mean removed",
+   "reading": "The 2-year baseline flatters the jump, because 2022 and 2023 were cheap years for berries. The label test cannot go below 1/20, and species are not exchangeable: the three berries share buyers, pickers and shocks, so it is in effect one berry group against one mushroom group and weak descriptive evidence. The shuffle and bootstrap treat years or short blocks as independent and rest on 26 yearly values and 23 yearly changes, so their p values are optimistic."
+  },
+  "volume_change_pct_2024_25_vs_2022_23": {
+   "bilberry": -40.3,
+   "lingonberry": 0.4,
+   "cloudberry": -89.7,
+   "chanterelle": -32.2,
+   "boletes": 117.0,
+   "milkcaps": -58.5
+  },
+  "confounding": {
+   "foreign_picker_share_pct": {
+    "berries": {
+     "2018": 93,
+     "2019": 92,
+     "2020": 83,
+     "2021": 85,
+     "2022": 92,
+     "2023": 87,
+     "2024": 36,
+     "2025": 75
+    },
+    "mushrooms": {
+     "2018": 11,
+     "2019": 5,
+     "2020": 2,
+     "2021": 13,
+     "2022": 16,
+     "2023": 10,
+     "2024": 18,
+     "2025": 1
+    }
+   },
+   "visa_suspension": "Finland stopped receiving Thai berry pickers' Schengen visa applications before the 2024 season (MarSi 2024, p. 43)",
+   "employment_rule": "Gathering natural products, including wild berries, came under the Seasonal Workers Act on 2025-02-17 (MarSi 2025, p. 40)",
+   "inspections": "FCCA inspections took place in September 2023, one season before the 2024 price jump (FCCA release, 2026-05-27)",
+   "timing": "The inspections and the visa suspension came before the 2024 season. The employment rule was not yet in force during the 2024 harvest season; anticipation effects cannot be assessed with these data.",
+   "alleged_cartel_period": "2013-2023, so the 2, 5 and 10 year baselines all fall inside it",
+   "causal_claim": "none"
+  }
+ },
+ "marsi_series": {
+  "unit_price": "nominal EUR/kg paid to pickers, no VAT, no buyer commission",
+  "unit_volume": "tonnes",
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "price": {
+   "bilberry": [
+    1.61,
+    1.03,
+    1.29,
+    1.14,
+    1.32,
+    1.32,
+    2.18,
+    1.49,
+    1.85,
+    1.37,
+    1.6,
+    2.41,
+    1.79,
+    1.49,
+    1.71,
+    1.33,
+    1.17,
+    1.82,
+    1.87,
+    2.02,
+    2.05,
+    1.84,
+    1.36,
+    1.4,
+    2.31,
+    2.39
+   ],
+   "lingonberry": [
+    0.61,
+    0.71,
+    0.84,
+    0.75,
+    1.18,
+    0.7,
+    1.0,
+    0.87,
+    1.04,
+    1.04,
+    1.33,
+    1.53,
+    1.33,
+    1.16,
+    0.95,
+    1.07,
+    0.88,
+    0.88,
+    1.56,
+    1.35,
+    1.07,
+    0.88,
+    0.85,
+    0.86,
+    1.48,
+    1.9
+   ],
+   "cloudberry": [
+    7.32,
+    5.11,
+    8.8,
+    10.05,
+    8.16,
+    5.1,
+    5.92,
+    9.35,
+    7.57,
+    8.32,
+    8.33,
+    10.0,
+    12.93,
+    8.64,
+    12.08,
+    9.01,
+    7.51,
+    6.77,
+    10.49,
+    10.35,
+    10.1,
+    7.48,
+    6.26,
+    8.82,
+    10.39,
+    13.85
+   ],
+   "chanterelle": [
+    5.15,
+    6.0,
+    7.34,
+    6.19,
+    4.41,
+    5.22,
+    11.99,
+    5.24,
+    5.88,
+    5.76,
+    6.7,
+    6.39,
+    5.34,
+    6.17,
+    6.38,
+    6.83,
+    4.39,
+    5.49,
+    5.66,
+    6.2,
+    5.54,
+    6.64,
+    6.72,
+    5.32,
+    5.76,
+    6.24
+   ],
+   "boletes": [
+    3.27,
+    4.22,
+    3.33,
+    2.76,
+    3.67,
+    3.51,
+    2.88,
+    4.77,
+    4.63,
+    3.84,
+    3.42,
+    3.56,
+    3.0,
+    2.77,
+    2.58,
+    2.89,
+    2.51,
+    2.61,
+    2.97,
+    2.46,
+    2.6,
+    2.79,
+    2.88,
+    2.77,
+    2.88,
+    2.41
+   ],
+   "milkcaps": [
+    0.9,
+    2.2,
+    3.14,
+    2.08,
+    1.37,
+    1.03,
+    2.28,
+    1.98,
+    2.15,
+    1.95,
+    1.49,
+    1.85,
+    1.55,
+    1.79,
+    1.61,
+    1.98,
+    1.96,
+    1.81,
+    1.87,
+    2.84,
+    2.31,
+    2.13,
+    2.64,
+    2.77,
+    2.61,
+    3.13
+   ]
+  },
+  "volume": {
+   "bilberry": [
+    2423,
+    2924,
+    1222,
+    2217,
+    1402,
+    3111,
+    3339,
+    4928,
+    1747,
+    3015,
+    2780,
+    3102,
+    6817,
+    5008,
+    5866,
+    7200,
+    5512,
+    3617,
+    5855,
+    4239,
+    4736,
+    5292,
+    9360,
+    4018,
+    1161,
+    6832
+   ],
+   "lingonberry": [
+    3195,
+    4465,
+    3289,
+    5443,
+    1507,
+    8544,
+    2438,
+    5887,
+    4041,
+    3678,
+    6057,
+    8529,
+    8668,
+    10746,
+    2981,
+    9615,
+    11240,
+    5243,
+    2076,
+    5913,
+    7715,
+    10651,
+    8295,
+    5152,
+    3957,
+    9540
+   ],
+   "cloudberry": [
+    58,
+    358,
+    100,
+    77,
+    199,
+    321,
+    211,
+    37,
+    170,
+    74,
+    152,
+    100,
+    112,
+    146,
+    162,
+    160,
+    248,
+    222,
+    73,
+    64,
+    93,
+    232,
+    269,
+    81,
+    30,
+    6
+   ],
+   "chanterelle": [
+    15,
+    20,
+    7,
+    12,
+    9,
+    16,
+    3,
+    14,
+    10,
+    29,
+    5,
+    19,
+    17,
+    11,
+    10,
+    10,
+    39,
+    12,
+    16,
+    17,
+    39,
+    15,
+    36,
+    85,
+    61,
+    21
+   ],
+   "boletes": [
+    564,
+    275,
+    147,
+    1165,
+    153,
+    181,
+    375,
+    126,
+    357,
+    354,
+    747,
+    337,
+    136,
+    238,
+    369,
+    62,
+    383,
+    67,
+    275,
+    103,
+    461,
+    672,
+    41,
+    100,
+    27,
+    279
+   ],
+   "milkcaps": [
+    322,
+    255,
+    37,
+    446,
+    99,
+    152,
+    45,
+    172,
+    89,
+    154,
+    99,
+    285,
+    50,
+    51,
+    82,
+    77,
+    160,
+    122,
+    88,
+    18,
+    66,
+    79,
+    6,
+    35,
+    9,
+    8
+   ]
+  },
+  "bilberry_grades": {
+   "2025": {
+    "cleaned_tonnes": 171.3,
+    "cleaned_eur_per_kg": 3.596,
+    "uncleaned_eur_per_kg": 2.36,
+    "all_eur_per_kg": 2.39,
+    "uncleaned_tonnes": 6661.0,
+    "all_tonnes": 6832.0
+   },
+   "2024": {
+    "cleaned_tonnes": 73.0,
+    "cleaned_eur_per_kg": 4.863,
+    "uncleaned_eur_per_kg": 2.14,
+    "all_eur_per_kg": 2.31,
+    "uncleaned_tonnes": 1088.0,
+    "all_tonnes": 1161.0
+   }
+  },
+  "uncleaned_share_2025": 0.975,
+  "uncleaned_share_2025_basis": "Bilberries, uncleaned tonnes over all tonnes sold, MarSi 2025 p. 65"
+ },
+ "competition_records": {
+  "sweden": {
+   "case": "Konkurrensverket 586/2023",
+   "date": "2025-03-14",
+   "url": "https://www.konkurrensverket.se/globalassets/dokument/konkurrens/beslut/avskrivningsbeslut/23-0586.pdf",
+   "outcome": "Closed. The authority stated that closing is not a position on whether the conduct complied with the rules."
+  },
+  "finland": {
+   "case": "FCCA proposal to the Market Court",
+   "date": "2026-05-27",
+   "url": "https://www.kkv.fi/en/current/press-releases/the-fcca-proposes-approximately-eur-9-4-million-in-penalty-payments-for-a-cartel-in-the-wild-berry-sector/",
+   "proposed_penalties_eur": 9429159,
+   "alleged_period": "2013-2023",
+   "outcome": "Pending on the retrieved page. No final judgment was found."
+  }
+ },
+ "sources": [
+  {
+   "id": "marsi_2025",
+   "kind": "pdf",
+   "file": "data/marsi_2025.pdf",
+   "url": "https://www.ruokavirasto.fi/globalassets/tuet/elintarvikkeet/marsi-raportit/marjojen-ja-sienten-kauppaantulomaarat-2025-raportti.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "246385f4bd77429c0532134e7d049c1d972f1b8c46f229c25d878fa3f0261af6",
+   "bytes": 2602581
+  },
+  {
+   "id": "marsi_2024",
+   "kind": "pdf",
+   "file": "data/marsi_2024.pdf",
+   "url": "https://www.ruokavirasto.fi/globalassets/tuet/elintarvikkeet/marsi-raportit/marsi-2024-raportti.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:14Z",
+   "sha256": "00ce43db99b659a33217cef068d5f9774bfc04bcdb19676ebe60ba459e576ed6",
+   "bytes": 4145180
+  },
+  {
+   "id": "marsi_2017_appendix",
+   "kind": "pdf",
+   "file": "data/marsi_2017_appendix.pdf",
+   "url": "https://www.ruokavirasto.fi/globalassets/tuet/elintarvikkeet/marsi-raportit/marsi-2017-raportin-liitteet.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:16Z",
+   "sha256": "31d7cd3762255bcbfd932d8f1bb236af2afcd92ee5102d25e950c167685af21f",
+   "bytes": 1344592
+  },
+  {
+   "id": "kkv_se_586_2023",
+   "kind": "record",
+   "file": "data/konkurrensverket_586_2023.pdf",
+   "url": "https://www.konkurrensverket.se/globalassets/dokument/konkurrens/beslut/avskrivningsbeslut/23-0586.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:02:53Z",
+   "sha256": "91c09dc86916e764ff968ecccc522b33359d1697766f52ad35a4e8ddcaa054b7",
+   "bytes": 518788,
+   "note": "Retrieved with curl and its default user agent. A later request from fetch_data.py was refused with HTTP 403 and not retried under another identity."
+  },
+  {
+   "id": "kkv_fi_release",
+   "kind": "live",
+   "file": "data/kkv_fi_release_2026-05-27.html",
+   "url": "https://www.kkv.fi/en/current/press-releases/the-fcca-proposes-approximately-eur-9-4-million-in-penalty-payments-for-a-cartel-in-the-wild-berry-sector/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "7f8c74f51ffc314633c2d5c1b74d5fe5657d1d8203efddbf89e4e1ac78cd9aec",
+   "bytes": 117526
+  },
+  {
+   "id": "vat_se",
+   "kind": "live",
+   "file": "data/regeringen_food_vat.html",
+   "url": "https://www.regeringen.se/pressmeddelanden/2026/09/livsmedelspriserna-sjonk-med-55-procent-efter-halveringen-av-matmomsen/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "521b326b548dbb6cdb28ee03f9b3eaa94c135010ba1b57692a211afa3ce45957",
+   "bytes": 21278
+  },
+  {
+   "id": "ecb_annual",
+   "kind": "live",
+   "file": "data/ecb_eursek_annual.csv",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.SEK.EUR.SP00.A?startPeriod=2012&format=csvdata",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:12Z",
+   "sha256": "e8a7b856bab50eebe638dcc403b10f1136b4ceddb367dc1136052400cff73b2e",
+   "bytes": 3282
+  },
+  {
+   "id": "ecb_monthly",
+   "kind": "live",
+   "file": "data/ecb_eursek_monthly.csv",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.SEK.EUR.SP00.A?startPeriod=2024-01&format=csvdata",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:15Z",
+   "sha256": "fc32118aded749bcd46042a714f5d87444a69162dbfe48a5c55bfe8d31e2d16a",
+   "bytes": 8106
+  },
+  {
+   "id": "comext_monthly",
+   "kind": "live",
+   "file": "data/comext_monthly_08119050.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=SE&reporter=FI&product=08119050&flow=1&flow=2&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2025-01&untilTimePeriod=2026-12",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "1ed07088ef512538bd6bf08c7a6dcf921c986c41853658359ae5a49dcf3d86bf",
+   "bytes": 7306
+  },
+  {
+   "id": "comext_SE_imports",
+   "kind": "live",
+   "file": "data/comext_annual_SE_imports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=SE&flow=1&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "7a750b7278ce3107729f55c1cf9dc10fa5d9d1ab610ac7ae872b811b21da8a0c",
+   "bytes": 4207
+  },
+  {
+   "id": "comext_SE_exports",
+   "kind": "live",
+   "file": "data/comext_annual_SE_exports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=SE&flow=2&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:13Z",
+   "sha256": "184f8beea25d7c402090a88d49150f2edb934662ba2969a0d020e14a16ff1808",
+   "bytes": 4266
+  },
+  {
+   "id": "comext_FI_imports",
+   "kind": "live",
+   "file": "data/comext_annual_FI_imports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=FI&flow=1&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:14Z",
+   "sha256": "02d5d67f7db56a081cbe0646ae960cd77d85c0fffc02672124271bae6f67f2c9",
+   "bytes": 4500
+  },
+  {
+   "id": "comext_FI_exports",
+   "kind": "live",
+   "file": "data/comext_annual_FI_exports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=FI&flow=2&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:16Z",
+   "sha256": "dd8ba510f05737c9982a3f5338dc68366179e1e94cffe55ca72c7dbef4118459",
+   "bytes": 3966
+  },
+  {
+   "id": "mathem_9893",
+   "kind": "live",
+   "file": "data/mathem_9893-blabar-klass1.html",
+   "url": "https://www.mathem.se/se/products/9893-blabar-klass1/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "65b191bd7730a6c4bcba03c9c7160e71234cfa73c21d8f204ede4c03d7f26512",
+   "bytes": 453747
+  },
+  {
+   "id": "mathem_15864",
+   "kind": "live",
+   "file": "data/mathem_15864-blabar-klass1.html",
+   "url": "https://www.mathem.se/se/products/15864-blabar-klass1/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "84dc6256c33880c0e934615122ee7d30d33c51c41e2fff3f987c148b1cb19422",
+   "bytes": 437371
+  },
+  {
+   "id": "mathem_9173",
+   "kind": "live",
+   "file": "data/mathem_9173-magnihill-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/9173-magnihill-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:13Z",
+   "sha256": "e0c4e5cf8ebe93ace979509a9cbe324e232929da93b000a3e6ecd82851b4e163",
+   "bytes": 558441
+  },
+  {
+   "id": "mathem_13435",
+   "kind": "live",
+   "file": "data/mathem_13435-magnihill-blabar-frysta-eko-krav.html",
+   "url": "https://www.mathem.se/se/products/13435-magnihill-blabar-frysta-eko-krav/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:15Z",
+   "sha256": "4776f01e6175383dfb1083fab0033e0050a14afe5da1a72bf1222e59b91a78c4",
+   "bytes": 593208
+  },
+  {
+   "id": "mathem_6588",
+   "kind": "live",
+   "file": "data/mathem_6588-garant-eko-blabar-eko-krav-fryst.html",
+   "url": "https://www.mathem.se/se/products/6588-garant-eko-blabar-eko-krav-fryst/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:16Z",
+   "sha256": "4225c900fe4daf6938986499addf6669a1f73b2a175c3fcbd8a226ba1d4ecfd4",
+   "bytes": 596541
+  },
+  {
+   "id": "mathem_69936",
+   "kind": "live",
+   "file": "data/mathem_69936-finnerodja-vilda-blabar-eko-krav-fryst.html",
+   "url": "https://www.mathem.se/se/products/69936-finnerodja-vilda-blabar-eko-krav-fryst/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:18Z",
+   "sha256": "ea425c3660c4165c90a4c1ba5738428fad8438595e1f01bd2ef4480084207ab3",
+   "bytes": 292271
+  },
+  {
+   "id": "mathem_8915",
+   "kind": "live",
+   "file": "data/mathem_8915-eldorado-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/8915-eldorado-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:19Z",
+   "sha256": "ddb992e2a8ab7589ab75258c38521fadb39fce499000306df0a9cdba828828cd",
+   "bytes": 522844
+  },
+  {
+   "id": "mathem_5457",
+   "kind": "live",
+   "file": "data/mathem_5457-garant-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/5457-garant-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:21Z",
+   "sha256": "c47d437fbac204f5f7262bb45b4c43a7f124d183d38c1811c1bbfb011f000e3b",
+   "bytes": 549209
+  },
+  {
+   "id": "mathem_64825",
+   "kind": "live",
+   "file": "data/mathem_64825-eldorado-odlade-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/64825-eldorado-odlade-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:23Z",
+   "sha256": "9e2e467619101284957fff5767404a1a3fbae05e5f9e0893e8b1e9e494bede3d",
+   "bytes": 514820
+  },
+  {
+   "id": "mathem_5578",
+   "kind": "live",
+   "file": "data/mathem_5578-garant-stora-blabar-odlade-frysta.html",
+   "url": "https://www.mathem.se/se/products/5578-garant-stora-blabar-odlade-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:24Z",
+   "sha256": "cd7fd64a9e90fc51ae5965dd0a6930da46fe91e689ad678ffbf7a961962a8778",
+   "bytes": 551614
+  },
+  {
+   "id": "probe_coop_fresh",
+   "kind": "probe",
+   "file": "data/probe_coop_fresh.html",
+   "url": "https://www.coop.se/handla/varor/frukt-gronsaker/frukt-bar/bar/blabar-7340007910807",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "f44b927266d6ab234495f88099dff155ab6975a69f753d74570daa85ed124b5d",
+   "bytes": 78382
+  },
+  {
+   "id": "probe_coop_frozen_swedish",
+   "kind": "probe",
+   "file": "data/probe_coop_frozen_swedish.html",
+   "url": "https://www.coop.se/handla/varor/frys/bar-frukt/blabar/svenska-blabar-eko-7340191174337",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:12Z",
+   "sha256": "0111bcc18d49c8d43534e7bd57c9b4fc2c751d68ffd16295d137cc6677826f98",
+   "bytes": 78382
+  },
+  {
+   "id": "probe_hemkop",
+   "kind": "probe",
+   "file": "data/probe_hemkop.html",
+   "url": "https://www.hemkop.se/produkt/Blabar-100658012_ST",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "95f6ce660e0e4cc1c25550169a48a0cab020a5186fa36a14a7deed029cec8b42",
+   "bytes": 235797
+  },
+  {
+   "id": "probe_citygross",
+   "kind": "probe",
+   "file": "data/probe_citygross.html",
+   "url": "https://www.citygross.se/matvaror/fryst/frysta-bar-och-frukt",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "9523b087144311f400e3f4d3250962d3d17564b6a0a396e466e3b51c7db5f176",
+   "bytes": 32578
+  },
+  {
+   "id": "probe_ica",
+   "kind": "probe",
+   "file": "data/probe_ica.html",
+   "url": "https://handlaprivatkund.ica.se/stores/1003777/search?q=bl%C3%A5b%C3%A4r",
+   "http_status": 403,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "1151cfb83e879cbc888a2015c478e14a3ee52140400c53c1ced44188b1384b23",
+   "bytes": 919
+  },
+  {
+   "id": "mathem_sitemap",
+   "kind": "live",
+   "file": "data/mathem_sitemap_blabar_urls.txt",
+   "url": "https://www.mathem.se/sitemap.xml",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:41Z",
+   "sha256": "8b84d47c3f72bca68095af853bddc833038c74310df46ab6dc14a87b99152fb7",
+   "bytes": 8491
+  }
+ ],
+ "run": {
+  "shelf_prices_read_from": "saved pages",
+  "files_verified": 29,
+  "checks_skipped": [],
+  "checks": [
+   {
+    "check": "protocol text matches its recorded checksum",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "protocol asks for ten matched pairs",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/marsi_2025.pdf",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/marsi_2024.pdf",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/marsi_2017_appendix.pdf",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/konkurrensverket_586_2023.pdf",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/kkv_fi_release_2026-05-27.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/regeringen_food_vat.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/ecb_eursek_annual.csv",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/ecb_eursek_monthly.csv",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/comext_monthly_08119050.json",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/comext_annual_SE_imports.json",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/comext_annual_SE_exports.json",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/comext_annual_FI_imports.json",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/comext_annual_FI_exports.json",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_9893-blabar-klass1.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_15864-blabar-klass1.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_9173-magnihill-blabar-frysta.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_13435-magnihill-blabar-frysta-eko-krav.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_6588-garant-eko-blabar-eko-krav-fryst.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_69936-finnerodja-vilda-blabar-eko-krav-fryst.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_8915-eldorado-blabar-frysta.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_5457-garant-blabar-frysta.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_64825-eldorado-odlade-blabar-frysta.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_5578-garant-stora-blabar-odlade-frysta.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/probe_coop_fresh.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/probe_coop_frozen_swedish.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/probe_hemkop.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/probe_citygross.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/probe_ica.html",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sha256 data/mathem_sitemap_blabar_urls.txt",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "36 annual bars for bilberry",
+    "pass": true,
+    "detail": "36"
+   },
+   {
+    "check": "36 annual bars for lingonberry",
+    "pass": true,
+    "detail": "36"
+   },
+   {
+    "check": "36 annual bars for cloudberry",
+    "pass": true,
+    "detail": "36"
+   },
+   {
+    "check": "36 annual bars for boletes",
+    "pass": true,
+    "detail": "36"
+   },
+   {
+    "check": "36 annual bars for milkcaps",
+    "pass": true,
+    "detail": "36"
+   },
+   {
+    "check": "36 annual bars for chanterelle",
+    "pass": true,
+    "detail": "36"
+   },
+   {
+    "check": "26 annual prices for bilberry",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "26 annual prices for lingonberry",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "26 annual prices for cloudberry",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "26 annual prices for chanterelle",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "26 annual prices for boletes",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "26 annual prices for milkcaps",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "prices 2015-2025 match pages 30 and 32",
+    "pass": true,
+    "detail": "known misprint: [('cloudberry', 2025)]"
+   },
+   {
+    "check": "volumes 2015-2025 match pages 16 and 24",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "three mushroom groups never exceed the all-mushroom chart, 2000-2025",
+    "pass": true,
+    "detail": "remainder 4 to 122 t"
+   },
+   {
+    "check": "2015 remainder equals the other mushrooms listed on page 63",
+    "pass": true,
+    "detail": "17 t"
+   },
+   {
+    "check": "real prices are in 2025 euros",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "page 64 names the deflator",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "bilberry volumes 2009-2015 match the 2017 appendix",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "2017 appendix prints euros in its 2017 kg column",
+    "pass": true,
+    "detail": "6576770 equals 1000 x 6576.8 euros, so the 2016-2017 columns are not used"
+   },
+   {
+    "check": "cleaned and uncleaned tonnes add up 2025",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "grade table total 2025",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "cleaned and uncleaned tonnes add up 2024",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "grade table total 2024",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "foreign share of berries 87, 36, 75% in 2023-2025",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 9893-blabar-klass1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 9893-blabar-klass1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 9893-blabar-klass1",
+    "pass": true,
+    "detail": "343.6 SEK/kg"
+   },
+   {
+    "check": "retail in stock 9893-blabar-klass1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 15864-blabar-klass1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 15864-blabar-klass1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 15864-blabar-klass1",
+    "pass": true,
+    "detail": "323.17 SEK/kg"
+   },
+   {
+    "check": "retail in stock 15864-blabar-klass1",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 9173-magnihill-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 9173-magnihill-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 9173-magnihill-blabar-frysta",
+    "pass": true,
+    "detail": "165.9 SEK/kg"
+   },
+   {
+    "check": "retail in stock 9173-magnihill-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 13435-magnihill-blabar-frysta-eko-krav",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 13435-magnihill-blabar-frysta-eko-krav",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 13435-magnihill-blabar-frysta-eko-krav",
+    "pass": true,
+    "detail": "199.8 SEK/kg"
+   },
+   {
+    "check": "retail in stock 13435-magnihill-blabar-frysta-eko-krav",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 6588-garant-eko-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 6588-garant-eko-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "6588 never says wild and its KRAV text says grown",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 6588-garant-eko-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": "155.56 SEK/kg"
+   },
+   {
+    "check": "retail in stock 6588-garant-eko-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 69936-finnerodja-vilda-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 69936-finnerodja-vilda-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 69936-finnerodja-vilda-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": "159.0 SEK/kg"
+   },
+   {
+    "check": "retail in stock 69936-finnerodja-vilda-blabar-eko-krav-fryst",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 8915-eldorado-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 8915-eldorado-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 8915-eldorado-blabar-frysta",
+    "pass": true,
+    "detail": "106.56 SEK/kg"
+   },
+   {
+    "check": "retail in stock 8915-eldorado-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 5457-garant-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 5457-garant-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 5457-garant-blabar-frysta",
+    "pass": true,
+    "detail": "133.11 SEK/kg"
+   },
+   {
+    "check": "retail in stock 5457-garant-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 64825-eldorado-odlade-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 64825-eldorado-odlade-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 64825-eldorado-odlade-blabar-frysta",
+    "pass": true,
+    "detail": "83.9 SEK/kg"
+   },
+   {
+    "check": "retail in stock 64825-eldorado-odlade-blabar-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "in shop sitemap 5578-garant-stora-blabar-odlade-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail wording 5578-garant-stora-blabar-odlade-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit price 5578-garant-stora-blabar-odlade-frysta",
+    "pass": true,
+    "detail": "113.33 SEK/kg"
+   },
+   {
+    "check": "retail in stock 5578-garant-stora-blabar-odlade-frysta",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail_snapshot.json matches its recorded checksum",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail_snapshot.json has the manifest's snapshot date",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail_snapshot.json equals a new extraction from the saved pages",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "every retail row points to its page hash in the manifest",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail rows are the ten listed items in their stated classes",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "retail unit prices follow from price and pack size",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no price matched in the visible text of any probe page",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "equal-size pairs have equal pack sizes",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "shelf steps multiply to the raw ratio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "August 2025 anomaly is far below the picker price",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "Swedish 2025 monthly import values add up to the annual value",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "bar cannot be met even in the best case",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "sitemap entries are unique and cover every kept item",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "reviewed sitemap covers every near-miss item",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "a common deflator leaves the berry-mushroom contrast unchanged",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "the fall in the deflator explains the real berry rise",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "gap series reproduces the contrast, 2-year baseline",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "gap series reproduces the contrast, 5-year baseline",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "gap series reproduces the contrast, 10-year baseline",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "FCCA release dates the inspections to September 2023",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "FCCA release: date, amount, period and pending Market Court decision",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "Swedish food VAT is 6% from 2026-04-01 to 2027-12-31",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "MarSi 2024 p. 43 records the visa suspension",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "MarSi 2025 p. 40 records the seasonal work rule",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "Konkurrensverket 586/2023: closed, no position on legality",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ }
+}

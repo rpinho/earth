@@ -1,0 +1,295 @@
+{
+ "files": [
+  {
+   "id": "marsi_2025",
+   "kind": "pdf",
+   "file": "data/marsi_2025.pdf",
+   "url": "https://www.ruokavirasto.fi/globalassets/tuet/elintarvikkeet/marsi-raportit/marjojen-ja-sienten-kauppaantulomaarat-2025-raportti.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "246385f4bd77429c0532134e7d049c1d972f1b8c46f229c25d878fa3f0261af6",
+   "bytes": 2602581
+  },
+  {
+   "id": "marsi_2024",
+   "kind": "pdf",
+   "file": "data/marsi_2024.pdf",
+   "url": "https://www.ruokavirasto.fi/globalassets/tuet/elintarvikkeet/marsi-raportit/marsi-2024-raportti.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:14Z",
+   "sha256": "00ce43db99b659a33217cef068d5f9774bfc04bcdb19676ebe60ba459e576ed6",
+   "bytes": 4145180
+  },
+  {
+   "id": "marsi_2017_appendix",
+   "kind": "pdf",
+   "file": "data/marsi_2017_appendix.pdf",
+   "url": "https://www.ruokavirasto.fi/globalassets/tuet/elintarvikkeet/marsi-raportit/marsi-2017-raportin-liitteet.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:16Z",
+   "sha256": "31d7cd3762255bcbfd932d8f1bb236af2afcd92ee5102d25e950c167685af21f",
+   "bytes": 1344592
+  },
+  {
+   "id": "kkv_se_586_2023",
+   "kind": "record",
+   "file": "data/konkurrensverket_586_2023.pdf",
+   "url": "https://www.konkurrensverket.se/globalassets/dokument/konkurrens/beslut/avskrivningsbeslut/23-0586.pdf",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:02:53Z",
+   "sha256": "91c09dc86916e764ff968ecccc522b33359d1697766f52ad35a4e8ddcaa054b7",
+   "bytes": 518788,
+   "note": "Retrieved with curl and its default user agent. A later request from fetch_data.py was refused with HTTP 403 and not retried under another identity."
+  },
+  {
+   "id": "kkv_fi_release",
+   "kind": "live",
+   "file": "data/kkv_fi_release_2026-05-27.html",
+   "url": "https://www.kkv.fi/en/current/press-releases/the-fcca-proposes-approximately-eur-9-4-million-in-penalty-payments-for-a-cartel-in-the-wild-berry-sector/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "7f8c74f51ffc314633c2d5c1b74d5fe5657d1d8203efddbf89e4e1ac78cd9aec",
+   "bytes": 117526
+  },
+  {
+   "id": "vat_se",
+   "kind": "live",
+   "file": "data/regeringen_food_vat.html",
+   "url": "https://www.regeringen.se/pressmeddelanden/2026/09/livsmedelspriserna-sjonk-med-55-procent-efter-halveringen-av-matmomsen/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "521b326b548dbb6cdb28ee03f9b3eaa94c135010ba1b57692a211afa3ce45957",
+   "bytes": 21278
+  },
+  {
+   "id": "ecb_annual",
+   "kind": "live",
+   "file": "data/ecb_eursek_annual.csv",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.SEK.EUR.SP00.A?startPeriod=2012&format=csvdata",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:12Z",
+   "sha256": "e8a7b856bab50eebe638dcc403b10f1136b4ceddb367dc1136052400cff73b2e",
+   "bytes": 3282
+  },
+  {
+   "id": "ecb_monthly",
+   "kind": "live",
+   "file": "data/ecb_eursek_monthly.csv",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.SEK.EUR.SP00.A?startPeriod=2024-01&format=csvdata",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:15Z",
+   "sha256": "fc32118aded749bcd46042a714f5d87444a69162dbfe48a5c55bfe8d31e2d16a",
+   "bytes": 8106
+  },
+  {
+   "id": "comext_monthly",
+   "kind": "live",
+   "file": "data/comext_monthly_08119050.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=M&reporter=SE&reporter=FI&product=08119050&flow=1&flow=2&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2025-01&untilTimePeriod=2026-12",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "1ed07088ef512538bd6bf08c7a6dcf921c986c41853658359ae5a49dcf3d86bf",
+   "bytes": 7306
+  },
+  {
+   "id": "comext_SE_imports",
+   "kind": "live",
+   "file": "data/comext_annual_SE_imports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=SE&flow=1&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "7a750b7278ce3107729f55c1cf9dc10fa5d9d1ab610ac7ae872b811b21da8a0c",
+   "bytes": 4207
+  },
+  {
+   "id": "comext_SE_exports",
+   "kind": "live",
+   "file": "data/comext_annual_SE_exports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=SE&flow=2&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:13Z",
+   "sha256": "184f8beea25d7c402090a88d49150f2edb934662ba2969a0d020e14a16ff1808",
+   "bytes": 4266
+  },
+  {
+   "id": "comext_FI_imports",
+   "kind": "live",
+   "file": "data/comext_annual_FI_imports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=FI&flow=1&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:14Z",
+   "sha256": "02d5d67f7db56a081cbe0646ae960cd77d85c0fffc02672124271bae6f67f2c9",
+   "bytes": 4500
+  },
+  {
+   "id": "comext_FI_exports",
+   "kind": "live",
+   "file": "data/comext_annual_FI_exports.json",
+   "url": "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409?freq=A&reporter=FI&flow=2&product=08119050&product=08104030&product=08104050&partner=WORLD&partner=FI&partner=SE&sinceTimePeriod=2013&untilTimePeriod=2025",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:16Z",
+   "sha256": "dd8ba510f05737c9982a3f5338dc68366179e1e94cffe55ca72c7dbef4118459",
+   "bytes": 3966
+  },
+  {
+   "id": "mathem_9893",
+   "kind": "live",
+   "file": "data/mathem_9893-blabar-klass1.html",
+   "url": "https://www.mathem.se/se/products/9893-blabar-klass1/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "65b191bd7730a6c4bcba03c9c7160e71234cfa73c21d8f204ede4c03d7f26512",
+   "bytes": 453747
+  },
+  {
+   "id": "mathem_15864",
+   "kind": "live",
+   "file": "data/mathem_15864-blabar-klass1.html",
+   "url": "https://www.mathem.se/se/products/15864-blabar-klass1/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "84dc6256c33880c0e934615122ee7d30d33c51c41e2fff3f987c148b1cb19422",
+   "bytes": 437371
+  },
+  {
+   "id": "mathem_9173",
+   "kind": "live",
+   "file": "data/mathem_9173-magnihill-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/9173-magnihill-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:13Z",
+   "sha256": "e0c4e5cf8ebe93ace979509a9cbe324e232929da93b000a3e6ecd82851b4e163",
+   "bytes": 558441
+  },
+  {
+   "id": "mathem_13435",
+   "kind": "live",
+   "file": "data/mathem_13435-magnihill-blabar-frysta-eko-krav.html",
+   "url": "https://www.mathem.se/se/products/13435-magnihill-blabar-frysta-eko-krav/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:15Z",
+   "sha256": "4776f01e6175383dfb1083fab0033e0050a14afe5da1a72bf1222e59b91a78c4",
+   "bytes": 593208
+  },
+  {
+   "id": "mathem_6588",
+   "kind": "live",
+   "file": "data/mathem_6588-garant-eko-blabar-eko-krav-fryst.html",
+   "url": "https://www.mathem.se/se/products/6588-garant-eko-blabar-eko-krav-fryst/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:16Z",
+   "sha256": "4225c900fe4daf6938986499addf6669a1f73b2a175c3fcbd8a226ba1d4ecfd4",
+   "bytes": 596541
+  },
+  {
+   "id": "mathem_69936",
+   "kind": "live",
+   "file": "data/mathem_69936-finnerodja-vilda-blabar-eko-krav-fryst.html",
+   "url": "https://www.mathem.se/se/products/69936-finnerodja-vilda-blabar-eko-krav-fryst/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:18Z",
+   "sha256": "ea425c3660c4165c90a4c1ba5738428fad8438595e1f01bd2ef4480084207ab3",
+   "bytes": 292271
+  },
+  {
+   "id": "mathem_8915",
+   "kind": "live",
+   "file": "data/mathem_8915-eldorado-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/8915-eldorado-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:19Z",
+   "sha256": "ddb992e2a8ab7589ab75258c38521fadb39fce499000306df0a9cdba828828cd",
+   "bytes": 522844
+  },
+  {
+   "id": "mathem_5457",
+   "kind": "live",
+   "file": "data/mathem_5457-garant-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/5457-garant-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:21Z",
+   "sha256": "c47d437fbac204f5f7262bb45b4c43a7f124d183d38c1811c1bbfb011f000e3b",
+   "bytes": 549209
+  },
+  {
+   "id": "mathem_64825",
+   "kind": "live",
+   "file": "data/mathem_64825-eldorado-odlade-blabar-frysta.html",
+   "url": "https://www.mathem.se/se/products/64825-eldorado-odlade-blabar-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:23Z",
+   "sha256": "9e2e467619101284957fff5767404a1a3fbae05e5f9e0893e8b1e9e494bede3d",
+   "bytes": 514820
+  },
+  {
+   "id": "mathem_5578",
+   "kind": "live",
+   "file": "data/mathem_5578-garant-stora-blabar-odlade-frysta.html",
+   "url": "https://www.mathem.se/se/products/5578-garant-stora-blabar-odlade-frysta/",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:24Z",
+   "sha256": "cd7fd64a9e90fc51ae5965dd0a6930da46fe91e689ad678ffbf7a961962a8778",
+   "bytes": 551614
+  },
+  {
+   "id": "probe_coop_fresh",
+   "kind": "probe",
+   "file": "data/probe_coop_fresh.html",
+   "url": "https://www.coop.se/handla/varor/frukt-gronsaker/frukt-bar/bar/blabar-7340007910807",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "f44b927266d6ab234495f88099dff155ab6975a69f753d74570daa85ed124b5d",
+   "bytes": 78382
+  },
+  {
+   "id": "probe_coop_frozen_swedish",
+   "kind": "probe",
+   "file": "data/probe_coop_frozen_swedish.html",
+   "url": "https://www.coop.se/handla/varor/frys/bar-frukt/blabar/svenska-blabar-eko-7340191174337",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:12Z",
+   "sha256": "0111bcc18d49c8d43534e7bd57c9b4fc2c751d68ffd16295d137cc6677826f98",
+   "bytes": 78382
+  },
+  {
+   "id": "probe_hemkop",
+   "kind": "probe",
+   "file": "data/probe_hemkop.html",
+   "url": "https://www.hemkop.se/produkt/Blabar-100658012_ST",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:10Z",
+   "sha256": "95f6ce660e0e4cc1c25550169a48a0cab020a5186fa36a14a7deed029cec8b42",
+   "bytes": 235797
+  },
+  {
+   "id": "probe_citygross",
+   "kind": "probe",
+   "file": "data/probe_citygross.html",
+   "url": "https://www.citygross.se/matvaror/fryst/frysta-bar-och-frukt",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "9523b087144311f400e3f4d3250962d3d17564b6a0a396e466e3b51c7db5f176",
+   "bytes": 32578
+  },
+  {
+   "id": "probe_ica",
+   "kind": "probe",
+   "file": "data/probe_ica.html",
+   "url": "https://handlaprivatkund.ica.se/stores/1003777/search?q=bl%C3%A5b%C3%A4r",
+   "http_status": 403,
+   "retrieved_utc": "2026-12-27T22:07:11Z",
+   "sha256": "1151cfb83e879cbc888a2015c478e14a3ee52140400c53c1ced44188b1384b23",
+   "bytes": 919
+  },
+  {
+   "id": "mathem_sitemap",
+   "kind": "live",
+   "file": "data/mathem_sitemap_blabar_urls.txt",
+   "url": "https://www.mathem.se/sitemap.xml",
+   "http_status": 200,
+   "retrieved_utc": "2026-12-27T22:07:41Z",
+   "sha256": "8b84d47c3f72bca68095af853bddc833038c74310df46ab6dc14a87b99152fb7",
+   "bytes": 8491
+  }
+ ]
+}

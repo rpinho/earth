@@ -1,0 +1,22 @@
+{
+ "about": "Test protocol for the wild bilberry price study, fixed on 2026-12-19 at 02:17 UTC, eight days before this data snapshot. The 'protocol' block is an unedited copy, including workflow fields that do not affect the analysis, so that its checksum can be verified.",
+ "checksum_rule": "SHA-256 of json.dumps(protocol, sort_keys=True) in Python",
+ "limits": "The checksum shows the text matches our own record. It was not registered with an outside service, so the date rests on that record. A pilot had already fetched four of the ten Mathem listings used here, with their prices, just before.",
+ "protocol": {
+  "created": "2026-12-19T02:17:48.786380+00:00",
+  "problem": "Do Swedish wild bilberry retail price premiums persist after matching species, season and processing?",
+  "metric": "Median matched retail to first-sale price ratio per kilogram",
+  "dev_set": "Swedish public price and trade sources through 2026",
+  "hidden_test": "New Swedish harvest season matched lots in 2027",
+  "deadline": "2027-12-19T02:17:48.786380+00:00",
+  "submissions": 1,
+  "submission_rules": "Single private evaluation only. No external submissions, contact or publication.",
+  "test": "Compare matched fresh or frozen products with like-for-like first sales using consistent tax and weight bases",
+  "bar": "Require ten matched pairs and a lower confidence bound above one after documented costs. No inference about collusion from prices alone",
+  "selection_board": "independent-sealed-selector",
+  "worker_sealed_access": false,
+  "public_board_selection": false,
+  "selection_policy_sha256": "d7aeefd8e99c5a857c66e75652b578c6c05852a685d2d72feee44e94eaf4c905"
+ },
+ "protocol_sha256": "0f37c316e56ce2e7685e08b0765baa280f79dfb24bec0921802ffdf2db269228"
+}
