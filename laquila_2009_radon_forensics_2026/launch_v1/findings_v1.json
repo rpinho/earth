@@ -1,0 +1,26 @@
+{
+  "findings": [
+    {
+      "id": "laquila_21yr_radon_and_swarms",
+      "headline": "After 21 years of Italian earthquake data, 0/7 radon stations beat weather or chance, and L'Aquila's foreshock pattern fired 4 false alarms for every 1 hit while missing Amatrice 2016.",
+      "concrete_number": true,
+      "human_story": true,
+      "scroll": 9,
+      "dm_share": 8,
+      "comment_war": 9,
+      "portable": 9
+    },
+    {
+      "id": "radon_weather_confounding",
+      "headline": "Weather and seasons explain up to 60% of Italian radon variance; station CTTR 10.9 km from Amatrice 2016 scored worse than random.",
+      "concrete_number": true,
+      "human_story": true
+    },
+    {
+      "id": "laquila_b_value_false_alarm",
+      "headline": "L'Aquila's foreshock b-value dropped 1.07 to 0.74, yet matching Central Italy swarms had an 80% 21-year false-alarm rate.",
+      "concrete_number": true,
+      "human_story": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "account": "@rpinho_sci",
+  "status": "DRAFT_DO_NOT_POST",
+  "study": "laquila_2009_radon_forensics_2026",
+  "zenodo_doi": "10.5281/zenodo.25717423",
+  "benchmark_receipt": "benchmark_receipt.json",
+  "post1": "After 21 years of Italian earthquake data, 0/7 radon stations beat weather or chance, and L'Aquila's foreshock pattern fired 4 false alarms for every 1 hit. Across 15,561 radon station-days and 257,387 INGV quakes, the same swarm rule also missed Amatrice 2016.",
+  "posts": [
+    {
+      "index": 1,
+      "type": "post",
+      "media": "card1_laquila_radon_eli5_pal256.png",
+      "text": "After 21 years of Italian earthquake data, 0/7 radon stations beat weather or chance, and L'Aquila's foreshock pattern fired 4 false alarms for every 1 hit. Across 15,561 radon station-days and 257,387 INGV quakes, the same swarm rule also missed Amatrice 2016."
+    },
+    {
+      "index": 2,
+      "type": "reply",
+      "media": "../figures/laquila_2009_forensics_v1_pal256.png",
+      "text": "Weather and seasons explain up to 60% of radon variance. Station CTTR, 10.9 km from Amatrice 2016, scored worse than random (p = 0.614)."
+    },
+    {
+      "index": 3,
+      "type": "reply",
+      "media": null,
+      "text": "L'Aquila's foreshock b-value dropped 1.07 to 0.74, yet matching swarms had an 80% 21-year false-alarm rate. Code and data: https://github.com/rpinho/earth/tree/main/laquila_2009_radon_forensics_2026 DOI: https://doi.org/10.5281/zenodo.25717423"
+    }
+  ]
+}
