@@ -1,0 +1,99 @@
+{
+  "catoctin_md": {
+    "site": "Catoctin Mountain Forest (Iron Furnace), MD",
+    "lat": 39.585,
+    "lon": -77.455,
+    "canopy_frac": 0.995,
+    "elev_min_m": 225.5,
+    "elev_max_m": 429.9,
+    "candidate_flat_bench_anomalies_1km2": 117,
+    "median_bench_relief_m": 1.04,
+    "historical_registry_status": "Known historic industrial landscape (Catoctin Furnace charcoal hearth district, Frederick Co., MD; late 18th-19th c., adjacent to NRHP Catoctin Furnace Historic District)"
+  },
+  "san_felasco_fl": {
+    "site": "San Felasco Hammock Karst Woods, FL",
+    "lat": 29.735,
+    "lon": -82.455,
+    "canopy_frac": 0.978,
+    "elev_min_m": 32.7,
+    "elev_max_m": 56.5,
+    "closed_depressions_ge_1m_deep": 31,
+    "max_sinkhole_depth_m": 7.04,
+    "max_sinkhole_diam_m": 94.8,
+    "median_sinkhole_diam_m": 33.4,
+    "top_10_sinkholes": [
+      {
+        "area_m2": 1525,
+        "eq_diam_m": 44.1,
+        "depth_m": 7.04
+      },
+      {
+        "area_m2": 846,
+        "eq_diam_m": 32.8,
+        "depth_m": 6.38
+      },
+      {
+        "area_m2": 7061,
+        "eq_diam_m": 94.8,
+        "depth_m": 4.8
+      },
+      {
+        "area_m2": 5903,
+        "eq_diam_m": 86.7,
+        "depth_m": 4.08
+      },
+      {
+        "area_m2": 1288,
+        "eq_diam_m": 40.5,
+        "depth_m": 3.56
+      },
+      {
+        "area_m2": 875,
+        "eq_diam_m": 33.4,
+        "depth_m": 3.5
+      },
+      {
+        "area_m2": 1362,
+        "eq_diam_m": 41.6,
+        "depth_m": 3.3
+      },
+      {
+        "area_m2": 1499,
+        "eq_diam_m": 43.7,
+        "depth_m": 3.17
+      },
+      {
+        "area_m2": 4282,
+        "eq_diam_m": 73.8,
+        "depth_m": 3.16
+      },
+      {
+        "area_m2": 2155,
+        "eq_diam_m": 52.4,
+        "depth_m": 2.93
+      }
+    ],
+    "historical_registry_status": "Known protected Florida karst preserve (San Felasco Hammock Preserve State Park, Alachua Co., FL; geological feature)"
+  },
+  "fort_hill_oh": {
+    "site": "Fort Hill Forested Plateau, Highland Co., OH",
+    "lat": 39.1155,
+    "lon": -83.4045,
+    "canopy_frac": 1.0,
+    "elev_min_m": 256.8,
+    "elev_max_m": 391.4,
+    "upper_plateau_ridge_lrm_p95_m": 2.95,
+    "upper_plateau_ridge_area_m2": 57791,
+    "historical_registry_status": "Known preserved Hopewell hilltop enclosure (Fort Hill State Memorial, Ohio History Connection; NRHP-listed, ~100 BCE-400 CE, ~2.6 km embankment with 33 gateways)"
+  },
+  "quabbin_prescott_ma": {
+    "site": "Quabbin Forest (Former Town of Prescott), MA",
+    "lat": 42.445,
+    "lon": -72.345,
+    "canopy_frac": 0.669,
+    "elev_min_m": 253.4,
+    "elev_max_m": 326.7,
+    "lrm_fine_p98_m": 0.37,
+    "historical_registry_status": "Known historic ghost town landscape (Prescott, MA; disincorporated 1938 for Quabbin Reservoir, now restricted watershed forest)"
+  }
+}

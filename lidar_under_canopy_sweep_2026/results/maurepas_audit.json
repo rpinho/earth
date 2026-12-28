@@ -1,0 +1,168 @@
+{
+  "site": "Maurepas Swamp, Louisiana (@benhylak viral site)",
+  "lat": 30.151633,
+  "lon": -90.597721,
+  "dem_1m_stats": {
+    "min_m": 0.33,
+    "max_m": 1.637,
+    "p05_m": 0.553,
+    "p50_m": 0.631,
+    "p95_m": 0.742
+  },
+  "canopy_stats": {
+    "mean_rgb": [
+      53.9,
+      85.0,
+      43.2
+    ],
+    "mean_grvi": 0.2877,
+    "forest_canopy_frac": 0.9952
+  },
+  "initial_center_spoke_stats": {
+    "center_rc": [
+      800,
+      800
+    ],
+    "spoke_count": 22,
+    "median_length_m": 488.0,
+    "max_length_m": 549.0,
+    "median_length_ft": 1601.0,
+    "max_length_ft": 1801.0,
+    "median_depth_m": 0.06,
+    "median_angular_spacing_deg": 7.5,
+    "spokes": [
+      {
+        "azimuth_deg": 7.0,
+        "length_m": 530.0,
+        "length_ft": 1739.0,
+        "depth_p95_m": 0.075
+      },
+      {
+        "azimuth_deg": 11.0,
+        "length_m": 490.0,
+        "length_ft": 1608.0,
+        "depth_p95_m": 0.069
+      },
+      {
+        "azimuth_deg": 15.0,
+        "length_m": 512.0,
+        "length_ft": 1680.0,
+        "depth_p95_m": 0.078
+      },
+      {
+        "azimuth_deg": 23.0,
+        "length_m": 489.0,
+        "length_ft": 1604.0,
+        "depth_p95_m": 0.069
+      },
+      {
+        "azimuth_deg": 35.0,
+        "length_m": 400.0,
+        "length_ft": 1312.0,
+        "depth_p95_m": 0.067
+      },
+      {
+        "azimuth_deg": 57.0,
+        "length_m": 490.0,
+        "length_ft": 1608.0,
+        "depth_p95_m": 0.062
+      },
+      {
+        "azimuth_deg": 62.5,
+        "length_m": 549.0,
+        "length_ft": 1801.0,
+        "depth_p95_m": 0.057
+      },
+      {
+        "azimuth_deg": 73.0,
+        "length_m": 232.0,
+        "length_ft": 761.0,
+        "depth_p95_m": 0.056
+      },
+      {
+        "azimuth_deg": 78.5,
+        "length_m": 549.0,
+        "length_ft": 1801.0,
+        "depth_p95_m": 0.054
+      },
+      {
+        "azimuth_deg": 91.5,
+        "length_m": 292.0,
+        "length_ft": 958.0,
+        "depth_p95_m": 0.059
+      },
+      {
+        "azimuth_deg": 104.5,
+        "length_m": 209.0,
+        "length_ft": 686.0,
+        "depth_p95_m": 0.058
+      },
+      {
+        "azimuth_deg": 110.0,
+        "length_m": 379.0,
+        "length_ft": 1243.0,
+        "depth_p95_m": 0.056
+      },
+      {
+        "azimuth_deg": 117.5,
+        "length_m": 276.0,
+        "length_ft": 906.0,
+        "depth_p95_m": 0.072
+      },
+      {
+        "azimuth_deg": 122.0,
+        "length_m": 240.0,
+        "length_ft": 787.0,
+        "depth_p95_m": 0.061
+      },
+      {
+        "azimuth_deg": 136.5,
+        "length_m": 129.0,
+        "length_ft": 423.0,
+        "depth_p95_m": 0.046
+      },
+      {
+        "azimuth_deg": 140.5,
+        "length_m": 549.0,
+        "length_ft": 1801.0,
+        "depth_p95_m": 0.057
+      },
+      {
+        "azimuth_deg": 153.0,
+        "length_m": 549.0,
+        "length_ft": 1801.0,
+        "depth_p95_m": 0.055
+      },
+      {
+        "azimuth_deg": 255.0,
+        "length_m": 538.0,
+        "length_ft": 1765.0,
+        "depth_p95_m": 0.051
+      },
+      {
+        "azimuth_deg": 326.0,
+        "length_m": 350.0,
+        "length_ft": 1148.0,
+        "depth_p95_m": 0.054
+      },
+      {
+        "azimuth_deg": 351.0,
+        "length_m": 487.0,
+        "length_ft": 1598.0,
+        "depth_p95_m": 0.064
+      },
+      {
+        "azimuth_deg": 354.5,
+        "length_m": 520.0,
+        "length_ft": 1706.0,
+        "depth_p95_m": 0.063
+      },
+      {
+        "azimuth_deg": 358.0,
+        "length_m": 444.0,
+        "length_ft": 1457.0,
+        "depth_p95_m": 0.065
+      }
+    ]
+  }
+}
