@@ -9,20 +9,14 @@
     {
       "index": 1,
       "type": "post",
-      "media": "card1_laquila_radon_eli5_pal256.png",
-      "text": "After the 2009 L'Aquila quake, Italy convicted 6 scientists of manslaughter (later acquitted) while an amateur claimed radon predicted it.\n\nI checked 21 years of data (257,387 quakes, 15,561 radon days). Radon failed at all 7 stations, and 4 of 5 similar swarms fizzled out."
+      "media": "launch_v1/card1_laquila_radon_eli5_pal256.png",
+      "text": "After the 2009 L'Aquila quake, Italy convicted 6 scientists of manslaughter (later acquitted) while an amateur claimed radon gas predicted it.\n\nI checked 21 years of data (257,387 quakes, 15,561 radon days). Radon failed at all 7 stations, and 4 of 5 similar swarms fizzled out.\n\nRadon is a natural radioactive gas seeping from underground rock (the stuff tested in basements). Weather and seasons explained up to 60% of the spikes, and the station 11 km from Amatrice 2016 did worse than random.\n\nL'Aquila's foreshocks did shift, but across 21 years that exact pattern gave 1 hit, 4 false alarms, and missed Amatrice."
     },
     {
       "index": 2,
       "type": "reply",
-      "media": "../figures/laquila_2009_forensics_v1_pal256.png",
-      "text": "Weather and seasons explain up to 60% of radon variance. Station CTTR, 10.9 km from Amatrice 2016, scored worse than random (p = 0.614)."
-    },
-    {
-      "index": 3,
-      "type": "reply",
-      "media": null,
-      "text": "L'Aquila's foreshock b-value dropped 1.07 to 0.74, yet matching swarms had an 80% 21-year false-alarm rate. Code and data: https://github.com/rpinho/earth/tree/main/laquila_2009_radon_forensics_2026 DOI: https://doi.org/10.5281/zenodo.25717423"
+      "media": "figures/laquila_2009_forensics_v1_pal256.png",
+      "text": "Full 4-panel breakdown, all 257,387 INGV quakes, 7 radon stations, and reproducible code:\nhttps://github.com/rpinho/earth/tree/main/laquila_2009_radon_forensics_2026\nDOI: https://doi.org/10.5281/zenodo.25717423"
     }
   ]
 }
