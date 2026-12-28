@@ -10,13 +10,19 @@
       "index": 1,
       "type": "post",
       "media": "launch_v1/card1_laquila_radon_eli5_pal256.png",
-      "text": "After the 2009 L'Aquila quake, Italy convicted 6 scientists of manslaughter (later acquitted) while an amateur claimed radon gas predicted it.\n\nI checked 21 years of data (257,387 quakes, 15,561 radon days). Radon failed at all 7 stations, and 4 of 5 similar swarms fizzled out.\n\nRadon is a natural radioactive gas seeping from underground rock (the stuff tested in basements). Weather and seasons explained up to 60% of the spikes, and the station 11 km from Amatrice 2016 did worse than random.\n\nL'Aquila's foreshocks did shift, but across 21 years that exact pattern gave 1 hit, 4 false alarms, and missed Amatrice."
+      "text": "After the 2009 L'Aquila quake, Italy convicted 6 scientists of manslaughter (later acquitted) while an amateur claimed radon gas predicted it.\n\nCan anyone actually predict big earthquakes? I checked 575,000+ real quakes across Italy and 7 global regions. The answer is still no.\n\nRadon is a radioactive gas seeping from rock (tested in basements). Across 15,561 Italian sensor-days, weather explained 60% of the spikes and radon failed at all 7 stations.\n\nGlobally (317,648 USGS quakes), b-value drops failed 0/200 tests, migration failed, and foreshock spikes still gave 33-80% false alarms."
     },
     {
       "index": 2,
       "type": "reply",
       "media": "figures/laquila_2009_forensics_v1_pal256.png",
-      "text": "Full 4-panel breakdown, all 257,387 INGV quakes, 7 radon stations, and reproducible code:\nhttps://github.com/rpinho/earth/tree/main/laquila_2009_radon_forensics_2026\nDOI: https://doi.org/10.5281/zenodo.25717423"
+      "text": "Italy / L'Aquila (257,387 INGV quakes, 21 years): matching swarms fired 4 false alarms per hit and missed Amatrice 2016.\nhttps://github.com/rpinho/earth/tree/main/laquila_2009_radon_forensics_2026\nDOI: https://doi.org/10.5281/zenodo.25717423"
+    },
+    {
+      "index": 3,
+      "type": "reply",
+      "media": "../seismic_precursor_audit_2026/assets/seismic_precursor_audit_v1_pal256.png",
+      "text": "Global USGS test (317,648 quakes, 48 M>=6.5 vs 96 quiet windows across 7 regions):\nhttps://github.com/rpinho/earth/tree/main/seismic_precursor_audit_2026\nDOI: https://doi.org/10.5281/zenodo.25704946"
     }
   ]
 }
