@@ -1,0 +1,14 @@
+{
+  "findings": [
+    {
+      "id": "four_realm_sinkholes_audit",
+      "text": "Sinkholes aren't just Florida lawns. Mapping real government sensors across Land, Ocean, Air, and Space finds a 111-foot Florida LiDAR pit, a 224-foot seafloor pit after rejecting 99.8% as glitches, Banning Pass at 12.7x US severe turbulence, and 878-million-light-year cosmic voids.",
+      "summary": "Four-realm real-sensor audit: USGS 1m LiDAR, NOAA BlueTopo, 3.67M FAA PIREPs, and Gaia DR3 + BOSS cosmic voids."
+    },
+    {
+      "id": "air_banning_pass_reversal",
+      "text": "Normalizing 3.67 million FAA pilot reports flips the US turbulence map: Denver drops from #1 to #7 by rate, while Banning Pass near Los Angeles hits 76.0 severe reports per 1,000 (12.7x the US average).",
+      "summary": "PIREP-volume normalization reversal puts Los Angeles airspace #1 and Banning Pass at 12.7x CONUS average."
+    }
+  ]
+}

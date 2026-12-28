@@ -1,0 +1,54 @@
+{
+  "asset": "sinkholes_everywhere_cinema_v1_9x16.mp4",
+  "ai_broll_used": false,
+  "verdict": "ACCEPT_WITH_CAVEATS",
+  "cross_lab_referee": "Claude Opus 5.6 (Blue) + GPT-6.3 Astra (Red) + Claude Fable 5.2 (Blind Arbiter); Zenodo DOI 10.5281/zenodo.25704218",
+  "sources": [
+    {
+      "type": "primary_lidar_dem",
+      "provider": "USGS 3DEP 1-Meter Bare-Earth LiDAR + OpenStreetMap Overpass GIS",
+      "files": [
+        "results/millhopper_1m_cutout_v2.npz",
+        "results/land_realm_wave2_results.json"
+      ],
+      "feature": "Devil's Millhopper (110.8 ft D4 escape, 57.9 deg max wall slope) and 6 rural Kentucky Mammoth Cave dolines (55.3-85.7 ft in 440 m local windows); 10/29 leads screened as suburban/pond-adjacent"
+    },
+    {
+      "type": "primary_bathymetry_geotiff",
+      "provider": "NOAA Office of Coast Survey (OCS) BlueTopo (101 tiles, 1.78 GB)",
+      "files": [
+        "blue_holes_2026/data/tiles/BF2HB2K7.tiff",
+        "results/ocean_realm_wave2_results.json"
+      ],
+      "feature": "Pourtales Terrace C1 (223.6 ft / 68.14 m background relief, -262.82 m floor) and Wave 2 West Puerto Rico 3 m lidar survivor BF2JW2JD (77.3 ft / 23.57 m); 501/502 (99.8%) of >=280 m deduplicated raw pits rejected as legacy/seam artifacts"
+    },
+    {
+      "type": "primary_aviation_pirep_archive",
+      "provider": "Iowa Environmental Mesonet (IEM) FAA PIREP Archive (2024-01-01 to 2026-12-27 00Z)",
+      "files": [
+        "results/air_conus_normalized_grid_v3.npz",
+        "results/air_realm_wave2_normalized.json"
+      ],
+      "feature": "3,666,201 valid global PIREPs (3,339,347 CONUS-box); Banning Pass (33.5 N, -116.5 E, ZLA) at 76.04/1,000 severe/extreme reports (12.7x CONUS-box avg 5.97/1,000)"
+    },
+    {
+      "type": "primary_astrometry_and_void_catalogs",
+      "provider": "ESA Gaia DR3 (VizieR I/355/gaiadr3) + Douglass et al. (2023) SDSS DR7 + Mao et al. (2017) BOSS DR12",
+      "files": [
+        "raw_sources/space/barnard68_gaia_dr3_vizier.tsv",
+        "results/space_realm_wave2_results.json"
+      ],
+      "feature": "Barnard 68 dark cloud (99.45% optical star-count drop across 0.53-0.62 ly dust cloud) and BOSS DR12 CMASS South ID 6142 cosmic void (877.6 Mly diameter, 95.3% local minimum density deficit)"
+    },
+    {
+      "type": "procedural_visualization",
+      "engine": "Python 3 + matplotlib + numpy + rasterio + PIL + ffmpeg",
+      "description": "100% real-data procedural 9:16 editorial cinema animation: 1 m LiDAR cutaway, BlueTopo 3D wireframe mesh, FAA PIREP normalized CONUS heatmap, and Gaia DR3 starfield zooming out to cosmic void scale; zero generative or AI b-roll"
+    },
+    {
+      "type": "narration_tts",
+      "provider": "Gemini TTS (Charon voice, deadpan 1.0x pacing, -16 LUFS)",
+      "script": "vo_script_v1.txt"
+    }
+  ]
+}

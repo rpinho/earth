@@ -1,0 +1,36 @@
+{
+  "topic": "sinkholes across land, ocean, air turbulence, and cosmic voids in space",
+  "scraped_via": "grok-ask live X search (2026-12-28)",
+  "draft_slop_score": 1.0,
+  "vo_slop_score": 1.0,
+  "reply_slop_scores": [
+    1.0,
+    1.0
+  ],
+  "benchmarks": [
+    {
+      "handle": "@AviationMp4",
+      "url": "https://x.com/AviationMp4/status/2136941378454045119",
+      "text": "\"We're getting the crap beat out of us.\"\n\nUnited Flight 1071 was on its way from San Diego to Washington Dulles when it flew into severe turbulence near the airport. A controller told the pilots to climb to 6,000 feet, but they answered \"unable\" and said they needed to go down. https://t.co/lgFoQOPWJP",
+      "created_at": "2026-12-26T21:45:01Z",
+      "likes": 151,
+      "slop_score": 1.5
+    },
+    {
+      "handle": "@spacevibex",
+      "url": "https://x.com/spacevibex/status/2135775439700537688",
+      "text": "Not the Boötes Void. This is Barnard 68, a dark nebula. https://t.co/omMkaGl7hQ",
+      "created_at": "2026-12-23T16:32:00Z",
+      "likes": 19,
+      "slop_score": 1.0
+    },
+    {
+      "handle": "@whwire",
+      "url": "https://x.com/whwire/status/2136237765725495452",
+      "text": "Congress has sent H.R. 900, the Sinkhole Mapping Act of 2025, to President Trump's desk, directing the U.S. Geological Survey to map high-risk sinkhole zones nationwide, per https://t.co/sSXKTddFho.\n\nSponsored by Rep. Darren Soto (D-FL-9) and introduced Jan. 31, 2025, the bill passed the House by voice vote on July 14, 2025, cleared the Senate Energy and Natural Resources Committee without amendment on Dec. 3, 2026, passed the Senate by voice vote on Dec. 16, 2026, and was presented to the President on Dec. 22, 2026.\n\nWhat H.R. 900 directs USGS to do, per https://t.co/sSXKTddFho:\n- Study sinkhole causes: Establish a program to study the short-term and long-term mechanisms that cause sinkholes, including extreme storm events, prolonged droughts causing shifts in water management practices, aquifer depletion, and other major changes in water use\n- Build 3D risk maps: Develop maps using three-dimensional elevation data depicting zones at greater risk of forming sinkholes\n- Launch a public portal: Establish a public website displaying the maps and other relevant information for community planners and emergency managers\n\nSource: https://t.co/RXIHHuFFiZ",
+      "created_at": "2026-12-24T23:09:07Z",
+      "likes": 12,
+      "slop_score": 2.0
+    }
+  ]
+}

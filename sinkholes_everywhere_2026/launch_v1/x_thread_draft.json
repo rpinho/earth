@@ -1,0 +1,26 @@
+{
+  "account": "@rpinho_sci",
+  "status": "DRAFT_DO_NOT_POST",
+  "benchmark_receipt": "benchmark_receipt.json",
+  "ig_tiktok_caption": "Sinkholes aren't just Florida lawns swallowing cars. We mapped real government sensors across Land, Ocean, Air, and Space.\n\n- Land (USGS 1 m LiDAR + OSM): Devil's Millhopper drops 111 ft with walls up to 58 degrees, plus 6 rural Kentucky pits up to 86 ft (10/29 FL/KY leads screened as suburban/ponds).\n- Ocean (NOAA BlueTopo): Pourtales C1 drops 224 ft (background relief), and a West Puerto Rico 3 m lidar pit drops 77 ft after our filters rejected 501/502 (99.8%) of new seafloor hits as legacy/coarse data or survey seams (0 verified new karst blue holes yet).\n- Air (3.67M global / 3.34M US-box FAA pilot reports): Banning Pass near LA has a severe pilot-report share 12.7x the US average (76 per 1,000 reports).\n- Space (Gaia DR3 + BOSS): Barnard 68 blocks 99.5% of stars behind 0.53 light-years of dust, while one BOSS cosmic void spans 878 million light-years.\n\nAI-model refereed code, open datasets & Zenodo DOI 10.5281/zenodo.25704218: github.com/rpinho/earth/tree/main/sinkholes_everywhere_2026 #science #geology #space #aviation #data",
+  "posts": [
+    {
+      "index": 1,
+      "type": "post",
+      "media": "sinkholes_everywhere_cinema_v1_9x16.mp4",
+      "text": "Sinkholes aren't just Florida lawns: we mapped real government sensors across Land, Ocean, Air, and Space to find where reality drops out under you. In one pass near Los Angeles, severe pilot reports run 12.7x the US share, and that is just one of four realms."
+    },
+    {
+      "index": 2,
+      "type": "reply",
+      "media": "../figures/sinkholes_everywhere_master_v3_pal256.png",
+      "text": "Every realm hides a trap: OSM screened 34% of land leads as suburban or ponds, we rejected 99.8% of new seafloor pits, and Barnard 68 is dust, not empty."
+    },
+    {
+      "index": 3,
+      "type": "reply",
+      "media": null,
+      "text": "Denver leads raw pilot counts, but LA airspace leads by severe share (Banning Pass: 76/1,000). Data & DOI 10.5281/zenodo.25704218: https://github.com/rpinho/earth/tree/main/sinkholes_everywhere_2026"
+    }
+  ]
+}
