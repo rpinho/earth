@@ -1,0 +1,1488 @@
+{
+  "protocol_version": "v2_symmetric_strict_2014_mc_exact_dp",
+  "config": {
+    "radius_km": 150.0,
+    "exclusion_radius_km": 300.0,
+    "pre_window_days": 30.0,
+    "base_window_days": 365.0,
+    "mc_calibration_period": "2014-01-01 to 2014-12-31 (strictly historical)",
+    "audit_period": "2015-01-01 to 2026-12-28",
+    "magnitude_rounding": "0.1 before completeness & filtering",
+    "b_estimator": "exact discrete geometric MLE (Utsu 1966; Tinti & Gasperini 2024)",
+    "permutation_method": "exact conditional DP over doubled midranks",
+    "seed": 20261228,
+    "n_boot": 10000,
+    "n_control_draws": 200
+  },
+  "summary_counts": {
+    "raw_events_2014_2026": 317648,
+    "events_ge_mc_rounded": 204310,
+    "raw_m65_2015_2026": 80,
+    "gk_declustered_m65": 62,
+    "primary_symmetric_mainshocks": 48,
+    "primary_matched_controls": 96
+  },
+  "b_value_attrition": {
+    "total_primary_mainshocks": 48,
+    "cases_n_pre_ge_10": 13,
+    "cases_n_pre_ge_10_and_n_base_ge_20": 12,
+    "cases_with_finite_b_drop_and_matched_control": 11
+  },
+  "regions": {
+    "california_nevada": {
+      "label": "California / Nevada",
+      "total_events_raw": 142730,
+      "cal_2014_events": 10146,
+      "mc_2014_maxc_raw": 1.6,
+      "mc_2014_maxc_corr": 1.8,
+      "mc_2014_gft90": 1.6,
+      "mc_2014_gft90_passed": true,
+      "mc_selected_2014": 1.8,
+      "mc_2015_2026_descriptive": 1.8,
+      "events_ge_mc_rounded": 87461,
+      "raw_m65_2015_2026": 3,
+      "gk_declustered_m65": 3,
+      "symmetric_eligible_mainshocks": 2
+    },
+    "alaska": {
+      "label": "Alaska",
+      "total_events_raw": 143777,
+      "cal_2014_events": 7693,
+      "mc_2014_maxc_raw": 2.0,
+      "mc_2014_maxc_corr": 2.2,
+      "mc_2014_gft90": 2.0,
+      "mc_2014_gft90_passed": true,
+      "mc_selected_2014": 2.2,
+      "mc_2015_2026_descriptive": 2.2,
+      "events_ge_mc_rounded": 104305,
+      "raw_m65_2015_2026": 19,
+      "gk_declustered_m65": 16,
+      "symmetric_eligible_mainshocks": 13
+    },
+    "japan": {
+      "label": "Japan",
+      "total_events_raw": 10763,
+      "cal_2014_events": 894,
+      "mc_2014_maxc_raw": 4.5,
+      "mc_2014_maxc_corr": 4.7,
+      "mc_2014_gft90": 4.5,
+      "mc_2014_gft90_passed": true,
+      "mc_selected_2014": 4.7,
+      "mc_2015_2026_descriptive": 4.6,
+      "events_ge_mc_rounded": 2574,
+      "raw_m65_2015_2026": 23,
+      "gk_declustered_m65": 17,
+      "symmetric_eligible_mainshocks": 9
+    },
+    "chile": {
+      "label": "Chile",
+      "total_events_raw": 12489,
+      "cal_2014_events": 1381,
+      "mc_2014_maxc_raw": 4.2,
+      "mc_2014_maxc_corr": 4.4,
+      "mc_2014_gft90": 4.2,
+      "mc_2014_gft90_passed": true,
+      "mc_selected_2014": 4.4,
+      "mc_2015_2026_descriptive": 4.5,
+      "events_ge_mc_rounded": 5720,
+      "raw_m65_2015_2026": 23,
+      "gk_declustered_m65": 16,
+      "symmetric_eligible_mainshocks": 14
+    },
+    "new_zealand": {
+      "label": "New Zealand",
+      "total_events_raw": 2162,
+      "cal_2014_events": 133,
+      "mc_2014_maxc_raw": 4.2,
+      "mc_2014_maxc_corr": 4.4,
+      "mc_2014_gft90": null,
+      "mc_2014_gft90_passed": false,
+      "mc_selected_2014": 4.4,
+      "mc_2015_2026_descriptive": 4.5,
+      "events_ge_mc_rounded": 1199,
+      "raw_m65_2015_2026": 6,
+      "gk_declustered_m65": 4,
+      "symmetric_eligible_mainshocks": 4
+    },
+    "mediterranean": {
+      "label": "Mediterranean",
+      "total_events_raw": 4957,
+      "cal_2014_events": 410,
+      "mc_2014_maxc_raw": 4.1,
+      "mc_2014_maxc_corr": 4.3,
+      "mc_2014_gft90": 4.1,
+      "mc_2014_gft90_passed": true,
+      "mc_selected_2014": 4.3,
+      "mc_2015_2026_descriptive": 4.4,
+      "events_ge_mc_rounded": 2857,
+      "raw_m65_2015_2026": 6,
+      "gk_declustered_m65": 6,
+      "symmetric_eligible_mainshocks": 6
+    },
+    "iceland": {
+      "label": "Iceland",
+      "total_events_raw": 770,
+      "cal_2014_events": 397,
+      "mc_2014_maxc_raw": 4.5,
+      "mc_2014_maxc_corr": 4.7,
+      "mc_2014_gft90": 4.5,
+      "mc_2014_gft90_passed": true,
+      "mc_selected_2014": 4.7,
+      "mc_2015_2026_descriptive": 4.7,
+      "events_ge_mc_rounded": 194,
+      "raw_m65_2015_2026": 0,
+      "gk_declustered_m65": 0,
+      "symmetric_eligible_mainshocks": 0
+    }
+  },
+  "primary_precursors": {
+    "b_value_drop": {
+      "n_cases": 11,
+      "n_controls": 22,
+      "n_complete_1_2_sets": 11,
+      "n_partial_1_1_sets": 0,
+      "n_active_regions": 2,
+      "median_case": -0.0762,
+      "median_control": 0.024,
+      "auroc": 0.4091,
+      "expected_null_auroc": 0.5,
+      "auroc_ci95_triplet_boot": [
+        0.2107,
+        0.6157
+      ],
+      "auroc_ci95_region_boot": null,
+      "auprc": 0.3632,
+      "auprc_baseline_prevalence": 0.3333,
+      "p_exact_one_sided_raw": 0.8003804749727623,
+      "p_exact_one_sided": 0.80038,
+      "low_fpr_10pct_point": {
+        "recall": 0.0909,
+        "fpr": 0.0
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5455,
+        "fpr": 0.6818
+      },
+      "loro_auroc": {
+        "california_nevada": 0.321
+      },
+      "loro_range": [
+        0.321,
+        0.321
+      ],
+      "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+      "q_bh_fdr": 0.80038,
+      "survives_fdr_05": false
+    },
+    "foreshock_rate_ratio": {
+      "n_cases": 48,
+      "n_controls": 96,
+      "n_complete_1_2_sets": 48,
+      "n_partial_1_1_sets": 0,
+      "n_active_regions": 6,
+      "median_case": 1.074,
+      "median_control": 0.9024,
+      "auroc": 0.5972,
+      "expected_null_auroc": 0.5,
+      "auroc_ci95_triplet_boot": [
+        0.5064,
+        0.6914
+      ],
+      "auroc_ci95_region_boot": [
+        0.5498,
+        0.6752
+      ],
+      "auprc": 0.4655,
+      "auprc_baseline_prevalence": 0.3333,
+      "p_exact_one_sided_raw": 0.010901046927500754,
+      "p_exact_one_sided": 0.010901,
+      "low_fpr_10pct_point": {
+        "recall": 0.2917,
+        "fpr": 0.0729
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5,
+        "fpr": 0.3333
+      },
+      "loro_auroc": {
+        "california_nevada": 0.5832,
+        "alaska": 0.6045,
+        "japan": 0.606,
+        "chile": 0.6114,
+        "new_zealand": 0.6108,
+        "mediterranean": 0.5719
+      },
+      "loro_range": [
+        0.5719,
+        0.6114
+      ],
+      "description": "Empirical foreshock rate ratio (30d/335d)",
+      "q_bh_fdr": 0.032703,
+      "survives_fdr_05": true
+    },
+    "epicentral_migration": {
+      "n_cases": 33,
+      "n_controls": 63,
+      "n_complete_1_2_sets": 30,
+      "n_partial_1_1_sets": 3,
+      "n_active_regions": 6,
+      "median_case": 2.1066,
+      "median_control": -1.2014,
+      "auroc": 0.5863,
+      "expected_null_auroc": 0.5027,
+      "auroc_ci95_triplet_boot": [
+        0.4682,
+        0.7
+      ],
+      "auroc_ci95_region_boot": [
+        0.5203,
+        0.7358
+      ],
+      "auprc": 0.4441,
+      "auprc_baseline_prevalence": 0.3438,
+      "p_exact_one_sided_raw": 0.07131466546749747,
+      "p_exact_one_sided": 0.071315,
+      "low_fpr_10pct_point": {
+        "recall": 0.1515,
+        "fpr": 0.0952
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5455,
+        "fpr": 0.4127
+      },
+      "loro_auroc": {
+        "california_nevada": 0.5867,
+        "alaska": 0.6361,
+        "japan": 0.5539,
+        "chile": 0.6184,
+        "new_zealand": 0.5746,
+        "mediterranean": 0.5708
+      },
+      "loro_range": [
+        0.5539,
+        0.6361
+      ],
+      "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+      "q_bh_fdr": 0.106972,
+      "survives_fdr_05": false
+    }
+  },
+  "diagnostic_metrics": {
+    "b_value_drop_n5": {
+      "n_cases": 13,
+      "n_controls": 26,
+      "n_complete_1_2_sets": 13,
+      "n_partial_1_1_sets": 0,
+      "n_active_regions": 2,
+      "median_case": -0.0762,
+      "median_control": -0.0046,
+      "auroc": 0.4024,
+      "expected_null_auroc": 0.5,
+      "auroc_ci95_triplet_boot": [
+        0.2337,
+        0.574
+      ],
+      "auroc_ci95_region_boot": null,
+      "auprc": 0.3488,
+      "auprc_baseline_prevalence": 0.3333,
+      "p_exact_one_sided_raw": 0.8394616398308242,
+      "p_exact_one_sided": 0.839462,
+      "low_fpr_10pct_point": {
+        "recall": 0.0769,
+        "fpr": 0.0
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5385,
+        "fpr": 0.6538
+      },
+      "loro_auroc": {
+        "california_nevada": 0.3347
+      },
+      "loro_range": [
+        0.3347,
+        0.3347
+      ],
+      "description": "b-value drop with relaxed N_pre >= 5"
+    },
+    "neg_b_pre": {
+      "n_cases": 11,
+      "n_controls": 22,
+      "n_complete_1_2_sets": 11,
+      "n_partial_1_1_sets": 0,
+      "n_active_regions": 2,
+      "median_case": -0.7816,
+      "median_control": -0.7391,
+      "auroc": 0.4091,
+      "expected_null_auroc": 0.5,
+      "auroc_ci95_triplet_boot": [
+        0.2397,
+        0.5579
+      ],
+      "auroc_ci95_region_boot": null,
+      "auprc": 0.294,
+      "auprc_baseline_prevalence": 0.3333,
+      "p_exact_one_sided_raw": 0.8938339345289501,
+      "p_exact_one_sided": 0.893834,
+      "low_fpr_10pct_point": {
+        "recall": 0.0,
+        "fpr": 0.0455
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5455,
+        "fpr": 0.6364
+      },
+      "loro_auroc": {
+        "california_nevada": 0.3519
+      },
+      "loro_range": [
+        0.3519,
+        0.3519
+      ],
+      "description": "Raw low b-value (-b_pre, N_pre >= 10)"
+    },
+    "rate_ratio_7d": {
+      "n_cases": 48,
+      "n_controls": 96,
+      "n_complete_1_2_sets": 48,
+      "n_partial_1_1_sets": 0,
+      "n_active_regions": 6,
+      "median_case": 0.7374,
+      "median_control": 0.0,
+      "auroc": 0.575,
+      "expected_null_auroc": 0.5,
+      "auroc_ci95_triplet_boot": [
+        0.4756,
+        0.6706
+      ],
+      "auroc_ci95_region_boot": [
+        0.5191,
+        0.6331
+      ],
+      "auprc": 0.4807,
+      "auprc_baseline_prevalence": 0.3333,
+      "p_exact_one_sided_raw": 0.05244542350975299,
+      "p_exact_one_sided": 0.052445,
+      "low_fpr_10pct_point": {
+        "recall": 0.2292,
+        "fpr": 0.0833
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5,
+        "fpr": 0.375
+      },
+      "loro_auroc": {
+        "california_nevada": 0.5682,
+        "alaska": 0.5969,
+        "japan": 0.5917,
+        "chile": 0.5538,
+        "new_zealand": 0.5759,
+        "mediterranean": 0.5616
+      },
+      "loro_range": [
+        0.5538,
+        0.5969
+      ],
+      "description": "7-day empirical foreshock rate ratio (7d/335d)"
+    },
+    "poisson_z_30d": {
+      "n_cases": 48,
+      "n_controls": 96,
+      "n_complete_1_2_sets": 48,
+      "n_partial_1_1_sets": 0,
+      "n_active_regions": 6,
+      "median_case": 0.2544,
+      "median_control": -0.2116,
+      "auroc": 0.5855,
+      "expected_null_auroc": 0.5,
+      "auroc_ci95_triplet_boot": [
+        0.4813,
+        0.6877
+      ],
+      "auroc_ci95_region_boot": [
+        0.5016,
+        0.6999
+      ],
+      "auprc": 0.4454,
+      "auprc_baseline_prevalence": 0.3333,
+      "p_exact_one_sided_raw": 0.027769527180106796,
+      "p_exact_one_sided": 0.02777,
+      "low_fpr_10pct_point": {
+        "recall": 0.1875,
+        "fpr": 0.0833
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5,
+        "fpr": 0.3125
+      },
+      "loro_auroc": {
+        "california_nevada": 0.5614,
+        "alaska": 0.6269,
+        "japan": 0.5873,
+        "chile": 0.5763,
+        "new_zealand": 0.5978,
+        "mediterranean": 0.5655
+      },
+      "loro_range": [
+        0.5614,
+        0.6269
+      ],
+      "description": "30-day Poisson foreshock rate Z-score"
+    },
+    "interevent_clustering": {
+      "n_cases": 27,
+      "n_controls": 49,
+      "n_complete_1_2_sets": 22,
+      "n_partial_1_1_sets": 5,
+      "n_active_regions": 5,
+      "median_case": 2.1619,
+      "median_control": 1.3891,
+      "auroc": 0.4906,
+      "expected_null_auroc": 0.5045,
+      "auroc_ci95_triplet_boot": [
+        0.3422,
+        0.6372
+      ],
+      "auroc_ci95_region_boot": [
+        0.4314,
+        0.689
+      ],
+      "auprc": 0.3493,
+      "auprc_baseline_prevalence": 0.3553,
+      "p_exact_one_sided_raw": 0.5773193640023425,
+      "p_exact_one_sided": 0.577319,
+      "low_fpr_10pct_point": {
+        "recall": 0.037,
+        "fpr": 0.0816
+      },
+      "fpr_at_50pct_recall": {
+        "recall": 0.5185,
+        "fpr": 0.4694
+      },
+      "loro_auroc": {
+        "california_nevada": 0.4773,
+        "alaska": 0.5893,
+        "japan": 0.4774,
+        "chile": 0.4902,
+        "mediterranean": 0.4735
+      },
+      "loro_range": [
+        0.4735,
+        0.5893
+      ],
+      "description": "Epicenter-disk inter-event clustering (median pairwise dist drop, N_pre>=2)"
+    }
+  },
+  "multi_draw_control_robustness": {
+    "b_value_drop": {
+      "n_draws": 200,
+      "auroc_median": 0.4194,
+      "auroc_p025_p975": [
+        0.2973,
+        0.5621
+      ],
+      "p_exact_median": 0.77338,
+      "q_bh_median": 0.77338,
+      "frac_draws_q_lt_05": 0.0
+    },
+    "foreshock_rate_ratio": {
+      "n_draws": 200,
+      "auroc_median": 0.6421,
+      "auroc_p025_p975": [
+        0.5973,
+        0.6807
+      ],
+      "p_exact_median": 0.001695,
+      "q_bh_median": 0.005007,
+      "frac_draws_q_lt_05": 0.955
+    },
+    "epicentral_migration": {
+      "n_draws": 200,
+      "auroc_median": 0.5676,
+      "auroc_p025_p975": [
+        0.4916,
+        0.6534
+      ],
+      "p_exact_median": 0.160175,
+      "q_bh_median": 0.240262,
+      "frac_draws_q_lt_05": 0.09
+    }
+  },
+  "sensitivities": {
+    "radius_100km": {
+      "n_cases": 48,
+      "n_controls": 96,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 10,
+          "n_controls": 19,
+          "n_complete_1_2_sets": 9,
+          "n_partial_1_1_sets": 1,
+          "n_active_regions": 2,
+          "median_case": -0.0549,
+          "median_control": -0.0006,
+          "auroc": 0.4579,
+          "expected_null_auroc": 0.4982,
+          "auroc_ci95_triplet_boot": [
+            0.2632,
+            0.66
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.4086,
+          "auprc_baseline_prevalence": 0.3448,
+          "p_exact_one_sided_raw": 0.6511710613219527,
+          "p_exact_one_sided": 0.651171,
+          "low_fpr_10pct_point": {
+            "recall": 0.1,
+            "fpr": 0.0
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5,
+            "fpr": 0.5789
+          },
+          "loro_auroc": {
+            "california_nevada": 0.375
+          },
+          "loro_range": [
+            0.375,
+            0.375
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.651171,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 48,
+          "n_controls": 96,
+          "n_complete_1_2_sets": 48,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 1.0641,
+          "median_control": 0.7475,
+          "auroc": 0.5758,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.4869,
+            0.6654
+          ],
+          "auroc_ci95_region_boot": [
+            0.5414,
+            0.6474
+          ],
+          "auprc": 0.4434,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.0314410293837883,
+          "p_exact_one_sided": 0.031441,
+          "low_fpr_10pct_point": {
+            "recall": 0.25,
+            "fpr": 0.0833
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5,
+            "fpr": 0.3333
+          },
+          "loro_auroc": {
+            "california_nevada": 0.566,
+            "alaska": 0.5763,
+            "japan": 0.585,
+            "chile": 0.6034,
+            "new_zealand": 0.5701,
+            "mediterranean": 0.5656
+          },
+          "loro_range": [
+            0.5656,
+            0.6034
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.094323,
+          "survives_fdr_05": false
+        },
+        "epicentral_migration": {
+          "n_cases": 28,
+          "n_controls": 52,
+          "n_complete_1_2_sets": 24,
+          "n_partial_1_1_sets": 4,
+          "n_active_regions": 5,
+          "median_case": -0.2084,
+          "median_control": -1.4343,
+          "auroc": 0.5522,
+          "expected_null_auroc": 0.5148,
+          "auroc_ci95_triplet_boot": [
+            0.4434,
+            0.6707
+          ],
+          "auroc_ci95_region_boot": [
+            0.4565,
+            0.7273
+          ],
+          "auprc": 0.4368,
+          "auprc_baseline_prevalence": 0.35,
+          "p_exact_one_sided_raw": 0.2675528716065552,
+          "p_exact_one_sided": 0.267553,
+          "low_fpr_10pct_point": {
+            "recall": 0.1429,
+            "fpr": 0.0385
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5357,
+            "fpr": 0.3846
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5345,
+            "alaska": 0.6137,
+            "japan": 0.5392,
+            "chile": 0.5497,
+            "mediterranean": 0.5313
+          },
+          "loro_range": [
+            0.5313,
+            0.6137
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.401329,
+          "survives_fdr_05": false
+        }
+      }
+    },
+    "radius_250km": {
+      "n_cases": 48,
+      "n_controls": 96,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 15,
+          "n_controls": 29,
+          "n_complete_1_2_sets": 14,
+          "n_partial_1_1_sets": 1,
+          "n_active_regions": 3,
+          "median_case": 0.0071,
+          "median_control": -0.0292,
+          "auroc": 0.5954,
+          "expected_null_auroc": 0.5134,
+          "auroc_ci95_triplet_boot": [
+            0.4244,
+            0.7586
+          ],
+          "auroc_ci95_region_boot": [
+            0.4504,
+            1.0
+          ],
+          "auprc": 0.5419,
+          "auprc_baseline_prevalence": 0.3409,
+          "p_exact_one_sided_raw": 0.15742324485063555,
+          "p_exact_one_sided": 0.157423,
+          "low_fpr_10pct_point": {
+            "recall": 0.2667,
+            "fpr": 0.069
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5333,
+            "fpr": 0.4138
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5538,
+            "alaska": 0.9286,
+            "chile": 0.5178
+          },
+          "loro_range": [
+            0.5178,
+            0.9286
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.157423,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 48,
+          "n_controls": 96,
+          "n_complete_1_2_sets": 48,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 1.1134,
+          "median_control": 0.8904,
+          "auroc": 0.6028,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.5039,
+            0.7038
+          ],
+          "auroc_ci95_region_boot": [
+            0.495,
+            0.732
+          ],
+          "auprc": 0.445,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.016485623920186883,
+          "p_exact_one_sided": 0.016486,
+          "low_fpr_10pct_point": {
+            "recall": 0.1667,
+            "fpr": 0.0833
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5,
+            "fpr": 0.2917
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5897,
+            "alaska": 0.5673,
+            "japan": 0.6045,
+            "chile": 0.6624,
+            "new_zealand": 0.6255,
+            "mediterranean": 0.5753
+          },
+          "loro_range": [
+            0.5673,
+            0.6624
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.049457,
+          "survives_fdr_05": true
+        },
+        "epicentral_migration": {
+          "n_cases": 40,
+          "n_controls": 80,
+          "n_complete_1_2_sets": 40,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 3.5632,
+          "median_control": 3.0707,
+          "auroc": 0.5681,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.4562,
+            0.6769
+          ],
+          "auroc_ci95_region_boot": [
+            0.4321,
+            0.6996
+          ],
+          "auprc": 0.4332,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.11207029293707284,
+          "p_exact_one_sided": 0.11207,
+          "low_fpr_10pct_point": {
+            "recall": 0.175,
+            "fpr": 0.075
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5,
+            "fpr": 0.4125
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5474,
+            "alaska": 0.6256,
+            "japan": 0.5918,
+            "chile": 0.5057,
+            "new_zealand": 0.5613,
+            "mediterranean": 0.5739
+          },
+          "loro_range": [
+            0.5057,
+            0.6256
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.157423,
+          "survives_fdr_05": false
+        }
+      }
+    },
+    "shallow_le_70km": {
+      "n_cases": 39,
+      "n_controls": 78,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 8,
+          "n_controls": 16,
+          "n_complete_1_2_sets": 8,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 2,
+          "median_case": -0.0719,
+          "median_control": 0.0698,
+          "auroc": 0.3906,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.1406,
+            0.6484
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.3895,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.8021643042219171,
+          "p_exact_one_sided": 0.802164,
+          "low_fpr_10pct_point": {
+            "recall": 0.125,
+            "fpr": 0.0
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.625,
+            "fpr": 0.75
+          },
+          "loro_auroc": {
+            "california_nevada": 0.25
+          },
+          "loro_range": [
+            0.25,
+            0.25
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.802164,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 39,
+          "n_controls": 78,
+          "n_complete_1_2_sets": 39,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 1.0635,
+          "median_control": 0.8644,
+          "auroc": 0.607,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.508,
+            0.7076
+          ],
+          "auroc_ci95_region_boot": [
+            0.5448,
+            0.7016
+          ],
+          "auprc": 0.4777,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.011922893104043757,
+          "p_exact_one_sided": 0.011923,
+          "low_fpr_10pct_point": {
+            "recall": 0.3333,
+            "fpr": 0.0897
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5128,
+            "fpr": 0.3462
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5908,
+            "alaska": 0.6032,
+            "japan": 0.6197,
+            "chile": 0.6283,
+            "new_zealand": 0.6255,
+            "mediterranean": 0.5785
+          },
+          "loro_range": [
+            0.5785,
+            0.6283
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.035769,
+          "survives_fdr_05": true
+        },
+        "epicentral_migration": {
+          "n_cases": 25,
+          "n_controls": 47,
+          "n_complete_1_2_sets": 22,
+          "n_partial_1_1_sets": 3,
+          "n_active_regions": 6,
+          "median_case": 1.8138,
+          "median_control": -1.6393,
+          "auroc": 0.6298,
+          "expected_null_auroc": 0.503,
+          "auroc_ci95_triplet_boot": [
+            0.4979,
+            0.7583
+          ],
+          "auroc_ci95_region_boot": [
+            0.521,
+            0.7538
+          ],
+          "auprc": 0.4828,
+          "auprc_baseline_prevalence": 0.3472,
+          "p_exact_one_sided_raw": 0.029783465919262578,
+          "p_exact_one_sided": 0.029783,
+          "low_fpr_10pct_point": {
+            "recall": 0.16,
+            "fpr": 0.0638
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.52,
+            "fpr": 0.383
+          },
+          "loro_auroc": {
+            "california_nevada": 0.633,
+            "alaska": 0.7069,
+            "japan": 0.6,
+            "chile": 0.6192,
+            "new_zealand": 0.6178,
+            "mediterranean": 0.6131
+          },
+          "loro_range": [
+            0.6,
+            0.7069
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.044675,
+          "survives_fdr_05": true
+        }
+      }
+    },
+    "dense_local_catalogs_ca_ak": {
+      "n_cases": 15,
+      "n_controls": 30,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 11,
+          "n_controls": 22,
+          "n_complete_1_2_sets": 11,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 2,
+          "median_case": -0.0762,
+          "median_control": 0.024,
+          "auroc": 0.4091,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.2107,
+            0.6157
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.3632,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.8003804749727623,
+          "p_exact_one_sided": 0.80038,
+          "low_fpr_10pct_point": {
+            "recall": 0.0909,
+            "fpr": 0.0
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5455,
+            "fpr": 0.6818
+          },
+          "loro_auroc": {
+            "california_nevada": 0.321
+          },
+          "loro_range": [
+            0.321,
+            0.321
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.80038,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 15,
+          "n_controls": 30,
+          "n_complete_1_2_sets": 15,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 2,
+          "median_case": 1.0845,
+          "median_control": 0.9398,
+          "auroc": 0.6244,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.4156,
+            0.8111
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.5124,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.07812079345137572,
+          "p_exact_one_sided": 0.078121,
+          "low_fpr_10pct_point": {
+            "recall": 0.2,
+            "fpr": 0.0667
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5333,
+            "fpr": 0.3
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5592
+          },
+          "loro_range": [
+            0.5592,
+            0.5592
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.234362,
+          "survives_fdr_05": false
+        },
+        "epicentral_migration": {
+          "n_cases": 14,
+          "n_controls": 28,
+          "n_complete_1_2_sets": 14,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 2,
+          "median_case": -0.2116,
+          "median_control": -1.2106,
+          "auroc": 0.5051,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.3367,
+            0.6505
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.3996,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.494801659805865,
+          "p_exact_one_sided": 0.494802,
+          "low_fpr_10pct_point": {
+            "recall": 0.0714,
+            "fpr": 0.0
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5714,
+            "fpr": 0.3929
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5104
+          },
+          "loro_range": [
+            0.5104,
+            0.5104
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.742202,
+          "survives_fdr_05": false
+        }
+      }
+    },
+    "gk_declustered_asymmetric_62": {
+      "n_cases": 62,
+      "n_controls": 124,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 15,
+          "n_controls": 30,
+          "n_complete_1_2_sets": 15,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 2,
+          "median_case": -0.0762,
+          "median_control": 0.0548,
+          "auroc": 0.3822,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.2222,
+            0.5556
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.3334,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.8898127223209399,
+          "p_exact_one_sided": 0.889813,
+          "low_fpr_10pct_point": {
+            "recall": 0.0667,
+            "fpr": 0.0
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5333,
+            "fpr": 0.7333
+          },
+          "loro_auroc": {
+            "california_nevada": 0.3125,
+            "alaska": 0.6111
+          },
+          "loro_range": [
+            0.3125,
+            0.6111
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.889813,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 62,
+          "n_controls": 124,
+          "n_complete_1_2_sets": 62,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 1.1517,
+          "median_control": 0.8471,
+          "auroc": 0.6343,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.5506,
+            0.717
+          ],
+          "auroc_ci95_region_boot": [
+            0.5678,
+            0.7097
+          ],
+          "auprc": 0.5006,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.000401119250267539,
+          "p_exact_one_sided": 0.000401,
+          "low_fpr_10pct_point": {
+            "recall": 0.3226,
+            "fpr": 0.0968
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5161,
+            "fpr": 0.2903
+          },
+          "loro_auroc": {
+            "california_nevada": 0.6203,
+            "alaska": 0.6587,
+            "japan": 0.6156,
+            "chile": 0.6441,
+            "new_zealand": 0.6474,
+            "mediterranean": 0.6204
+          },
+          "loro_range": [
+            0.6156,
+            0.6587
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.001203,
+          "survives_fdr_05": true
+        },
+        "epicentral_migration": {
+          "n_cases": 45,
+          "n_controls": 81,
+          "n_complete_1_2_sets": 36,
+          "n_partial_1_1_sets": 9,
+          "n_active_regions": 6,
+          "median_case": 4.4915,
+          "median_control": -1.2197,
+          "auroc": 0.617,
+          "expected_null_auroc": 0.4963,
+          "auroc_ci95_triplet_boot": [
+            0.5117,
+            0.7125
+          ],
+          "auroc_ci95_region_boot": [
+            0.5539,
+            0.7266
+          ],
+          "auprc": 0.4685,
+          "auprc_baseline_prevalence": 0.3571,
+          "p_exact_one_sided_raw": 0.007806045111180301,
+          "p_exact_one_sided": 0.007806,
+          "low_fpr_10pct_point": {
+            "recall": 0.1778,
+            "fpr": 0.0988
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5556,
+            "fpr": 0.3827
+          },
+          "loro_auroc": {
+            "california_nevada": 0.6048,
+            "alaska": 0.6386,
+            "japan": 0.5923,
+            "chile": 0.6523,
+            "new_zealand": 0.6097,
+            "mediterranean": 0.6076
+          },
+          "loro_range": [
+            0.5923,
+            0.6523
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.011709,
+          "survives_fdr_05": true
+        }
+      }
+    },
+    "undeclustered_all_m65": {
+      "n_cases": 80,
+      "n_controls": 160,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 18,
+          "n_controls": 35,
+          "n_complete_1_2_sets": 17,
+          "n_partial_1_1_sets": 1,
+          "n_active_regions": 2,
+          "median_case": -0.0719,
+          "median_control": 0.0458,
+          "auroc": 0.4238,
+          "expected_null_auroc": 0.5095,
+          "auroc_ci95_triplet_boot": [
+            0.2778,
+            0.5725
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.3519,
+          "auprc_baseline_prevalence": 0.3396,
+          "p_exact_one_sided_raw": 0.842147105699409,
+          "p_exact_one_sided": 0.842147,
+          "low_fpr_10pct_point": {
+            "recall": 0.1111,
+            "fpr": 0.0857
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5556,
+            "fpr": 0.7143
+          },
+          "loro_auroc": {
+            "california_nevada": 0.3747,
+            "alaska": 0.6111
+          },
+          "loro_range": [
+            0.3747,
+            0.6111
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.842147,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 80,
+          "n_controls": 160,
+          "n_complete_1_2_sets": 80,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 1.2574,
+          "median_control": 0.7946,
+          "auroc": 0.6956,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.6246,
+            0.7642
+          ],
+          "auroc_ci95_region_boot": [
+            0.6495,
+            0.7444
+          ],
+          "auprc": 0.5901,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 4.3271684023998505e-08,
+          "p_exact_one_sided": 0.0,
+          "low_fpr_10pct_point": {
+            "recall": 0.4,
+            "fpr": 0.0938
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5,
+            "fpr": 0.25
+          },
+          "loro_auroc": {
+            "california_nevada": 0.6874,
+            "alaska": 0.7157,
+            "japan": 0.6964,
+            "chile": 0.6828,
+            "new_zealand": 0.701,
+            "mediterranean": 0.6909
+          },
+          "loro_range": [
+            0.6828,
+            0.7157
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.0,
+          "survives_fdr_05": true
+        },
+        "epicentral_migration": {
+          "n_cases": 62,
+          "n_controls": 105,
+          "n_complete_1_2_sets": 43,
+          "n_partial_1_1_sets": 19,
+          "n_active_regions": 6,
+          "median_case": 10.5056,
+          "median_control": -1.3142,
+          "auroc": 0.6567,
+          "expected_null_auroc": 0.506,
+          "auroc_ci95_triplet_boot": [
+            0.5724,
+            0.7403
+          ],
+          "auroc_ci95_region_boot": [
+            0.6205,
+            0.7216
+          ],
+          "auprc": 0.524,
+          "auprc_baseline_prevalence": 0.3713,
+          "p_exact_one_sided_raw": 0.00029908075957446156,
+          "p_exact_one_sided": 0.000299,
+          "low_fpr_10pct_point": {
+            "recall": 0.2258,
+            "fpr": 0.0952
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5323,
+            "fpr": 0.2667
+          },
+          "loro_auroc": {
+            "california_nevada": 0.6495,
+            "alaska": 0.6709,
+            "japan": 0.658,
+            "chile": 0.6556,
+            "new_zealand": 0.6513,
+            "mediterranean": 0.6525
+          },
+          "loro_range": [
+            0.6495,
+            0.6709
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.000449,
+          "survives_fdr_05": true
+        }
+      }
+    },
+    "fully_covered_interior_300km": {
+      "n_cases": 26,
+      "n_controls": 52,
+      "primary_precursors": {
+        "b_value_drop": {
+          "n_cases": 6,
+          "n_controls": 12,
+          "n_complete_1_2_sets": 6,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 2,
+          "median_case": -0.096,
+          "median_control": -0.0227,
+          "auroc": 0.4583,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.1667,
+            0.75
+          ],
+          "auroc_ci95_region_boot": null,
+          "auprc": 0.4419,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.6433470507544581,
+          "p_exact_one_sided": 0.643347,
+          "low_fpr_10pct_point": {
+            "recall": 0.1667,
+            "fpr": 0.0
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.8333,
+            "fpr": 0.6667
+          },
+          "loro_auroc": {
+            "california_nevada": 0.32
+          },
+          "loro_range": [
+            0.32,
+            0.32
+          ],
+          "description": "Gutenberg-Richter b-value drop (exact discrete MLE, N_pre>=10)",
+          "q_bh_fdr": 0.643347,
+          "survives_fdr_05": false
+        },
+        "foreshock_rate_ratio": {
+          "n_cases": 26,
+          "n_controls": 52,
+          "n_complete_1_2_sets": 26,
+          "n_partial_1_1_sets": 0,
+          "n_active_regions": 6,
+          "median_case": 1.0511,
+          "median_control": 0.9111,
+          "auroc": 0.5899,
+          "expected_null_auroc": 0.5,
+          "auroc_ci95_triplet_boot": [
+            0.4508,
+            0.726
+          ],
+          "auroc_ci95_region_boot": [
+            0.5132,
+            0.7619
+          ],
+          "auprc": 0.4792,
+          "auprc_baseline_prevalence": 0.3333,
+          "p_exact_one_sided_raw": 0.061450740861756656,
+          "p_exact_one_sided": 0.061451,
+          "low_fpr_10pct_point": {
+            "recall": 0.2692,
+            "fpr": 0.0962
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5,
+            "fpr": 0.3269
+          },
+          "loro_auroc": {
+            "california_nevada": 0.5708,
+            "alaska": 0.6227,
+            "japan": 0.6056,
+            "chile": 0.6129,
+            "new_zealand": 0.5964,
+            "mediterranean": 0.543
+          },
+          "loro_range": [
+            0.543,
+            0.6227
+          ],
+          "description": "Empirical foreshock rate ratio (30d/335d)",
+          "q_bh_fdr": 0.184352,
+          "survives_fdr_05": false
+        },
+        "epicentral_migration": {
+          "n_cases": 18,
+          "n_controls": 35,
+          "n_complete_1_2_sets": 17,
+          "n_partial_1_1_sets": 1,
+          "n_active_regions": 5,
+          "median_case": 1.9602,
+          "median_control": -0.9608,
+          "auroc": 0.5952,
+          "expected_null_auroc": 0.5106,
+          "auroc_ci95_triplet_boot": [
+            0.4167,
+            0.7593
+          ],
+          "auroc_ci95_region_boot": [
+            0.5017,
+            0.77
+          ],
+          "auprc": 0.4749,
+          "auprc_baseline_prevalence": 0.3396,
+          "p_exact_one_sided_raw": 0.15009274845037932,
+          "p_exact_one_sided": 0.150093,
+          "low_fpr_10pct_point": {
+            "recall": 0.1667,
+            "fpr": 0.0571
+          },
+          "fpr_at_50pct_recall": {
+            "recall": 0.5556,
+            "fpr": 0.4286
+          },
+          "loro_auroc": {
+            "california_nevada": 0.59,
+            "alaska": 0.7053,
+            "japan": 0.5655,
+            "chile": 0.5995,
+            "mediterranean": 0.5585
+          },
+          "loro_range": [
+            0.5585,
+            0.7053
+          ],
+          "description": "Epicentral migration toward eventual epicenter (mean_dist_base - mean_dist_pre)",
+          "q_bh_fdr": 0.225139,
+          "survives_fdr_05": false
+        }
+      },
+      "multi_draw_control_robustness": {
+        "b_value_drop": {
+          "n_draws": 200,
+          "auroc_median": 0.4444,
+          "auroc_p025_p975": [
+            0.2914,
+            0.625
+          ],
+          "p_exact_median": 0.650892,
+          "q_bh_median": 0.650892,
+          "frac_draws_q_lt_05": 0.0
+        },
+        "foreshock_rate_ratio": {
+          "n_draws": 200,
+          "auroc_median": 0.6144,
+          "auroc_p025_p975": [
+            0.5507,
+            0.6801
+          ],
+          "p_exact_median": 0.047211,
+          "q_bh_median": 0.115199,
+          "frac_draws_q_lt_05": 0.205
+        },
+        "epicentral_migration": {
+          "n_draws": 200,
+          "auroc_median": 0.5998,
+          "auroc_p025_p975": [
+            0.5033,
+            0.6895
+          ],
+          "p_exact_median": 0.113082,
+          "q_bh_median": 0.183901,
+          "frac_draws_q_lt_05": 0.08
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "source": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+  "starttime": "2014-01-01T00:00:00",
+  "endtime": "2026-12-28T00:00:00",
+  "regions": {
+    "california_nevada": {
+      "label": "California / Nevada",
+      "minlat": 32.0,
+      "maxlat": 42.5,
+      "minlon": -125.5,
+      "maxlon": -114.0,
+      "minmag": 1.5,
+      "chunk_years": 1,
+      "file": "usgs_california_nevada_2014_2026.csv.gz",
+      "sha256": "69e628f049450e5bfaae9d3641be2e1105543d681e9226b9d815d21674e4f681",
+      "total_events_2014_2026": 142730,
+      "raw_m65_2015_2026": 3
+    },
+    "alaska": {
+      "label": "Alaska",
+      "minlat": 51.0,
+      "maxlat": 72.0,
+      "minlon": -179.9,
+      "maxlon": -130.0,
+      "minmag": 2.0,
+      "chunk_years": 1,
+      "file": "usgs_alaska_2014_2026.csv.gz",
+      "sha256": "a44ffbfbb089e541c42038508847b705fcd4d12c679f99435212583d3f27cce8",
+      "total_events_2014_2026": 143777,
+      "raw_m65_2015_2026": 19
+    },
+    "japan": {
+      "label": "Japan",
+      "minlat": 29.0,
+      "maxlat": 46.0,
+      "minlon": 128.0,
+      "maxlon": 146.5,
+      "minmag": 3.0,
+      "chunk_years": 13,
+      "file": "usgs_japan_2014_2026.csv.gz",
+      "sha256": "e48785ebeeddbff7e58165ad6afc38f10a88d3d42efb4698d5d8c292b798c0eb",
+      "total_events_2014_2026": 10763,
+      "raw_m65_2015_2026": 23
+    },
+    "chile": {
+      "label": "Chile",
+      "minlat": -46.0,
+      "maxlat": -17.5,
+      "minlon": -76.5,
+      "maxlon": -66.5,
+      "minmag": 3.0,
+      "chunk_years": 13,
+      "file": "usgs_chile_2014_2026.csv.gz",
+      "sha256": "c6571849dabb24387d4beb7d5b08937f5f9e3d445d396b43383d869bf783a6b4",
+      "total_events_2014_2026": 12489,
+      "raw_m65_2015_2026": 23
+    },
+    "new_zealand": {
+      "label": "New Zealand",
+      "minlat": -48.0,
+      "maxlat": -34.0,
+      "minlon": 165.0,
+      "maxlon": 179.9,
+      "minmag": 3.0,
+      "chunk_years": 13,
+      "file": "usgs_new_zealand_2014_2026.csv.gz",
+      "sha256": "064d0d9fd5e8368f25ed882571476b8702bede1eb67824d2cdbe21e8620b70e6",
+      "total_events_2014_2026": 2162,
+      "raw_m65_2015_2026": 6
+    },
+    "mediterranean": {
+      "label": "Mediterranean (Italy/Greece)",
+      "minlat": 34.0,
+      "maxlat": 47.0,
+      "minlon": 6.0,
+      "maxlon": 30.0,
+      "minmag": 2.5,
+      "chunk_years": 13,
+      "file": "usgs_mediterranean_2014_2026.csv.gz",
+      "sha256": "e4adfdd0d388af8ab2116e7e75304913b8f4a82d1b81cb7fb741ff2db81a1700",
+      "total_events_2014_2026": 4957,
+      "raw_m65_2015_2026": 6
+    },
+    "iceland": {
+      "label": "Iceland",
+      "minlat": 62.5,
+      "maxlat": 67.5,
+      "minlon": -25.5,
+      "maxlon": -12.0,
+      "minmag": 2.5,
+      "chunk_years": 13,
+      "file": "usgs_iceland_2014_2026.csv.gz",
+      "sha256": "6d4bb4110be59a0a1b1c09c94e890d4f3d40cb1052a92ddbd084a95f32a44b8c",
+      "total_events_2014_2026": 770,
+      "raw_m65_2015_2026": 0
+    }
+  }
+}

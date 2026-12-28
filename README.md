@@ -4,7 +4,7 @@
 
 **Open-science hub for terrestrial Earth, atmosphere, methane, and climate audits.**
 
-This repository indexes six Zenodo-archived open-science releases covering Nordic wild bilberry yield and retail-price audits, NASA EMIT methane cross-matches, eclipse river-temperature signatures, historical meteorology, and long-horizon European weather records.
+This repository indexes seven Zenodo-archived open-science releases (eight total releases) covering seismic precursor audits, Sentinel-2 surface-change measurements, Nordic wild bilberry yield and retail-price audits, NASA EMIT methane cross-matches, eclipse river-temperature signatures, historical meteorology, and long-horizon European weather records.
 
 **Marine & oceanography studies** (`rogue_waves_2026/`, `noaa-seabed-wreck-audit-2026`, `antarctic-seamount-2026`, and `bermuda-triangle-shipping-2026`) now live canonically in **[`rpinho/ocean`](https://github.com/rpinho/ocean)**. The frozen [`rogue_waves_2026/`](rogue_waves_2026/) folder remains in this repository so existing commit and DOI links stay unbroken.
 
@@ -14,10 +14,11 @@ All existing standalone repositories remain live at their original URLs so publi
 
 Sister hubs: [ocean](https://github.com/rpinho/ocean) · [mh370](https://github.com/rpinho/mh370) · [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [history](https://github.com/rpinho/history) · [science](https://github.com/rpinho/science) · [aliens](https://github.com/rpinho/aliens)
 
-## Indexed Earth, Atmosphere & Climate Studies (7 Open-Science Releases)
+## Indexed Earth, Atmosphere & Climate Studies (8 Open-Science Releases)
 
 | Study | Summary | Zenodo DOI | Repository |
 |---|---|---|---|
+| **Global Seismic Precursor & Matched-Control Audit (2015-2026)** | Retrospective epicenter-conditioned audit of three earthquake precursors across 48 symmetric-eligibility `M >= 6.5` mainshocks vs. 96 1:2 matched controls (7 USGS ComCat regions, 2014-only `M_c`, exact DP permutations, 200 control draws). Empirical foreshock rate ratio clears BH-FDR in 95.5% of draws at `R = 150 km` (200-draw median AUROC `0.6421`, primary `0.5972`, `q = 0.0327`, weakened at `R = 100 km` and in the `>= 300 km` interior subset); epicentral migration fails (`0.5676`, `9.0%` draws); `b`-value drop is inconclusive/fails (`0.4091`, `0.0%` draws). Cross-lab `Opus 5.6` + `GPT-6.3 Astra` double `ACCEPT`. | [`10.5281/zenodo.25704946`](https://doi.org/10.5281/zenodo.25704946) | [`seismic_precursor_audit_2026/`](seismic_precursor_audit_2026/) |
 | **Satellite Swarm 1227: Sentinel-2 Surface-Change Measurements (2017-2026)** | Paired Sentinel-2 L2A surface-change measurements across six sites (Lake Abijatta +91.568 km2 water gain, La Pampa 35.751 km2, Merian 10.713 km2, Salar de Llullaillaco 11.614 km2, Stargate Abilene 3.196 km2; Lake Marmara rejected by referee), pixel-for-pixel verified (`valid_xor = 0`, `change_xor = 0`) in an adversarial audit by `GPT-6.3 Astra` (`ACCEPT_WITH_CAVEATS`). | Pending | [`satellite_swarm_1227/`](satellite_swarm_1227/) |
 | **Swedish Wild Bilberry Yield Forecast Audit (2016-2025)** | Walk-forward and leave-one-year-out audit of pre-fruiting April-May SMHI weather vs. trailing regional median for Swedish wild bilberry (*Vaccinium myrtillus*) density and production (SLU Table 2.6). Null result, numerically reproduced: none of five spring-weather models cleared zero against the trailing regional median. | [`10.5281/zenodo.25699722`](https://doi.org/10.5281/zenodo.25699722) | [`bilberry_forecast/`](bilberry_forecast/) |
 | **Nordic Wild Bilberry Retail Price Gap & Picker Audit (2000-2026)** | Audit of Swedish wild bilberry retail-to-wholesale/first-sale ratios (Eurostat Comext CN8 08119050, ECB EUR/SEK, Ruokavirasto MarSi 2000-2025, Mathem Dec 2026 snapshot, 6% Swedish food VAT). Frozen 10-matched-lot bar returns a null for lack of matched data (0 matched lots); post-hoc MarSi berry-vs-mushroom contrast (+76.0%) is confounded by the 2024 Thai-picker visa shock. | [`10.5281/zenodo.25699912`](https://doi.org/10.5281/zenodo.25699912) | [`berry_price_gap/`](berry_price_gap/) |
