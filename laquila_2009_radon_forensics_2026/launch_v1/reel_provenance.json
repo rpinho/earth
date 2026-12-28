@@ -1,0 +1,28 @@
+{
+  "asset": "earthquake_prediction_reel_v1_9x16.mp4",
+  "ai_broll": false,
+  "renderer": "procedural Python 3D wireframe telemetry engine (numpy + Pillow + ffmpeg H.264 yuv420p)",
+  "voiceover": "Gemini TTS Charon (gemini-3.8-flash-tts), paced via ffmpeg atempo=1.12 and synced via silencedetect",
+  "sources": [
+    {
+      "type": "procedural_3d_wireframe",
+      "description": "Procedural 3D glowing Apennines normal-fault wireframe, underground rock-fracture radon cutaway, and 3D wireframe Earth globe rendered in Python numpy/PIL",
+      "ai_generated": false
+    },
+    {
+      "type": "primary_geophysical_archive",
+      "description": "INGV ISIDe Central Apennines earthquake catalog (257,387 quakes, 2005-2026; 8,937 L'Aquila 2009 quakes)",
+      "doi": "10.5281/zenodo.25717423"
+    },
+    {
+      "type": "primary_geophysical_archive",
+      "description": "INGV IRON Central Apennines radon network (7 stations, 15,561 station-days, 2009-2021) paired with Open-Meteo Historical Weather",
+      "doi": "10.6084/m9.figshare.27292554.v1"
+    },
+    {
+      "type": "primary_geophysical_archive",
+      "description": "USGS ComCat global seismic catalog (317,648 quakes, 2014-2026, 48 M>=6.5 mainshocks vs 96 matched controls across 7 regions)",
+      "doi": "10.5281/zenodo.25704946"
+    }
+  ]
+}
