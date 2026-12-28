@@ -44,10 +44,11 @@ def load_weather(manifest, years, anchors_only=False):
         if "station_id" not in m or (anchors_only and not m["anchor"]):
             continue
         rows = fd.analysis_rows(fd.load(fn))
-        for y in years:  # no missing day in April, May, October or November of any year
+        for y in years:  # strict May 31 UTC cutoff drops May 31 rows whose window ends June 1 (p2, p5 -> 30 days in May)
             for mo, n in fd.MONTH_DAYS.items():
                 got = sum(k.startswith(f"{y}-{mo:02d}-") for k in rows)
-                assert got == n, f"{fn}: {y}-{mo:02d} has {got} of {n} days"
+                expected = 30 if (mo == 5 and m["parameter"] in ("2", "5")) else n
+                assert got == expected, f"{fn}: {y}-{mo:02d} has {got} of {expected} days"
         r = REG.index(m["region"])
         for i, y in enumerate(years):
             def days(*months):

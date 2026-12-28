@@ -67,7 +67,11 @@ def request(url, body=None):
 
 
 def analysis_rows(raw):
-    """Return {ISO date: value text} for April, May, October, November of the study years."""
+    """Return {ISO date: value text} for April, May, October, November of the study years.
+
+    Excludes any May observation window whose end timestamp (column 1, Till Datum Tid UTC)
+    falls on or after June 1, preserving the strict May 31 cutoff.
+    """
     rows = {}
     for line in raw.decode("utf-8-sig").splitlines():
         c = line.split(";")
@@ -75,6 +79,8 @@ def analysis_rows(raw):
             continue
         y, m = int(c[2][:4]), int(c[2][5:7])
         if y in YEARS and m in MONTH_DAYS:
+            if m == 5 and c[1][:10] >= f"{y}-06-01":
+                continue
             if c[2] in rows:
                 raise ValueError("duplicate day " + c[2])
             float(c[3])
@@ -90,9 +96,10 @@ def check_smhi(raw, station, param):
     for y in YEARS:
         for m, n in MONTH_DAYS.items():
             got = sum(k.startswith(f"{y}-{m:02d}-") for k in rows)
+            expected = 30 if (m == 5 and param in ("2", "5")) else n
             need_all = m in (4, 5) or param == "2"
-            if need_all and got != n:
-                raise ValueError(f"{station}/{param}: {y}-{m:02d} has {got} of {n} days")
+            if need_all and got != expected:
+                raise ValueError(f"{station}/{param}: {y}-{m:02d} has {got} of {expected} days")
     text = "\n".join(f"{k};{v}" for k, v in sorted(rows.items()))
     return head[1].split(";")[0], head[4], len(rows), sha(text.encode())
 

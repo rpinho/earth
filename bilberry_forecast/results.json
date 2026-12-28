@@ -255,8 +255,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "fa6f843079e00c6bf153ea22b78879f15b32c19bfc653c0f3e058b24c7e3c827"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "9df17e597375f45ea3f84e8b3f23bf60ba08ef113c50d4ecd53f2bd008c63b06"
    },
    "smhi_p2_104580.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/104580/period/corrected-archive/data.csv",
@@ -271,8 +271,8 @@
     "anchor": true,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "f6e57f59f4178e6ea1717d345baba68591d384d72d259b811e4bdec18eb95077"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "dad994436f42f60c09abffbc54fb102edcb929ae2b0285ef29c4c674dc45085b"
    },
    "smhi_p2_117440.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/117440/period/corrected-archive/data.csv",
@@ -287,8 +287,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "a15b12389b24fa7d69df9904bfc0076a90344c9141613ca3c08f96136e0dfe61"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "dedea8cb4b0ff8fdb043a86d2b2c9185ee0a16827ecda49f1fd847ee9314fd6f"
    },
    "smhi_p2_134110.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/134110/period/corrected-archive/data.csv",
@@ -303,8 +303,8 @@
     "anchor": true,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "ff92324c745d214c2cb6b97082611728852399d9170c072961471ab7eacfc807"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "988f928b4b67661bc37e732e1bb4b08d5fcdf42632031e4eac8adf68fe9a70a2"
    },
    "smhi_p2_136090.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/136090/period/corrected-archive/data.csv",
@@ -319,8 +319,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "cc27e1b3f08b98f4c3f30837836c276fb30f5c36fb9597985be52b7a3e15affe"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "d64050a77740e664b8cacef42fada8095c9abb5c38b80c6ec23333228f808c56"
    },
    "smhi_p2_148330.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/148330/period/corrected-archive/data.csv",
@@ -335,8 +335,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "979c7b220249088726a0c6684c952fedf131d0622b4913614300ded778dfd4ec"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "9542df1e07426cb66b1591ed32101d80bd2d2663233ac3ecc91f93ee297dcf08"
    },
    "smhi_p2_162860.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/162860/period/corrected-archive/data.csv",
@@ -351,8 +351,8 @@
     "anchor": true,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "bc8a549cc4f7286f822871d242deddc2de0944dd37e4ea2910696e25b1c48f25"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "8fdef6b1f18d6746af545709d7eab8705ae6d4116b2ce1b1b4605fc418f71d5d"
    },
    "smhi_p2_180760.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/180760/period/corrected-archive/data.csv",
@@ -367,8 +367,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "4ad62eb3c25fa51a7f3a92e5d2819c273117a95349591f93cb117a0d6ce99a9d"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "75e9fa897967112992f3fc5f5b08079e087fd1c2859be61dd34f2cce0ff1a3e5"
    },
    "smhi_p2_64510.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/64510/period/corrected-archive/data.csv",
@@ -383,8 +383,8 @@
     "anchor": true,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "bf6a63ab2b2b9ced0194dcf00aede4f75bcbfdfff8ae6b1945ee5627600129b8"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "3fa0774ab2394d38249b0e7ff903e06c1d6047f79e9164429586ced4dd3e58c0"
    },
    "smhi_p2_83270.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/83270/period/corrected-archive/data.csv",
@@ -399,8 +399,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "2e255deedbd81a27b27116f66d07576d5a391dd93c296fa2e11916a29a0b6dc3"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "e3bb02028bb319f4fb647284b3639c76be487ea661120f1e9f9e8d6f913ccc89"
    },
    "smhi_p2_85240.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/85240/period/corrected-archive/data.csv",
@@ -415,8 +415,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "f628edf6beae8b0666192ea21274e36fa647c736bb7e543e59dd3a980b2ea15e"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "b484255391a069d323ca8d365be17bbb8bee459cc019a35552fafa815b21380c"
    },
    "smhi_p2_97530.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/2/station/97530/period/corrected-archive/data.csv",
@@ -431,8 +431,8 @@
     "anchor": false,
     "parameter": "2",
     "parameter_description": "Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "40589978e437e795781e1f66538d24ada9a41019cf9d7fb9ee4c7d4a5b3b4622"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "1a1cd8258d70ad36a12de15283952ec905b16105f465c6693a80215e00d79fb9"
    },
    "smhi_p5_103090.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/103090/period/corrected-archive/data.csv",
@@ -447,8 +447,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "720d14c017686fa63672040e93e789d48e1f9ad1ab3335b9a5dcafe0ad693872"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "e604f09f42876a6f9c31c27ebad1f14173ac1b15d93b142d4cfc571fa956a381"
    },
    "smhi_p5_104580.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/104580/period/corrected-archive/data.csv",
@@ -463,8 +463,8 @@
     "anchor": true,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "01eb85bc8816611b135a2253e1c53b0c50c909fbd36e7b5163eed46b7a6140d3"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "072d645ed5cac63c375c28237b2c06744beb261e21dbf0f29f77ac43f9108b36"
    },
    "smhi_p5_117440.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/117440/period/corrected-archive/data.csv",
@@ -479,8 +479,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "5930b4da78e8b1ea6f06887272095db445b255de06673b664a15c1f35ba0646f"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "955178d97629492bdf0ee849ada675d86fdfa4d096c0933b447f85ea68cb98ca"
    },
    "smhi_p5_134090.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/134090/period/corrected-archive/data.csv",
@@ -495,8 +495,8 @@
     "anchor": true,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "a968403b0509c73d22c691844c06e7d93a295bc7b53841edfeebe598da2f2ccb"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "e5b3ca59c0fc1418f4db51b6a0b847e088ece0269d219efc6b4e340aecf4aab6"
    },
    "smhi_p5_136090.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/136090/period/corrected-archive/data.csv",
@@ -511,8 +511,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "2c93f4e1ac02557879dce45031cd1b28d6dec640e78fdf996274c1a29ec8bc3a"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "78589ce2bc7308457b6a0009011bc7d90c3af191d108636cc28ac83490e005c0"
    },
    "smhi_p5_148330.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/148330/period/corrected-archive/data.csv",
@@ -527,8 +527,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "b34636d72adeea7a966ef3245c3c4fcda9622cd97917fa8ed2646642b5577980"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "bc54290f2a80a1512f6d0b838f240de89e7689a11a0b2f93d3493dc9cc4fdb89"
    },
    "smhi_p5_162860.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/162860/period/corrected-archive/data.csv",
@@ -543,8 +543,8 @@
     "anchor": true,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "10568d6c2aa0e0294cf29f429306b890eb155894438f334d3b1479905aa0fae5"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "63d1b3af8258ab549dd1e8a666788ee6bc04a46223f159100086c3434d0f6c8b"
    },
    "smhi_p5_180760.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/180760/period/corrected-archive/data.csv",
@@ -559,8 +559,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "8fa9bf966eb94987bb3a3394724094fb6ac57ba28ecc7e23b0692330f9c56db7"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "ff9bdb3ca80a7a259f0b603cf4212a28a8a24ab72dd97e05f8cdfb14e0ea9c13"
    },
    "smhi_p5_64510.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/64510/period/corrected-archive/data.csv",
@@ -575,8 +575,8 @@
     "anchor": true,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "681207250648f25cc25ba3f258b909e90075a63eefd073ba2fa48bbd27ca0a23"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "4a8f212c09afde378332c554bc0e41debcb25c32e969f3f4549ee89a0f1cb9ee"
    },
    "smhi_p5_83270.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/83270/period/corrected-archive/data.csv",
@@ -591,8 +591,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "42a4b35a238e6a04bb0343f822879ad3df80e8e61ff9255e9cddbbf56f89b3ed"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "c92241eec7036af9219d3e6a81132abd30e5e340f75cf4c1faf6e921d6071d4b"
    },
    "smhi_p5_85240.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/85240/period/corrected-archive/data.csv",
@@ -607,8 +607,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "6cf7bca4cf449846b81191aab3a42f5af668f4b77c5a76168c7eec60ceaf0091"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "e9948dfd417317015cae37ab6e6efaf9d103035b70f86173cd1dcb153f7a0cf6"
    },
    "smhi_p5_97530.csv.gz": {
     "url": "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/97530/period/corrected-archive/data.csv",
@@ -623,8 +623,8 @@
     "anchor": false,
     "parameter": "5",
     "parameter_description": "Nederbördsmängd;summa 1 dygn, 1 gång/dygn, kl 06;millimeter",
-    "analysis_rows": 1220,
-    "analysis_rows_sha256": "de7426622b8d533428d09bbedd72bf2d704b16b33e3da05c199e1bcf8359432a"
+    "analysis_rows": 1210,
+    "analysis_rows_sha256": "345a3b490e78e7b2b01b0315dda191c3f3d27f3d85ec83bcb2ec4ebade2e628e"
    }
   }
  },
@@ -801,28 +801,28 @@
    "N Norrland": {
     "may_frost_days": 11.667,
     "may_min_temp_c": -3.733,
-    "apr_may_gdd5": 130.1,
-    "apr_may_precip_mm": 85.9,
+    "apr_may_gdd5": 117.067,
+    "apr_may_precip_mm": 83.233,
     "oct_nov_mean_temp_c": -1.48
    },
    "S Norrland": {
     "may_frost_days": 5.333,
     "may_min_temp_c": -2.067,
-    "apr_may_gdd5": 146.6,
+    "apr_may_gdd5": 134.667,
     "apr_may_precip_mm": 116.633,
     "oct_nov_mean_temp_c": 1.05
    },
    "Svealand": {
     "may_frost_days": 4.0,
     "may_min_temp_c": -2.033,
-    "apr_may_gdd5": 201.267,
+    "apr_may_gdd5": 189.167,
     "apr_may_precip_mm": 126.267,
     "oct_nov_mean_temp_c": 2.359
    },
    "Götaland": {
     "may_frost_days": 0.667,
     "may_min_temp_c": 0.3,
-    "apr_may_gdd5": 271.6,
+    "apr_may_gdd5": 257.2,
     "apr_may_precip_mm": 80.3,
     "oct_nov_mean_temp_c": 4.165
    }
@@ -831,29 +831,29 @@
    "N Norrland": {
     "may_frost_days": 16.333,
     "may_min_temp_c": -7.133,
-    "apr_may_gdd5": 51.5,
-    "apr_may_precip_mm": 59.233,
+    "apr_may_gdd5": 50.6,
+    "apr_may_precip_mm": 58.8,
     "oct_nov_mean_temp_c": -1.49
    },
    "S Norrland": {
     "may_frost_days": 10.0,
     "may_min_temp_c": -6.167,
-    "apr_may_gdd5": 110.233,
-    "apr_may_precip_mm": 39.633,
+    "apr_may_gdd5": 107.433,
+    "apr_may_precip_mm": 39.533,
     "oct_nov_mean_temp_c": 1.648
    },
    "Svealand": {
     "may_frost_days": 8.333,
     "may_min_temp_c": -6.5,
-    "apr_may_gdd5": 181.8,
+    "apr_may_gdd5": 174.933,
     "apr_may_precip_mm": 56.667,
     "oct_nov_mean_temp_c": 3.115
    },
    "Götaland": {
     "may_frost_days": 5.0,
     "may_min_temp_c": -2.933,
-    "apr_may_gdd5": 247.633,
-    "apr_may_precip_mm": 55.3,
+    "apr_may_gdd5": 239.8,
+    "apr_may_precip_mm": 53.767,
     "oct_nov_mean_temp_c": 5.516
    }
   },
@@ -861,28 +861,28 @@
    "N Norrland": {
     "may_frost_days": 4.667,
     "may_min_temp_c": -3.167,
-    "apr_may_gdd5": 186.833,
+    "apr_may_gdd5": 178.6,
     "apr_may_precip_mm": 44.267,
     "oct_nov_mean_temp_c": -0.057
    },
    "S Norrland": {
     "may_frost_days": 2.333,
     "may_min_temp_c": -2.133,
-    "apr_may_gdd5": 261.233,
-    "apr_may_precip_mm": 59.433,
+    "apr_may_gdd5": 249.533,
+    "apr_may_precip_mm": 58.133,
     "oct_nov_mean_temp_c": 2.584
    },
    "Svealand": {
     "may_frost_days": 1.0,
     "may_min_temp_c": -1.1,
-    "apr_may_gdd5": 350.333,
+    "apr_may_gdd5": 338.0,
     "apr_may_precip_mm": 67.767,
     "oct_nov_mean_temp_c": 3.875
    },
    "Götaland": {
     "may_frost_days": 0.333,
     "may_min_temp_c": 1.067,
-    "apr_may_gdd5": 415.6,
+    "apr_may_gdd5": 402.767,
     "apr_may_precip_mm": 60.5,
     "oct_nov_mean_temp_c": 5.909
    }
@@ -891,29 +891,29 @@
    "N Norrland": {
     "may_frost_days": 8.667,
     "may_min_temp_c": -6.067,
-    "apr_may_gdd5": 111.1,
-    "apr_may_precip_mm": 96.9,
+    "apr_may_gdd5": 110.033,
+    "apr_may_precip_mm": 94.267,
     "oct_nov_mean_temp_c": -4.203
    },
    "S Norrland": {
     "may_frost_days": 6.667,
     "may_min_temp_c": -4.133,
-    "apr_may_gdd5": 159.467,
+    "apr_may_gdd5": 156.5,
     "apr_may_precip_mm": 74.267,
     "oct_nov_mean_temp_c": 0.337
    },
    "Svealand": {
     "may_frost_days": 8.667,
     "may_min_temp_c": -4.033,
-    "apr_may_gdd5": 224.633,
-    "apr_may_precip_mm": 104.133,
+    "apr_may_gdd5": 218.767,
+    "apr_may_precip_mm": 104.033,
     "oct_nov_mean_temp_c": 2.397
    },
    "Götaland": {
     "may_frost_days": 4.0,
     "may_min_temp_c": -1.667,
-    "apr_may_gdd5": 266.1,
-    "apr_may_precip_mm": 68.633,
+    "apr_may_gdd5": 258.2,
+    "apr_may_precip_mm": 68.033,
     "oct_nov_mean_temp_c": 5.134
    }
   },
@@ -921,28 +921,28 @@
    "N Norrland": {
     "may_frost_days": 17.0,
     "may_min_temp_c": -6.1,
-    "apr_may_gdd5": 62.8,
+    "apr_may_gdd5": 52.833,
     "apr_may_precip_mm": 37.333,
     "oct_nov_mean_temp_c": 1.442
    },
    "S Norrland": {
     "may_frost_days": 13.333,
     "may_min_temp_c": -2.967,
-    "apr_may_gdd5": 94.933,
+    "apr_may_gdd5": 83.567,
     "apr_may_precip_mm": 43.6,
     "oct_nov_mean_temp_c": 4.221
    },
    "Svealand": {
     "may_frost_days": 11.333,
     "may_min_temp_c": -4.467,
-    "apr_may_gdd5": 148.133,
+    "apr_may_gdd5": 137.767,
     "apr_may_precip_mm": 55.933,
     "oct_nov_mean_temp_c": 5.482
    },
    "Götaland": {
     "may_frost_days": 2.333,
     "may_min_temp_c": -1.733,
-    "apr_may_gdd5": 211.667,
+    "apr_may_gdd5": 201.2,
     "apr_may_precip_mm": 58.433,
     "oct_nov_mean_temp_c": 7.417
    }
@@ -951,28 +951,28 @@
    "N Norrland": {
     "may_frost_days": 11.667,
     "may_min_temp_c": -6.733,
-    "apr_may_gdd5": 69.4,
+    "apr_may_gdd5": 61.833,
     "apr_may_precip_mm": 64.667,
     "oct_nov_mean_temp_c": -1.587
    },
    "S Norrland": {
     "may_frost_days": 8.0,
     "may_min_temp_c": -4.4,
-    "apr_may_gdd5": 109.533,
+    "apr_may_gdd5": 101.033,
     "apr_may_precip_mm": 55.1,
     "oct_nov_mean_temp_c": 2.538
    },
    "Svealand": {
     "may_frost_days": 5.333,
     "may_min_temp_c": -5.333,
-    "apr_may_gdd5": 155.133,
+    "apr_may_gdd5": 143.967,
     "apr_may_precip_mm": 104.133,
     "oct_nov_mean_temp_c": 4.097
    },
    "Götaland": {
     "may_frost_days": 4.0,
     "may_min_temp_c": -2.267,
-    "apr_may_gdd5": 190.233,
+    "apr_may_gdd5": 178.667,
     "apr_may_precip_mm": 117.767,
     "oct_nov_mean_temp_c": 6.246
    }
@@ -981,29 +981,29 @@
    "N Norrland": {
     "may_frost_days": 8.667,
     "may_min_temp_c": -5.6,
-    "apr_may_gdd5": 101.867,
-    "apr_may_precip_mm": 67.233,
+    "apr_may_gdd5": 92.767,
+    "apr_may_precip_mm": 62.633,
     "oct_nov_mean_temp_c": 0.079
    },
    "S Norrland": {
     "may_frost_days": 5.0,
     "may_min_temp_c": -4.033,
-    "apr_may_gdd5": 141.733,
-    "apr_may_precip_mm": 56.6,
+    "apr_may_gdd5": 135.633,
+    "apr_may_precip_mm": 44.467,
     "oct_nov_mean_temp_c": 3.449
    },
    "Svealand": {
     "may_frost_days": 7.333,
     "may_min_temp_c": -4.0,
-    "apr_may_gdd5": 188.0,
-    "apr_may_precip_mm": 82.7,
+    "apr_may_gdd5": 182.3,
+    "apr_may_precip_mm": 72.633,
     "oct_nov_mean_temp_c": 5.475
    },
    "Götaland": {
     "may_frost_days": 2.0,
     "may_min_temp_c": -1.4,
-    "apr_may_gdd5": 228.967,
-    "apr_may_precip_mm": 104.433,
+    "apr_may_gdd5": 222.4,
+    "apr_may_precip_mm": 103.733,
     "oct_nov_mean_temp_c": 7.452
    }
   },
@@ -1011,28 +1011,28 @@
    "N Norrland": {
     "may_frost_days": 10.333,
     "may_min_temp_c": -7.1,
-    "apr_may_gdd5": 117.0,
-    "apr_may_precip_mm": 68.633,
+    "apr_may_gdd5": 113.067,
+    "apr_may_precip_mm": 68.5,
     "oct_nov_mean_temp_c": -5.168
    },
    "S Norrland": {
     "may_frost_days": 8.333,
     "may_min_temp_c": -5.2,
-    "apr_may_gdd5": 149.233,
+    "apr_may_gdd5": 144.533,
     "apr_may_precip_mm": 45.6,
     "oct_nov_mean_temp_c": -1.351
    },
    "Svealand": {
     "may_frost_days": 9.333,
     "may_min_temp_c": -5.733,
-    "apr_may_gdd5": 208.367,
+    "apr_may_gdd5": 199.3,
     "apr_may_precip_mm": 65.333,
     "oct_nov_mean_temp_c": 1.078
    },
    "Götaland": {
     "may_frost_days": 3.0,
     "may_min_temp_c": -2.867,
-    "apr_may_gdd5": 263.6,
+    "apr_may_gdd5": 252.3,
     "apr_may_precip_mm": 44.633,
     "oct_nov_mean_temp_c": 4.032
    }
@@ -1041,29 +1041,29 @@
    "N Norrland": {
     "may_frost_days": 10.0,
     "may_min_temp_c": -5.467,
-    "apr_may_gdd5": 177.333,
+    "apr_may_gdd5": 164.1,
     "apr_may_precip_mm": 52.233,
     "oct_nov_mean_temp_c": 0.692
    },
    "S Norrland": {
     "may_frost_days": 3.667,
     "may_min_temp_c": -3.4,
-    "apr_may_gdd5": 256.7,
+    "apr_may_gdd5": 243.767,
     "apr_may_precip_mm": 45.067,
     "oct_nov_mean_temp_c": 3.152
    },
    "Svealand": {
     "may_frost_days": 1.667,
     "may_min_temp_c": -1.2,
-    "apr_may_gdd5": 307.333,
-    "apr_may_precip_mm": 65.633,
+    "apr_may_gdd5": 293.867,
+    "apr_may_precip_mm": 64.367,
     "oct_nov_mean_temp_c": 4.002
    },
    "Götaland": {
     "may_frost_days": 0.333,
     "may_min_temp_c": 0.867,
-    "apr_may_gdd5": 367.467,
-    "apr_may_precip_mm": 94.967,
+    "apr_may_gdd5": 353.933,
+    "apr_may_precip_mm": 94.933,
     "oct_nov_mean_temp_c": 6.308
    }
   },
@@ -1071,28 +1071,28 @@
    "N Norrland": {
     "may_frost_days": 9.333,
     "may_min_temp_c": -5.167,
-    "apr_may_gdd5": 90.3,
-    "apr_may_precip_mm": 54.4,
+    "apr_may_gdd5": 86.3,
+    "apr_may_precip_mm": 48.733,
     "oct_nov_mean_temp_c": -0.399
    },
    "S Norrland": {
     "may_frost_days": 4.0,
     "may_min_temp_c": -1.933,
-    "apr_may_gdd5": 129.8,
+    "apr_may_gdd5": 124.933,
     "apr_may_precip_mm": 73.533,
     "oct_nov_mean_temp_c": 3.049
    },
    "Svealand": {
     "may_frost_days": 3.333,
     "may_min_temp_c": -2.533,
-    "apr_may_gdd5": 219.7,
+    "apr_may_gdd5": 212.967,
     "apr_may_precip_mm": 45.533,
     "oct_nov_mean_temp_c": 4.15
    },
    "Götaland": {
     "may_frost_days": 1.667,
     "may_min_temp_c": -1.767,
-    "apr_may_gdd5": 282.033,
+    "apr_may_gdd5": 273.333,
     "apr_may_precip_mm": 59.767,
     "oct_nov_mean_temp_c": 5.737
    }
@@ -1211,20 +1211,20 @@
       }
      },
      "spring_gdd": {
-      "mae": 3.9651636906538497,
+      "mae": 3.9327393331393465,
       "n_region_years": 24,
-      "relative_mae": 0.5417155011639272,
+      "relative_mae": 0.5352745036840386,
       "mae_by_region": {
-       "N Norrland": 2.2912201891577637,
-       "S Norrland": 3.4614348283493097,
-       "Svealand": 5.172327720213807,
-       "Götaland": 4.935672024894518
+       "N Norrland": 2.2217164062538592,
+       "S Norrland": 3.463147152897624,
+       "Svealand": 5.176245451365541,
+       "Götaland": 4.869848322040359
       },
       "vs_trailing_median": {
-       "mae_diff": 0.13183035732051626,
+       "mae_diff": 0.09940599980601261,
        "ci95": [
-        -0.05981349121942244,
-        0.45033159247584736
+        -0.20211904595176192,
+        0.49854132477721474
        ],
        "n_years": 6,
        "n_region_years": 24,
@@ -1233,20 +1233,20 @@
       }
      },
      "spring_precip": {
-      "mae": 4.292093017608507,
+      "mae": 4.291584291657357,
       "n_region_years": 24,
-      "relative_mae": 0.590058514522482,
+      "relative_mae": 0.5904326725268981,
       "mae_by_region": {
-       "N Norrland": 2.931466828835468,
-       "S Norrland": 3.752241100380182,
-       "Svealand": 5.7368062994545355,
-       "Götaland": 4.747857841763841
+       "N Norrland": 2.9137257523586615,
+       "S Norrland": 3.790112269228958,
+       "Svealand": 5.799664409129083,
+       "Götaland": 4.662834735912725
       },
       "vs_trailing_median": {
-       "mae_diff": 0.4587596842751733,
+       "mae_diff": 0.45825095832402374,
        "ci95": [
-        -0.17596967104077268,
-        1.3317833692141103
+        -0.13943440531089143,
+        1.3357227259904763
        ],
        "n_years": 6,
        "n_region_years": 24,
@@ -1255,20 +1255,20 @@
       }
      },
      "ridge_all": {
-      "mae": 4.562029890646222,
+      "mae": 4.522691785753943,
       "n_region_years": 24,
-      "relative_mae": 0.6185419898029874,
+      "relative_mae": 0.613725510663533,
       "mae_by_region": {
-       "N Norrland": 3.230503063577695,
-       "S Norrland": 3.8805575452466416,
-       "Svealand": 5.809162180085895,
-       "Götaland": 5.327896773674656
+       "N Norrland": 3.1947814192074837,
+       "S Norrland": 3.8515825240500488,
+       "Svealand": 5.778716632195693,
+       "Götaland": 5.265686567562546
       },
       "vs_trailing_median": {
-       "mae_diff": 0.7286965573128888,
+       "mae_diff": 0.6893584524206101,
        "ci95": [
-        -0.32177612694572993,
-        2.2711853071585524
+        -0.3645517363181228,
+        2.2081134841531145
        ],
        "n_years": 6,
        "n_region_years": 24,
@@ -1500,116 +1500,116 @@
      },
      "spring_gdd": {
       "2020": {
-       "N Norrland": 8.567867055067838,
-       "S Norrland": 6.567687552680883,
-       "Svealand": 6.076684818427017,
-       "Götaland": 5.061939979498582
+       "N Norrland": 8.898930446817525,
+       "S Norrland": 6.8908677301756915,
+       "Svealand": 6.425098352908547,
+       "Götaland": 5.338314783446462
       },
       "2021": {
-       "N Norrland": 9.506630335811955,
-       "S Norrland": 7.453488905821214,
-       "Svealand": 8.761962803121053,
-       "Götaland": 6.797870732496577
+       "N Norrland": 9.679747645571355,
+       "S Norrland": 7.598932321963298,
+       "Svealand": 9.023719519117963,
+       "Götaland": 7.0556729840373045
       },
       "2022": {
-       "N Norrland": 9.000713890590417,
-       "S Norrland": 6.530548568181603,
-       "Svealand": 7.138777356232978,
-       "Götaland": 7.755476158685241
+       "N Norrland": 9.026613880515512,
+       "S Norrland": 6.525330870549952,
+       "Svealand": 7.156760490337309,
+       "Götaland": 7.8140458483878
       },
       "2023": {
-       "N Norrland": 8.823795329970759,
-       "S Norrland": 6.972824432610924,
-       "Svealand": 7.986229559837478,
-       "Götaland": 8.977598267757193
+       "N Norrland": 8.746690755068318,
+       "S Norrland": 6.933110435699582,
+       "Svealand": 7.982019803073742,
+       "Götaland": 8.988365754930069
       },
       "2024": {
-       "N Norrland": 8.321021626191643,
-       "S Norrland": 6.652688203451848,
-       "Svealand": 8.523790587708367,
-       "Götaland": 9.808501528585682
+       "N Norrland": 8.262559111650413,
+       "S Norrland": 6.54009624830656,
+       "Svealand": 8.386506042832618,
+       "Götaland": 9.622913728615952
       },
       "2025": {
-       "N Norrland": 9.032650627420805,
-       "S Norrland": 8.038868821199902,
-       "Svealand": 10.99748584036763,
-       "Götaland": 10.984581183609619
+       "N Norrland": 9.055159722853722,
+       "S Norrland": 8.069355880154236,
+       "Svealand": 10.984137878227498,
+       "Götaland": 10.961596968340258
       }
      },
      "spring_precip": {
       "2020": {
-       "N Norrland": 4.488239928579738,
-       "S Norrland": 3.9115064753270055,
-       "Svealand": 3.2894646138211576,
-       "Götaland": 4.465887382586168
+       "N Norrland": 4.510492283604018,
+       "S Norrland": 3.8459512158775553,
+       "Svealand": 3.1888839829485787,
+       "Götaland": 4.483794217394713
       },
       "2021": {
-       "N Norrland": 8.996507452683273,
-       "S Norrland": 6.474220716294113,
-       "Svealand": 9.137276889209978,
-       "Götaland": 8.06189645291254
+       "N Norrland": 9.067125221100088,
+       "S Norrland": 6.455494116502356,
+       "Svealand": 9.207979439019981,
+       "Götaland": 8.20566063933785
       },
       "2022": {
-       "N Norrland": 9.106958194700766,
-       "S Norrland": 6.24898797966717,
-       "Svealand": 6.896976985383882,
-       "Götaland": 8.59594765357483
+       "N Norrland": 8.949508232071421,
+       "S Norrland": 5.850792490196915,
+       "Svealand": 6.541511532602564,
+       "Götaland": 8.6416611566117
       },
       "2023": {
-       "N Norrland": 9.155399508849307,
-       "S Norrland": 6.388063870701095,
-       "Svealand": 7.221869839966823,
-       "Götaland": 7.546276080536879
+       "N Norrland": 9.159648387633467,
+       "S Norrland": 6.592613033521856,
+       "Svealand": 7.461736178008058,
+       "Götaland": 7.929006005992399
       },
       "2024": {
-       "N Norrland": 8.948004420498561,
-       "S Norrland": 7.446873963663995,
-       "Svealand": 9.428817452013151,
-       "Götaland": 11.101472993938698
+       "N Norrland": 9.036000013462786,
+       "S Norrland": 7.536563491934378,
+       "Svealand": 9.5546539334822,
+       "Götaland": 10.920891796503167
       },
       "2025": {
-       "N Norrland": 9.026888539374157,
-       "S Norrland": 7.9653418246537555,
-       "Svealand": 11.120689798702248,
-       "Götaland": 11.055681626254763
+       "N Norrland": 9.114168123243186,
+       "S Norrland": 7.888900269597905,
+       "Svealand": 11.336792642795924,
+       "Götaland": 11.158022231316178
       }
      },
      "ridge_all": {
       "2020": {
-       "N Norrland": 7.195829458016987,
-       "S Norrland": 5.887451406062219,
-       "Svealand": 5.182875223400565,
-       "Götaland": 4.866748862162227
+       "N Norrland": 7.241039825783394,
+       "S Norrland": 5.9218741104510215,
+       "Svealand": 5.213445575862044,
+       "Götaland": 4.905546614743015
       },
       "2021": {
-       "N Norrland": 8.965784281164451,
-       "S Norrland": 6.976415218392974,
-       "Svealand": 7.998201896216409,
-       "Götaland": 6.025974639872367
+       "N Norrland": 8.970513500822417,
+       "S Norrland": 6.978872152704194,
+       "Svealand": 8.004708909785236,
+       "Götaland": 6.033792653875214
       },
       "2022": {
-       "N Norrland": 9.77231917695332,
-       "S Norrland": 6.8473987237168314,
-       "Svealand": 7.944399937715918,
-       "Götaland": 8.979879457826778
+       "N Norrland": 10.123043129459914,
+       "S Norrland": 7.041284332426574,
+       "Svealand": 7.918520921332035,
+       "Götaland": 8.752622149518329
       },
       "2023": {
-       "N Norrland": 3.683082357358987,
-       "S Norrland": 3.5048257511593155,
-       "Svealand": 2.5368330824789247,
-       "Götaland": 5.16781493170107
+       "N Norrland": 3.491822640104015,
+       "S Norrland": 3.4519518415713857,
+       "Svealand": 2.728513167492797,
+       "Götaland": 5.719928361834052
       },
       "2024": {
-       "N Norrland": 8.98322001861351,
-       "S Norrland": 7.4863313155219,
-       "Svealand": 9.52026849870522,
-       "Götaland": 11.005725785320084
+       "N Norrland": 8.984222881491728,
+       "S Norrland": 7.485754569103932,
+       "Svealand": 9.520283567600904,
+       "Götaland": 10.994619506545307
       },
       "2025": {
-       "N Norrland": 9.016746326426574,
-       "S Norrland": 8.032937249547142,
-       "Svealand": 11.041147926599592,
-       "Götaland": 10.997927251709703
+       "N Norrland": 9.02066950709363,
+       "S Norrland": 8.031487845149012,
+       "Svealand": 11.048354115676712,
+       "Götaland": 11.00062869189119
       }
      },
      "autumn_placebo": {
@@ -1669,28 +1669,28 @@
       "2025": 0.6086944540077098
      },
      "spring_gdd": {
-      "2020": 0.17190539906833552,
-      "2021": 0.1626488967529328,
-      "2022": 0.17947222746913144,
-      "2023": 0.14621880829343725,
-      "2024": -0.02650347391850354,
-      "2025": 0.15724028625776407
+      "2020": 0.19694776543462642,
+      "2021": 0.12492563919358508,
+      "2022": 0.14542475425674378,
+      "2023": 0.10179653720580069,
+      "2024": -0.09010904366250769,
+      "2025": 0.11745034640782741
      },
      "spring_precip": {
-      "2020": 0.058266541145911385,
-      "2021": 0.6228569361347941,
-      "2022": 0.5929551617965404,
-      "2023": 0.4005521352479825,
-      "2024": 0.5366227632420585,
-      "2025": 0.541304568083753
+      "2020": 0.05135723498007168,
+      "2021": 0.6303667652346086,
+      "2022": 0.5490748205629584,
+      "2023": 0.4410864914832707,
+      "2024": 0.5523066117579549,
+      "2025": 0.5253138259252779
      },
      "ridge_all": {
-      "2020": 0.7310811162575666,
-      "2021": 0.8752929590968381,
-      "2022": 1.0516357335861088,
-      "2023": -0.030936325089618456,
-      "2024": 0.8736405711514937,
-      "2025": 0.8714652888749436
+      "2020": 0.6913254492467056,
+      "2021": 0.8282663975151419,
+      "2022": 1.0190036695415745,
+      "2023": -0.05315905654515567,
+      "2024": 0.8264741691418254,
+      "2025": 0.8242400856235677
      },
      "autumn_placebo": {
       "2020": 0.6225645139024464,
@@ -1716,26 +1716,26 @@
        "p_one_sided": 0.9010989010989011
       },
       "spring_gdd": {
-       "observed_mae_diff": 0.13183035732051626,
-       "null_mean": 0.2530324730042681,
-       "null_p05": -0.056296425702568605,
-       "p_one_sided": 0.35264735264735264
+       "observed_mae_diff": 0.09940599980601261,
+       "null_mean": 0.25274446505983694,
+       "null_p05": -0.06388137920340065,
+       "p_one_sided": 0.2867132867132867
       },
       "spring_precip": {
-       "observed_mae_diff": 0.4587596842751733,
-       "null_mean": 0.2497422477700811,
-       "null_p05": -0.01904347174571814,
-       "p_one_sided": 0.8481518481518482
+       "observed_mae_diff": 0.45825095832402374,
+       "null_mean": 0.25275371629308446,
+       "null_p05": -0.017980604566383708,
+       "p_one_sided": 0.8401598401598401
       },
       "ridge_all": {
-       "observed_mae_diff": 0.7286965573128888,
-       "null_mean": 0.1462213107222728,
-       "null_p05": -0.004945447397637291,
-       "p_one_sided": 0.974025974025974
+       "observed_mae_diff": 0.6893584524206101,
+       "null_mean": 0.1445922087778743,
+       "null_p05": -0.01043792357641411,
+       "p_one_sided": 0.97002997002997
       },
       "best_of_five": {
        "model": "spring_gdd",
-       "p_familywise": 0.913086913086913
+       "p_familywise": 0.8591408591408591
       }
      },
      "shared_across_regions": {
@@ -1752,26 +1752,26 @@
        "p_one_sided": 0.5494505494505495
       },
       "spring_gdd": {
-       "observed_mae_diff": 0.13183035732051626,
-       "null_mean": 0.6253510872681141,
-       "null_p05": -0.2580012956036966,
-       "p_one_sided": 0.21878121878121878
+       "observed_mae_diff": 0.09940599980601261,
+       "null_mean": 0.6239453138929171,
+       "null_p05": -0.23719444672001969,
+       "p_one_sided": 0.2087912087912088
       },
       "spring_precip": {
-       "observed_mae_diff": 0.4587596842751733,
-       "null_mean": 0.4173578955749948,
-       "null_p05": -0.02329220988144698,
-       "p_one_sided": 0.6123876123876124
+       "observed_mae_diff": 0.45825095832402374,
+       "null_mean": 0.40732070089879874,
+       "null_p05": -0.036952668199873785,
+       "p_one_sided": 0.6283716283716284
       },
       "ridge_all": {
-       "observed_mae_diff": 0.7286965573128888,
-       "null_mean": 0.33252164083015573,
-       "null_p05": -0.05651436368030647,
-       "p_one_sided": 0.8211788211788211
+       "observed_mae_diff": 0.6893584524206101,
+       "null_mean": 0.3537914381346635,
+       "null_p05": -0.04091273119214347,
+       "p_one_sided": 0.8001998001998002
       },
       "best_of_five": {
        "model": "spring_gdd",
-       "p_familywise": 0.7012987012987013
+       "p_familywise": 0.6643356643356644
       }
      }
     }
@@ -1891,20 +1891,20 @@
       }
      },
      "spring_gdd": {
-      "mae": 4.029811423989988,
+      "mae": 4.009265228010293,
       "n_region_years": 40,
-      "relative_mae": 0.4089301645721847,
+      "relative_mae": 0.40699778703331113,
       "mae_by_region": {
-       "N Norrland": 2.941695264313168,
-       "S Norrland": 3.1253505865479707,
-       "Svealand": 4.948093837439924,
-       "Götaland": 5.1041060076588884
+       "N Norrland": 2.920591506005058,
+       "S Norrland": 3.1296893285737917,
+       "Svealand": 4.911545784731414,
+       "Götaland": 5.07523429273091
       },
       "vs_trailing_median": {
-       "mae_diff": 0.37981142398998785,
+       "mae_diff": 0.3592652280102933,
        "ci95": [
-        0.0501052898426375,
-        0.8265344007225226
+        0.040109396069899175,
+        0.750196996752826
        ],
        "n_years": 10,
        "n_region_years": 40,
@@ -1913,42 +1913,42 @@
       }
      },
      "spring_precip": {
-      "mae": 4.003660051736962,
+      "mae": 4.015122475847545,
       "n_region_years": 40,
-      "relative_mae": 0.40768646095143496,
+      "relative_mae": 0.4092051626765917,
       "mae_by_region": {
-       "N Norrland": 2.9775927039246226,
-       "S Norrland": 3.1644043268581483,
-       "Svealand": 5.006658120120636,
-       "Götaland": 4.8659850560444395
+       "N Norrland": 2.9739181125077208,
+       "S Norrland": 3.21634099038119,
+       "Svealand": 5.02277396051892,
+       "Götaland": 4.84745683998235
       },
       "vs_trailing_median": {
-       "mae_diff": 0.35366005173696174,
+       "mae_diff": 0.3651224758475453,
        "ci95": [
-        0.12045475984249028,
-        0.689197268827637
+        0.09318046280272896,
+        0.7965184797105798
        ],
        "n_years": 10,
        "n_region_years": 40,
-       "years_better": 0,
+       "years_better": 3,
        "beats_bar": false
       }
      },
      "ridge_all": {
-      "mae": 3.6926026444209596,
+      "mae": 3.691668281962845,
       "n_region_years": 40,
-      "relative_mae": 0.3751150331112805,
+      "relative_mae": 0.3750275666978091,
       "mae_by_region": {
-       "N Norrland": 2.7247625808433726,
-       "S Norrland": 2.84216908887557,
-       "Svealand": 4.564244771829767,
-       "Götaland": 4.639234136135132
+       "N Norrland": 2.723872333611741,
+       "S Norrland": 2.8421657222479317,
+       "Svealand": 4.563568626654039,
+       "Götaland": 4.637066445337668
       },
       "vs_trailing_median": {
-       "mae_diff": 0.04260264442096027,
+       "mae_diff": 0.04166828196284467,
        "ci95": [
-        0.014285221958649277,
-        0.08108476495591689
+        0.013325424271114066,
+        0.07904253972373056
        ],
        "n_years": 10,
        "n_region_years": 40,
@@ -2304,188 +2304,188 @@
      },
      "spring_gdd": {
       "2016": {
-       "N Norrland": 8.977270071182296,
-       "S Norrland": 8.00931334617858,
-       "Svealand": 10.02142750518351,
-       "Götaland": 11.003959583742203
+       "N Norrland": 8.96905962157277,
+       "S Norrland": 8.025866718685135,
+       "Svealand": 10.047773235071578,
+       "Götaland": 11.017871231591565
       },
       "2017": {
-       "N Norrland": 10.549447600180237,
-       "S Norrland": 8.344521890101014,
-       "Svealand": 11.380003449422249,
-       "Götaland": 11.278309952912922
+       "N Norrland": 10.56615027690978,
+       "S Norrland": 8.353912718510294,
+       "Svealand": 11.40828646312755,
+       "Götaland": 11.288919130185079
       },
       "2018": {
-       "N Norrland": 11.374279974563477,
-       "S Norrland": 9.503112401906659,
-       "Svealand": 13.58848009631356,
-       "Götaland": 13.769992363741297
+       "N Norrland": 11.15117741949128,
+       "S Norrland": 9.230349944880295,
+       "Svealand": 13.15104408705584,
+       "Götaland": 13.316089674122864
       },
       "2019": {
-       "N Norrland": 9.997238810712139,
-       "S Norrland": 7.993909522949386,
-       "Svealand": 10.985336859288303,
-       "Götaland": 11.019960586896346
+       "N Norrland": 9.9798854101351,
+       "S Norrland": 7.981649333147867,
+       "Svealand": 10.970764167903294,
+       "Götaland": 11.017487041343804
       },
       "2020": {
-       "N Norrland": 10.102066379441457,
-       "S Norrland": 8.105945871371457,
-       "Svealand": 10.152669077237839,
-       "Götaland": 11.149997133243529
+       "N Norrland": 10.215191763511797,
+       "S Norrland": 8.222904503184903,
+       "Svealand": 10.307718757912331,
+       "Götaland": 11.297889472229004
       },
       "2021": {
-       "N Norrland": 9.312394879513194,
-       "S Norrland": 8.318832086517078,
-       "Svealand": 11.598242362422987,
-       "Götaland": 11.795840860742373
+       "N Norrland": 9.414987738091593,
+       "S Norrland": 8.425175037856327,
+       "Svealand": 11.808033310601353,
+       "Götaland": 12.058328875263857
       },
       "2022": {
-       "N Norrland": 8.979316570551221,
-       "S Norrland": 7.967157606230194,
-       "Svealand": 9.91199216655435,
-       "Götaland": 10.855364262170008
+       "N Norrland": 8.993026091755953,
+       "S Norrland": 7.992198274263264,
+       "Svealand": 9.979133290098092,
+       "Götaland": 10.96439242964208
       },
       "2023": {
-       "N Norrland": 9.996421146673782,
-       "S Norrland": 8.00267823895922,
-       "Svealand": 10.005038320683589,
-       "Götaland": 11.00597367635784
+       "N Norrland": 9.975743436878412,
+       "S Norrland": 8.006801840380486,
+       "Svealand": 10.022982780973129,
+       "Götaland": 11.030120649773147
       },
       "2024": {
-       "N Norrland": 8.300869119771894,
-       "S Norrland": 7.072535537197793,
-       "Svealand": 8.977483163756203,
-       "Götaland": 9.823167848580852
+       "N Norrland": 8.250000072601752,
+       "S Norrland": 6.961587298667123,
+       "Svealand": 8.849199995546261,
+       "Götaland": 9.656611042030457
       },
       "2025": {
-       "N Norrland": 9.032650627420805,
-       "S Norrland": 8.038868821199902,
-       "Svealand": 10.99748584036763,
-       "Götaland": 10.984581183609619
+       "N Norrland": 9.055159722853722,
+       "S Norrland": 8.069355880154236,
+       "Svealand": 10.984137878227498,
+       "Götaland": 10.961596968340258
       }
      },
      "spring_precip": {
       "2016": {
-       "N Norrland": 7.834056441568578,
-       "S Norrland": 5.4709315302164665,
-       "Svealand": 7.226403944569522,
-       "Götaland": 10.636141741462664
+       "N Norrland": 7.635111979576798,
+       "S Norrland": 4.82069575559206,
+       "Svealand": 6.516365440471664,
+       "Götaland": 10.531474375973836
       },
       "2017": {
-       "N Norrland": 10.106298021333703,
-       "S Norrland": 8.471174730265307,
-       "Svealand": 11.630538860862744,
-       "Götaland": 11.582815286466735
+       "N Norrland": 10.09141874542545,
+       "S Norrland": 8.550158009970362,
+       "Svealand": 11.739120556764767,
+       "Götaland": 11.770042947404924
       },
       "2018": {
-       "N Norrland": 10.198256890545007,
-       "S Norrland": 8.012758132998927,
-       "Svealand": 11.11178470991874,
-       "Götaland": 11.161977706180217
+       "N Norrland": 10.291455820726094,
+       "S Norrland": 8.019791883640005,
+       "Svealand": 11.158436739755173,
+       "Götaland": 11.255114217033231
       },
       "2019": {
-       "N Norrland": 11.02827643113313,
-       "S Norrland": 8.323989167656848,
-       "Svealand": 11.893757280034862,
-       "Götaland": 10.804682205984648
+       "N Norrland": 10.76544159885935,
+       "S Norrland": 8.273940968957632,
+       "Svealand": 11.712778594547586,
+       "Götaland": 10.84204210257685
       },
       "2020": {
-       "N Norrland": 10.096576365371517,
-       "S Norrland": 8.052054210812363,
-       "Svealand": 10.080559492761353,
-       "Götaland": 11.066183067993851
+       "N Norrland": 10.270275407459033,
+       "S Norrland": 8.143290762982149,
+       "Svealand": 10.227718230041452,
+       "Götaland": 11.194068195195653
       },
       "2021": {
-       "N Norrland": 9.010317710874007,
-       "S Norrland": 7.966204920872064,
-       "Svealand": 11.212392149590595,
-       "Götaland": 11.34408746898873
+       "N Norrland": 8.999978760465488,
+       "S Norrland": 8.000026510085668,
+       "Svealand": 10.999773936621107,
+       "Götaland": 10.999646464998127
       },
       "2022": {
-       "N Norrland": 8.93313856669668,
-       "S Norrland": 8.062198900679528,
-       "Svealand": 9.905378014399528,
-       "Götaland": 10.410517550576724
+       "N Norrland": 8.982058127345704,
+       "S Norrland": 8.206781506298901,
+       "Svealand": 10.06208457521645,
+       "Götaland": 10.44463353927479
       },
       "2023": {
-       "N Norrland": 10.131874045676788,
-       "S Norrland": 7.708452289893909,
-       "Svealand": 9.713217486502398,
-       "Götaland": 10.22053415210776
+       "N Norrland": 10.1034731571362,
+       "S Norrland": 7.835306042215066,
+       "Svealand": 9.839150732034724,
+       "Götaland": 10.521738240622515
       },
       "2024": {
-       "N Norrland": 8.980953456300497,
-       "S Norrland": 7.975213348580364,
-       "Svealand": 9.977022659670032,
-       "Götaland": 11.043982778710305
+       "N Norrland": 9.051566613897746,
+       "S Norrland": 8.072114658119975,
+       "Svealand": 10.073843887531066,
+       "Götaland": 10.858385212439021
       },
       "2025": {
-       "N Norrland": 9.026888539374157,
-       "S Norrland": 7.9653418246537555,
-       "Svealand": 11.120689798702248,
-       "Götaland": 11.055681626254763
+       "N Norrland": 9.114168123243186,
+       "S Norrland": 7.888900269597905,
+       "Svealand": 11.336792642795924,
+       "Götaland": 11.158022231316178
       }
      },
      "ridge_all": {
       "2016": {
-       "N Norrland": 8.955464738626869,
-       "S Norrland": 7.915038701418312,
-       "Svealand": 9.909780471003339,
-       "Götaland": 10.992327019456162
+       "N Norrland": 8.94834363486657,
+       "S Norrland": 7.893104879654639,
+       "Svealand": 9.886142375614336,
+       "Götaland": 10.98930135476618
       },
       "2017": {
-       "N Norrland": 10.039618548472667,
-       "S Norrland": 8.048725817637152,
-       "Svealand": 11.065550487834496,
-       "Götaland": 11.048996327246261
+       "N Norrland": 10.039513131709306,
+       "S Norrland": 8.051661828889376,
+       "Svealand": 11.070122781448738,
+       "Götaland": 11.055741317600631
       },
       "2018": {
-       "N Norrland": 10.211597475191025,
-       "S Norrland": 8.133779060915021,
-       "Svealand": 11.251869509439626,
-       "Götaland": 11.205221969484583
+       "N Norrland": 10.20759646001548,
+       "S Norrland": 8.12493832985452,
+       "Svealand": 11.238902101283411,
+       "Götaland": 11.193092876524135
       },
       "2019": {
-       "N Norrland": 10.042059551107187,
-       "S Norrland": 8.008328650062058,
-       "Svealand": 11.014828408464096,
-       "Götaland": 10.98274920614628
+       "N Norrland": 10.032309265592511,
+       "S Norrland": 8.006103311450811,
+       "Svealand": 11.00790624848078,
+       "Götaland": 10.983887017664575
       },
       "2020": {
-       "N Norrland": 9.95558359095983,
-       "S Norrland": 7.9743308747607715,
-       "Svealand": 9.959433744656117,
-       "Götaland": 11.001349938363775
+       "N Norrland": 9.965435374151298,
+       "S Norrland": 7.981551661472958,
+       "Svealand": 9.969820158148448,
+       "Götaland": 11.011000314776698
       },
       "2021": {
-       "N Norrland": 8.999264931040237,
-       "S Norrland": 7.999497717942191,
-       "Svealand": 11.018076719123817,
-       "Götaland": 11.020640507175278
+       "N Norrland": 9.00234643962805,
+       "S Norrland": 8.00426778182565,
+       "Svealand": 11.017906208523017,
+       "Götaland": 11.017677380826695
       },
       "2022": {
-       "N Norrland": 9.006380265831556,
-       "S Norrland": 8.002534231817453,
-       "Svealand": 9.983330083706377,
-       "Götaland": 10.973868134991386
+       "N Norrland": 9.008679408168371,
+       "S Norrland": 8.008534294117107,
+       "Svealand": 9.991099795504677,
+       "Götaland": 10.97877922345401
       },
       "2023": {
-       "N Norrland": 9.956373959219517,
-       "S Norrland": 7.9300408806248734,
-       "Svealand": 9.87922169899449,
-       "Götaland": 10.900943952245733
+       "N Norrland": 9.954420778910766,
+       "S Norrland": 7.934344175136294,
+       "Svealand": 9.883906627521311,
+       "Götaland": 10.912134069853243
       },
       "2024": {
-       "N Norrland": 8.979751054591263,
-       "S Norrland": 7.9796329187264545,
-       "Svealand": 10.017259334803633,
-       "Götaland": 11.00114964806567
+       "N Norrland": 8.980512684505332,
+       "S Norrland": 7.979266864309056,
+       "Svealand": 10.0165362320835,
+       "Götaland": 10.989147868280423
       },
       "2025": {
-       "N Norrland": 9.016746326426574,
-       "S Norrland": 8.032937249547142,
-       "Svealand": 11.041147926599592,
-       "Götaland": 10.997927251709703
+       "N Norrland": 9.02066950709363,
+       "S Norrland": 8.031487845149012,
+       "Svealand": 11.048354115676712,
+       "Götaland": 11.00062869189119
       }
      },
      "autumn_placebo": {
@@ -2577,40 +2577,40 @@
       "2025": 0.42830729444416166
      },
      "spring_gdd": {
-      "2016": 0.4223452073857252,
-      "2017": 0.3788937240828637,
-      "2018": 0.1932386700854034,
-      "2019": 0.422111421659815,
-      "2020": 0.42464196997966586,
-      "2021": 0.38310934803972974,
-      "2022": 0.41406354347514696,
-      "2023": 0.4224923902479551,
-      "2024": 0.3157364619140627,
-      "2025": 0.4214815030295113
+      "2016": 0.40086610909257714,
+      "2017": 0.35425945921330626,
+      "2018": 0.20894299985726253,
+      "2019": 0.40057842133004623,
+      "2020": 0.4038366967737879,
+      "2021": 0.34705721207727186,
+      "2022": 0.3972044223936422,
+      "2023": 0.40152141540722447,
+      "2024": 0.280222431368259,
+      "2025": 0.3981631125895549
      },
      "spring_precip": {
-      "2016": 0.20316488131376942,
-      "2017": 0.34321042140416613,
-      "2018": 0.37948957305098824,
-      "2019": 0.3359915829074717,
-      "2020": 0.39290316816804977,
-      "2021": 0.3787232011361413,
-      "2022": 0.3738231972730814,
-      "2023": 0.3515758875640485,
-      "2024": 0.3898780209810849,
-      "2025": 0.38784058357081586
+      "2016": 0.1696818495976714,
+      "2017": 0.3459488548426753,
+      "2018": 0.3855583436874253,
+      "2019": 0.3614082158044554,
+      "2020": 0.40591998024160375,
+      "2021": 0.4057064134072888,
+      "2022": 0.3972349106121571,
+      "2023": 0.38048946921216437,
+      "2024": 0.4072447057191561,
+      "2025": 0.3920320153508556
      },
      "ridge_all": {
-      "2016": 0.04101990853730814,
-      "2017": 0.04170040543466206,
-      "2018": 0.025045493383559866,
-      "2019": 0.046003887807188594,
-      "2020": 0.04676768732386792,
-      "2021": 0.046254326767704496,
-      "2022": 0.046394958144032876,
-      "2023": 0.04049828748566638,
-      "2024": 0.04665553991372476,
-      "2025": 0.045685949411887576
+      "2016": 0.03843398676154197,
+      "2017": 0.04026922830182597,
+      "2018": 0.025061153078784412,
+      "2019": 0.045459039870141944,
+      "2020": 0.04621300107668312,
+      "2021": 0.0452562874157354,
+      "2022": 0.045939555548832,
+      "2023": 0.04007487144760748,
+      "2024": 0.04533874799144713,
+      "2025": 0.04463694813584724
      },
      "autumn_placebo": {
       "2016": 0.5651858747606671,
@@ -2640,26 +2640,26 @@
        "p_one_sided": 1.0
       },
       "spring_gdd": {
-       "observed_mae_diff": 0.37981142398998785,
-       "null_mean": 0.08756222417217722,
-       "null_p05": -0.1138092559573229,
-       "p_one_sided": 0.996003996003996
+       "observed_mae_diff": 0.3592652280102933,
+       "null_mean": 0.08791042270749386,
+       "null_p05": -0.1112929467862887,
+       "p_one_sided": 0.995004995004995
       },
       "spring_precip": {
-       "observed_mae_diff": 0.35366005173696174,
-       "null_mean": 0.0951348064347992,
-       "null_p05": -0.0956591326388841,
+       "observed_mae_diff": 0.3651224758475453,
+       "null_mean": 0.09545451412028913,
+       "null_p05": -0.09220768676384077,
        "p_one_sided": 0.9920079920079921
       },
       "ridge_all": {
-       "observed_mae_diff": 0.04260264442096027,
-       "null_mean": 0.08101210189555579,
-       "null_p05": -0.0722163237733295,
-       "p_one_sided": 0.4225774225774226
+       "observed_mae_diff": 0.04166828196284467,
+       "null_mean": 0.08372565073861372,
+       "null_p05": -0.0762079526763114,
+       "p_one_sided": 0.41858141858141856
       },
       "best_of_five": {
        "model": "ridge_all",
-       "p_familywise": 0.8171828171828172
+       "p_familywise": 0.8081918081918081
       }
      },
      "shared_across_regions": {
@@ -2676,26 +2676,26 @@
        "p_one_sided": 0.7322677322677322
       },
       "spring_gdd": {
-       "observed_mae_diff": 0.37981142398998785,
-       "null_mean": 0.2580953325267983,
-       "null_p05": -0.5353798180117307,
-       "p_one_sided": 0.5844155844155844
+       "observed_mae_diff": 0.3592652280102933,
+       "null_mean": 0.2586687892628065,
+       "null_p05": -0.5154956553237767,
+       "p_one_sided": 0.5464535464535465
       },
       "spring_precip": {
-       "observed_mae_diff": 0.35366005173696174,
-       "null_mean": 0.17040805686147883,
-       "null_p05": -0.26502033922619583,
-       "p_one_sided": 0.8581418581418582
+       "observed_mae_diff": 0.3651224758475453,
+       "null_mean": 0.16363078942234913,
+       "null_p05": -0.2541154528126773,
+       "p_one_sided": 0.8861138861138861
       },
       "ridge_all": {
-       "observed_mae_diff": 0.04260264442096027,
-       "null_mean": 0.17701501150632748,
-       "null_p05": -0.47769929924180315,
-       "p_one_sided": 0.24175824175824176
+       "observed_mae_diff": 0.04166828196284467,
+       "null_mean": 0.1790157724067043,
+       "null_p05": -0.4058927569534151,
+       "p_one_sided": 0.23676323676323677
       },
       "best_of_five": {
        "model": "ridge_all",
-       "p_familywise": 0.6123876123876124
+       "p_familywise": 0.6163836163836164
       }
      }
     }
@@ -2813,42 +2813,42 @@
       }
      },
      "spring_gdd": {
-      "mae": 59.70764358347469,
+      "mae": 59.40523427899647,
       "n_region_years": 24,
-      "relative_mae": 0.7895582064687595,
+      "relative_mae": 0.7816833838191838,
       "mae_by_region": {
-       "N Norrland": 72.87789453052035,
-       "S Norrland": 64.29594647733308,
-       "Svealand": 72.14249101912746,
-       "Götaland": 29.514242306917904
+       "N Norrland": 72.09044228941639,
+       "S Norrland": 64.14848009289402,
+       "Svealand": 72.23006162119307,
+       "Götaland": 29.151953112482385
       },
       "vs_trailing_median": {
-       "mae_diff": 1.1451435834746955,
+       "mae_diff": 0.8427342789964666,
        "ci95": [
-        -9.069338106529148,
-        12.991890488999726
+        -11.17419894038091,
+        13.318283452472803
        ],
        "n_years": 6,
        "n_region_years": 24,
-       "years_better": 4,
+       "years_better": 3,
        "beats_bar": false
       }
      },
      "spring_precip": {
-      "mae": 64.60573452359635,
+      "mae": 63.99505979122058,
       "n_region_years": 24,
-      "relative_mae": 0.8738428351586379,
+      "relative_mae": 0.867061375320548,
       "mae_by_region": {
-       "N Norrland": 87.50918449462817,
-       "S Norrland": 67.07638531437642,
-       "Svealand": 74.36003180002915,
-       "Götaland": 29.477336485351675
+       "N Norrland": 86.58471867633659,
+       "S Norrland": 66.93155571741288,
+       "Svealand": 73.52063283468233,
+       "Götaland": 28.943331936450505
       },
       "vs_trailing_median": {
-       "mae_diff": 6.043234523596355,
+       "mae_diff": 5.432559791220574,
        "ci95": [
-        -3.0355982115829314,
-        20.601154279805392
+        -3.7324997806220974,
+        20.103050379147074
        ],
        "n_years": 6,
        "n_region_years": 24,
@@ -2857,24 +2857,24 @@
       }
      },
      "ridge_all": {
-      "mae": 57.08459566028657,
+      "mae": 57.13269000625312,
       "n_region_years": 24,
-      "relative_mae": 0.7894699647647521,
+      "relative_mae": 0.778039284709893,
       "mae_by_region": {
-       "N Norrland": 71.35409648068736,
-       "S Norrland": 58.705220889295525,
-       "Svealand": 69.34237640965021,
-       "Götaland": 28.936688861513186
+       "N Norrland": 67.46799939399645,
+       "S Norrland": 63.74270094228566,
+       "Svealand": 70.74781845101565,
+       "Götaland": 26.572241237714763
       },
       "vs_trailing_median": {
-       "mae_diff": -1.4779043397134302,
+       "mae_diff": -1.4298099937468673,
        "ci95": [
-        -5.315223721481484,
-        0.6637560706266048
+        -6.274093537381166,
+        1.361787354587389
        ],
        "n_years": 6,
        "n_region_years": 24,
-       "years_better": 3,
+       "years_better": 2,
        "beats_bar": false
       }
      },
@@ -2903,7 +2903,7 @@
     },
     "ridge_lambda_by_scored_year": {
      "2020": 1000.0,
-     "2021": 1000.0,
+     "2021": 1.0,
      "2022": 1.0,
      "2023": 1000.0,
      "2024": 1000.0,
@@ -3102,116 +3102,116 @@
      },
      "spring_gdd": {
       "2020": {
-       "N Norrland": 174.92378308416193,
-       "S Norrland": 96.89520149154136,
-       "Svealand": 55.97749671483652,
-       "Götaland": 28.108481434153756
+       "N Norrland": 184.24853162052145,
+       "S Norrland": 102.8458511528825,
+       "Svealand": 59.307795503272054,
+       "Götaland": 29.620318894535686
       },
       "2021": {
-       "N Norrland": 199.238650094625,
-       "S Norrland": 109.01528611951318,
-       "Svealand": 74.31036494244636,
-       "Götaland": 34.27439193812966
+       "N Norrland": 203.8482987408724,
+       "S Norrland": 111.4717375778602,
+       "Svealand": 76.93999602168289,
+       "Götaland": 35.6150463691271
       },
       "2022": {
-       "N Norrland": 179.5570202577088,
-       "S Norrland": 86.59982324727548,
-       "Svealand": 64.76373281150755,
-       "Götaland": 36.36530574615233
+       "N Norrland": 181.1975375343592,
+       "S Norrland": 86.05936330175807,
+       "Svealand": 64.29713564656798,
+       "Götaland": 36.285199158660845
       },
       "2023": {
-       "N Norrland": 183.25034243973133,
-       "S Norrland": 87.03310069715536,
-       "Svealand": 64.68334293166589,
-       "Götaland": 40.71117090203194
+       "N Norrland": 180.07186963533405,
+       "S Norrland": 85.85500856973576,
+       "Svealand": 64.6273506433167,
+       "Götaland": 40.86480453706252
       },
       "2024": {
-       "N Norrland": 155.74738063334607,
-       "S Norrland": 67.06164621704832,
-       "Svealand": 66.04937798562197,
-       "Götaland": 40.52610630001
+       "N Norrland": 156.7586954197381,
+       "S Norrland": 66.59297827348064,
+       "Svealand": 65.47186809416962,
+       "Götaland": 39.921225557185586
       },
       "2025": {
-       "N Norrland": 196.4927564965548,
-       "S Norrland": 104.35016439750578,
-       "Svealand": 116.98146838404965,
-       "Götaland": 72.9290898380149
+       "N Norrland": 197.02901079442125,
+       "S Norrland": 104.7723442773609,
+       "Svealand": 116.85547640719805,
+       "Götaland": 72.78168680853399
       }
      },
      "spring_precip": {
       "2020": {
-       "N Norrland": 53.755258774891516,
-       "S Norrland": 35.95150992856685,
-       "Svealand": 16.79808421268724,
-       "Götaland": 18.42550332081591
+       "N Norrland": 55.43457720627756,
+       "S Norrland": 35.447663497561855,
+       "Svealand": 16.18365151457111,
+       "Götaland": 18.56640267953779
       },
       "2021": {
-       "N Norrland": 164.92661263782986,
-       "S Norrland": 80.42424978368152,
-       "Svealand": 63.961412336108644,
-       "Götaland": 32.05901505683997
+       "N Norrland": 166.399763142208,
+       "S Norrland": 80.21399642780003,
+       "Svealand": 64.44625433391907,
+       "Götaland": 32.617067594105976
       },
       "2022": {
-       "N Norrland": 181.82344776887103,
-       "S Norrland": 81.42482755211442,
-       "Svealand": 59.03820089037861,
-       "Götaland": 37.09302059711577
+       "N Norrland": 178.41244937353002,
+       "S Norrland": 75.83154693674797,
+       "Svealand": 55.75587087602319,
+       "Götaland": 37.260571187592525
       },
       "2023": {
-       "N Norrland": 197.40704161595792,
-       "S Norrland": 80.17545120373832,
-       "Svealand": 58.569508116336074,
-       "Götaland": 34.26415849442533
+       "N Norrland": 196.74090866600255,
+       "S Norrland": 83.9209167454872,
+       "Svealand": 61.516712131578444,
+       "Götaland": 37.11403227346115
       },
       "2024": {
-       "N Norrland": 194.98937733002091,
-       "S Norrland": 95.99358801424232,
-       "Svealand": 90.9935706586969,
-       "Götaland": 57.00495801469057
+       "N Norrland": 197.96086653790104,
+       "S Norrland": 97.77656745504626,
+       "Svealand": 92.98729929135177,
+       "Götaland": 55.4439349107489
       },
       "2025": {
-       "N Norrland": 198.04315490465967,
-       "S Norrland": 102.42793836860193,
-       "Svealand": 121.47903298561764,
-       "Götaland": 74.28932560400241
+       "N Norrland": 201.54312301606126,
+       "S Norrland": 100.78002536712057,
+       "Svealand": 124.98641484446243,
+       "Götaland": 75.33799973585066
       }
      },
      "ridge_all": {
       "2020": {
-       "N Norrland": 143.9472108651918,
-       "S Norrland": 76.46556402164848,
-       "Svealand": 42.027391417899736,
-       "Götaland": 21.503183155428356
+       "N Norrland": 144.11887850546094,
+       "S Norrland": 76.55068819111594,
+       "Svealand": 42.06963303713298,
+       "Götaland": 21.529052913661445
       },
       "2021": {
-       "N Norrland": 165.1813508499445,
-       "S Norrland": 88.11192425611827,
-       "Svealand": 55.35982730118326,
-       "Götaland": 23.345251404898917
+       "N Norrland": 179.67188750931857,
+       "S Norrland": 121.13697035298414,
+       "Svealand": 82.5960274473212,
+       "Götaland": 38.860092372561006
       },
       "2022": {
-       "N Norrland": 195.53004365888273,
-       "S Norrland": 91.07820291515195,
-       "Svealand": 71.69589865147871,
-       "Götaland": 41.42362074783067
+       "N Norrland": 204.02501517377615,
+       "S Norrland": 93.64355161463315,
+       "Svealand": 70.93299696687902,
+       "Götaland": 40.02361333068454
       },
       "2023": {
-       "N Norrland": 193.2753345609629,
-       "S Norrland": 87.51667671333415,
-       "Svealand": 64.58598430619638,
-       "Götaland": 40.69038226898341
+       "N Norrland": 193.16862352035403,
+       "S Norrland": 87.58497306128267,
+       "Svealand": 64.66313159525667,
+       "Götaland": 40.77183886625494
       },
       "2024": {
-       "N Norrland": 193.69824778536986,
-       "S Norrland": 94.97299919861155,
-       "Svealand": 89.9354352919236,
-       "Götaland": 56.37966232664209
+       "N Norrland": 193.8214107276614,
+       "S Norrland": 95.0145741018021,
+       "Svealand": 89.98204380740619,
+       "Götaland": 56.313131181247606
       },
       "2025": {
-       "N Norrland": 196.24323339552407,
-       "S Norrland": 104.152843928401,
-       "Svealand": 117.34120457341702,
-       "Götaland": 73.03776692713744
+       "N Norrland": 196.3861881994502,
+       "S Norrland": 104.11302226956369,
+       "Svealand": 117.4613113345524,
+       "Götaland": 73.06882390930188
       }
      },
      "autumn_placebo": {
@@ -3271,28 +3271,28 @@
       "2025": 5.922247242579617
      },
      "spring_gdd": {
-      "2020": 4.819420436404313,
-      "2021": 2.109676839246891,
-      "2022": 1.9134664033018438,
-      "2023": 0.7580701486988609,
-      "2024": -4.106602143029047,
-      "2025": 1.3768298162253132
+      "2020": 5.462405993356344,
+      "2021": 1.3290318362313414,
+      "2022": 1.5782429168630656,
+      "2023": 0.18223280406821232,
+      "2024": -4.5014804979755425,
+      "2025": 1.00597262143538
      },
      "spring_precip": {
-      "2020": -0.8516007598362986,
-      "2021": 8.370445919038625,
-      "2022": 7.3958562687396165,
-      "2023": 6.372689399838508,
-      "2024": 7.250956129198161,
-      "2025": 7.721060184599516
+      "2020": -1.5493135056378946,
+      "2021": 7.7529258243663435,
+      "2022": 6.057093668159375,
+      "2023": 6.083700240291158,
+      "2024": 6.777505159217088,
+      "2025": 7.473447360927378
      },
      "ridge_all": {
-      "2020": -1.9263177346476972,
-      "2021": -1.734759942660696,
-      "2022": 0.38790309101108705,
-      "2023": -1.8700663151822732,
-      "2024": -1.9741679775287615,
-      "2025": -1.7500171592722396
+      "2020": -1.8523593601276758,
+      "2021": -2.2258228884175293,
+      "2022": 0.8904868618024026,
+      "2023": -1.8063436403388244,
+      "2024": -1.9092140015903762,
+      "2025": -1.6756069338092003
      },
      "autumn_placebo": {
       "2020": 11.338580505140369,
@@ -3318,26 +3318,26 @@
        "p_one_sided": 0.8301698301698301
       },
       "spring_gdd": {
-       "observed_mae_diff": 1.1451435834746955,
-       "null_mean": 2.1759934793295606,
-       "null_p05": -2.298147429253335,
-       "p_one_sided": 0.4145854145854146
+       "observed_mae_diff": 0.8427342789964666,
+       "null_mean": 2.144664930358397,
+       "null_p05": -2.300054977476856,
+       "p_one_sided": 0.3726273726273726
       },
       "spring_precip": {
-       "observed_mae_diff": 6.043234523596355,
-       "null_mean": 2.0252137259755925,
-       "null_p05": -2.122780859559287,
-       "p_one_sided": 0.8961038961038961
+       "observed_mae_diff": 5.432559791220574,
+       "null_mean": 2.024780471071836,
+       "null_p05": -2.0726631773312034,
+       "p_one_sided": 0.8781218781218781
       },
       "ridge_all": {
-       "observed_mae_diff": -1.4779043397134302,
-       "null_mean": 1.6950602615309107,
-       "null_p05": -1.0758752324686682,
+       "observed_mae_diff": -1.4298099937468673,
+       "null_mean": 1.6800286529425084,
+       "null_p05": -1.0654132790857633,
        "p_one_sided": 0.04295704295704296
       },
       "best_of_five": {
        "model": "ridge_all",
-       "p_familywise": 0.25074925074925075
+       "p_familywise": 0.2627372627372627
       }
      },
      "shared_across_regions": {
@@ -3354,26 +3354,26 @@
        "p_one_sided": 0.44955044955044954
       },
       "spring_gdd": {
-       "observed_mae_diff": 1.1451435834746955,
-       "null_mean": 6.15976821120306,
-       "null_p05": -6.778632579747357,
-       "p_one_sided": 0.22577422577422576
+       "observed_mae_diff": 0.8427342789964666,
+       "null_mean": 6.100005291352895,
+       "null_p05": -6.688282946287078,
+       "p_one_sided": 0.22477522477522477
       },
       "spring_precip": {
-       "observed_mae_diff": 6.043234523596355,
-       "null_mean": 4.043953659588758,
-       "null_p05": -3.8686044962281505,
-       "p_one_sided": 0.6883116883116883
+       "observed_mae_diff": 5.432559791220574,
+       "null_mean": 3.846631550988904,
+       "null_p05": -4.383566761375138,
+       "p_one_sided": 0.6553446553446554
       },
       "ridge_all": {
-       "observed_mae_diff": -1.4779043397134302,
-       "null_mean": 3.638974239054238,
-       "null_p05": -3.4530846028202795,
-       "p_one_sided": 0.0959040959040959
+       "observed_mae_diff": -1.4298099937468673,
+       "null_mean": 3.74078806977666,
+       "null_p05": -3.5934059673028624,
+       "p_one_sided": 0.0979020979020979
       },
       "best_of_five": {
        "model": "ridge_all",
-       "p_familywise": 0.3726273726273726
+       "p_familywise": 0.3806193806193806
       }
      }
     }
@@ -3493,20 +3493,20 @@
       }
      },
      "spring_gdd": {
-      "mae": 56.8626917943232,
+      "mae": 56.72652178890094,
       "n_region_years": 40,
-      "relative_mae": 0.47579531625395377,
+      "relative_mae": 0.4744363662243273,
       "mae_by_region": {
-       "N Norrland": 75.80317613371494,
-       "S Norrland": 59.301642109270645,
-       "Svealand": 61.38351062256068,
-       "Götaland": 30.962438311746553
+       "N Norrland": 75.78585038537207,
+       "S Norrland": 58.951642849888984,
+       "Svealand": 61.28107741174663,
+       "Götaland": 30.8875165085961
       },
       "vs_trailing_median": {
-       "mae_diff": 8.837691794323202,
+       "mae_diff": 8.701521788900939,
        "ci95": [
-        0.5617003139106043,
-        20.302148117618124
+        0.778611271393995,
+        19.590572061965045
        ],
        "n_years": 10,
        "n_region_years": 40,
@@ -3515,46 +3515,46 @@
       }
      },
      "spring_precip": {
-      "mae": 52.37307418291764,
+      "mae": 52.307720366628686,
       "n_region_years": 40,
-      "relative_mae": 0.43368531758615314,
+      "relative_mae": 0.4333172628794231,
       "mae_by_region": {
-       "N Norrland": 71.52540523791296,
-       "S Norrland": 55.851508307184076,
-       "Svealand": 57.02544028994913,
-       "Götaland": 25.089942896624414
+       "N Norrland": 71.3168298775518,
+       "S Norrland": 56.03766488297565,
+       "Svealand": 56.87524318999093,
+       "Götaland": 25.001143515996347
       },
       "vs_trailing_median": {
-       "mae_diff": 4.348074182917647,
+       "mae_diff": 4.282720366628686,
        "ci95": [
-        0.19368139572487944,
-        10.320164894702573
+        -1.1594744995542552,
+        12.019387428914875
        ],
        "n_years": 10,
        "n_region_years": 40,
-       "years_better": 4,
+       "years_better": 5,
        "beats_bar": false
       }
      },
      "ridge_all": {
-      "mae": 51.08805145213389,
+      "mae": 51.036522556133455,
       "n_region_years": 40,
-      "relative_mae": 0.4246037499017108,
+      "relative_mae": 0.42410492554256873,
       "mae_by_region": {
-       "N Norrland": 69.60726009036446,
-       "S Norrland": 53.878477217296826,
-       "Svealand": 54.690838444981054,
-       "Götaland": 26.17563005589323
+       "N Norrland": 69.59551805752871,
+       "S Norrland": 53.809442017150914,
+       "Svealand": 54.6125400415872,
+       "Götaland": 26.12859010826698
       },
       "vs_trailing_median": {
-       "mae_diff": 3.0630514521338945,
+       "mae_diff": 3.011522556133453,
        "ci95": [
-        0.2049801249205808,
-        8.47048841424866
+        0.17645169330024396,
+        8.327273874083465
        ],
        "n_years": 10,
        "n_region_years": 40,
-       "years_better": 3,
+       "years_better": 2,
        "beats_bar": false
       }
      },
@@ -3906,188 +3906,188 @@
      },
      "spring_gdd": {
       "2016": {
-       "N Norrland": 195.90969418631113,
-       "S Norrland": 98.02081353785827,
-       "Svealand": 117.04573635425966,
-       "Götaland": 73.00479384270498
+       "N Norrland": 195.5616830468112,
+       "S Norrland": 98.20612302817243,
+       "Svealand": 117.36359642021611,
+       "Götaland": 73.07714961147127
       },
       "2017": {
-       "N Norrland": 208.58589571258034,
-       "S Norrland": 107.49936711305995,
-       "Svealand": 123.23895886383139,
-       "Götaland": 77.50237717708056
+       "N Norrland": 209.18207335229354,
+       "S Norrland": 107.73094253987772,
+       "Svealand": 123.61187390385118,
+       "Götaland": 77.61873681485446
       },
       "2018": {
-       "N Norrland": 263.81227574079685,
-       "S Norrland": 149.3663490284976,
-       "Svealand": 185.55901353149412,
-       "Götaland": 120.4322696704046
+       "N Norrland": 259.76479302559545,
+       "S Norrland": 145.51883590129555,
+       "Svealand": 180.91314658689376,
+       "Götaland": 117.53836893855224
       },
       "2019": {
-       "N Norrland": 199.99673902918653,
-       "S Norrland": 103.99532463631047,
-       "Svealand": 119.99055425321028,
-       "Götaland": 76.00814357217821
+       "N Norrland": 199.90657965731944,
+       "S Norrland": 103.94460182195026,
+       "Svealand": 119.9259364885786,
+       "Götaland": 76.02805676034598
       },
       "2020": {
-       "N Norrland": 199.96565797671568,
-       "S Norrland": 97.97816600034336,
-       "Svealand": 119.96917908697856,
-       "Götaland": 72.98325341311501
+       "N Norrland": 202.0876479852388,
+       "S Norrland": 99.32451402528392,
+       "Svealand": 121.79117016699567,
+       "Götaland": 73.95893012068724
       },
       "2021": {
-       "N Norrland": 206.05227435058583,
-       "S Norrland": 107.61353767542917,
-       "Svealand": 125.68974676022832,
-       "Götaland": 80.7937386599083
+       "N Norrland": 208.2477988182688,
+       "S Norrland": 108.94340758521082,
+       "Svealand": 127.8837552604496,
+       "Götaland": 82.5396854657438
       },
       "2022": {
-       "N Norrland": 195.3420119695614,
-       "S Norrland": 97.41230394600122,
-       "Svealand": 115.49585718434464,
-       "Götaland": 74.54025026630389
+       "N Norrland": 195.56154062635903,
+       "S Norrland": 97.7240907022534,
+       "Svealand": 116.2951780702064,
+       "Götaland": 75.2897637798902
       },
       "2023": {
-       "N Norrland": 196.16416048424912,
-       "S Norrland": 97.9232189467539,
-       "Svealand": 116.86204408644842,
-       "Götaland": 72.90722295883046
+       "N Norrland": 195.84977468518383,
+       "S Norrland": 98.02632814795747,
+       "Svealand": 117.08496620580472,
+       "Götaland": 73.06316147980132
       },
       "2024": {
-       "N Norrland": 164.4724583360394,
-       "S Norrland": 74.47381932713985,
-       "Svealand": 92.22724026103351,
-       "Götaland": 56.82803617574462
+       "N Norrland": 165.32837983222,
+       "S Norrland": 74.11264772313822,
+       "Svealand": 91.71589118587737,
+       "Götaland": 56.258518652931855
       },
       "2025": {
-       "N Norrland": 196.4927564965548,
-       "S Norrland": 104.35016439750578,
-       "Svealand": 116.98146838404965,
-       "Götaland": 72.9290898380149
+       "N Norrland": 197.02901079442125,
+       "S Norrland": 104.7723442773609,
+       "Svealand": 116.85547640719805,
+       "Götaland": 72.78168680853399
       }
      },
      "spring_precip": {
       "2016": {
-       "N Norrland": 164.79058560616053,
-       "S Norrland": 59.920502712278584,
-       "Svealand": 77.1137136148704,
-       "Götaland": 70.03204752789392
+       "N Norrland": 158.84983263952117,
+       "S Norrland": 49.32360919812298,
+       "Svealand": 66.05886198890492,
+       "Götaland": 69.11390231384533
       },
       "2017": {
-       "N Norrland": 203.45366726322115,
-       "S Norrland": 113.95063189786713,
-       "Svealand": 131.17443919186746,
-       "Götaland": 82.54149718999847
+       "N Norrland": 202.8919561344227,
+       "S Norrland": 115.31246481102137,
+       "Svealand": 132.7535265528042,
+       "Götaland": 84.41515855774996
       },
       "2018": {
-       "N Norrland": 213.86087712733587,
-       "S Norrland": 104.57977956630431,
-       "Svealand": 124.26288279901303,
-       "Götaland": 79.9120876734162
+       "N Norrland": 215.6279414698656,
+       "S Norrland": 104.68981006766988,
+       "Svealand": 124.63386636606481,
+       "Götaland": 80.7255745187213
       },
       "2019": {
-       "N Norrland": 209.11155753098427,
-       "S Norrland": 105.86606422479626,
-       "Svealand": 124.31977272181557,
-       "Götaland": 75.40211802268597
+       "N Norrland": 202.1038843273204,
+       "S Norrland": 104.48941822973674,
+       "Svealand": 121.06861929552312,
+       "Götaland": 75.85001699411293
       },
       "2020": {
-       "N Norrland": 212.06672386797797,
-       "S Norrland": 101.98364360362366,
-       "Svealand": 126.03929843718659,
-       "Götaland": 75.74388302268761
+       "N Norrland": 216.25705880545266,
+       "S Norrland": 103.27909812055182,
+       "Svealand": 128.2183474071763,
+       "Götaland": 76.87337898740577
       },
       "2021": {
-       "N Norrland": 199.5982554517893,
-       "S Norrland": 104.76979657044544,
-       "Svealand": 115.94018566007738,
-       "Götaland": 71.83448295583807
+       "N Norrland": 198.51948931983495,
+       "S Norrland": 105.08101954830052,
+       "Svealand": 112.26433169613757,
+       "Götaland": 68.33817216631081
       },
       "2022": {
-       "N Norrland": 193.6073739478977,
-       "S Norrland": 99.25200014925417,
-       "Svealand": 115.18087098008196,
-       "Götaland": 69.30766966669485
+       "N Norrland": 195.34240905598713,
+       "S Norrland": 102.26306814847197,
+       "Svealand": 118.22248648819183,
+       "Götaland": 69.54234189930784
       },
       "2023": {
-       "N Norrland": 195.91999207673538,
-       "S Norrland": 98.11055116407871,
-       "Svealand": 117.10386186699343,
-       "Götaland": 73.16011973510344
+       "N Norrland": 194.233817420943,
+       "S Norrland": 99.75697499215195,
+       "Svealand": 118.6389163036534,
+       "Götaland": 75.76406121591087
       },
       "2024": {
-       "N Norrland": 198.47592232672557,
-       "S Norrland": 99.81242992693925,
-       "Svealand": 118.6046964629053,
-       "Götaland": 71.25771131931228
+       "N Norrland": 200.26284914886577,
+       "S Norrland": 101.3533387347937,
+       "Svealand": 120.27957979258409,
+       "Götaland": 69.43256089942263
       },
       "2025": {
-       "N Norrland": 198.04315490465967,
-       "S Norrland": 102.42793836860193,
-       "Svealand": 121.47903298561764,
-       "Götaland": 74.28932560400241
+       "N Norrland": 201.54312301606126,
+       "S Norrland": 100.78002536712057,
+       "Svealand": 124.98641484446243,
+       "Götaland": 75.33799973585066
       }
      },
      "ridge_all": {
       "2016": {
-       "N Norrland": 194.67409421181958,
-       "S Norrland": 96.63279783517098,
-       "Svealand": 115.58009748153864,
-       "Götaland": 72.87237119088492
+       "N Norrland": 194.45701084185362,
+       "S Norrland": 96.27202797372094,
+       "Svealand": 115.20847203078861,
+       "Götaland": 72.84389895852412
       },
       "2017": {
-       "N Norrland": 201.3006380251705,
-       "S Norrland": 105.07337206579102,
-       "Svealand": 121.23396498782373,
-       "Götaland": 76.58587291902232
+       "N Norrland": 201.29899624401796,
+       "S Norrland": 105.127116915786,
+       "Svealand": 121.29972279127551,
+       "Götaland": 76.65409046669451
       },
       "2018": {
-       "N Norrland": 243.421402886287,
-       "S Norrland": 122.66346784842997,
-       "Svealand": 149.38459524047337,
-       "Götaland": 92.47426901385467
+       "N Norrland": 243.31215299829623,
+       "S Norrland": 121.8998764737536,
+       "Svealand": 148.5490644324936,
+       "Götaland": 92.03656133348741
       },
       "2019": {
-       "N Norrland": 200.45276329999044,
-       "S Norrland": 104.0728821264751,
-       "Svealand": 120.06637255546643,
-       "Götaland": 75.94921385517382
+       "N Norrland": 200.206313019201,
+       "S Norrland": 104.02279810999556,
+       "Svealand": 119.94991972681586,
+       "Götaland": 75.96498625333484
       },
       "2020": {
-       "N Norrland": 199.9536119416561,
-       "S Norrland": 97.9570084711923,
-       "Svealand": 119.94841033924656,
-       "Götaland": 73.0797232624081
+       "N Norrland": 200.1705158741907,
+       "S Norrland": 98.04867321523048,
+       "Svealand": 120.08614145128143,
+       "Götaland": 73.15344968852288
       },
       "2021": {
-       "N Norrland": 200.186637647588,
-       "S Norrland": 104.12476126169405,
-       "Svealand": 120.12028388580492,
-       "Götaland": 75.99754147754415
+       "N Norrland": 200.2222739708671,
+       "S Norrland": 104.18026637139506,
+       "Svealand": 120.06737391271747,
+       "Götaland": 75.93550318197053
       },
       "2022": {
-       "N Norrland": 195.9670344011216,
-       "S Norrland": 98.02413568302242,
-       "Svealand": 116.83748066907926,
-       "Götaland": 75.7140820064987
+       "N Norrland": 196.03677054952686,
+       "S Norrland": 98.14023842921172,
+       "Svealand": 116.97047341421626,
+       "Götaland": 75.74804986315056
       },
       "2023": {
-       "N Norrland": 195.39826917207625,
-       "S Norrland": 97.49099977345597,
-       "Svealand": 116.08004401741941,
-       "Götaland": 72.67924363407141
+       "N Norrland": 195.32410814320866,
+       "S Norrland": 97.548800026799,
+       "Svealand": 116.13707538649962,
+       "Götaland": 72.77415503481711
       },
       "2024": {
-       "N Norrland": 194.95982171650596,
-       "S Norrland": 97.1976132949812,
-       "Svealand": 116.0064158175501,
-       "Götaland": 72.29557369865947
+       "N Norrland": 195.05099379724655,
+       "S Norrland": 97.23892032402262,
+       "Svealand": 116.0494897326549,
+       "Götaland": 72.21296242480204
       },
       "2025": {
-       "N Norrland": 196.24323339552407,
-       "S Norrland": 104.152843928401,
-       "Svealand": 117.34120457341702,
-       "Götaland": 73.03776692713744
+       "N Norrland": 196.3861881994502,
+       "S Norrland": 104.11302226956369,
+       "Svealand": 117.4613113345524,
+       "Götaland": 73.06882390930188
       }
      },
      "autumn_placebo": {
@@ -4179,40 +4179,40 @@
       "2025": 7.025012418620297
      },
      "spring_gdd": {
-      "2016": 9.819130824835058,
-      "2017": 9.352252025177105,
-      "2018": 3.7316045500481914,
-      "2019": 9.819914174501182,
-      "2020": 9.820395947852562,
-      "2021": 9.259954842410458,
-      "2022": 9.78382207240365,
-      "2023": 9.8156755069225,
-      "2024": 7.153034052024598,
-      "2025": 9.821133947056715
+      "2016": 9.674150657297462,
+      "2017": 9.164367915143352,
+      "2018": 4.009047975102795,
+      "2019": 9.673769356328982,
+      "2020": 9.62404159860484,
+      "2021": 8.901284011843462,
+      "2022": 9.648664365971285,
+      "2023": 9.669030613188472,
+      "2024": 6.985453026394585,
+      "2025": 9.665408369134166
      },
      "spring_precip": {
-      "2016": 1.7161060216085917,
-      "2017": 3.966742549270879,
-      "2018": 4.202981670851012,
-      "2019": 4.42287374490066,
-      "2020": 4.515124212162571,
-      "2021": 5.049451296626547,
-      "2022": 4.729746723906515,
-      "2023": 4.839374782211578,
-      "2024": 4.946492426460783,
-      "2025": 5.091848401177323
+      "2016": 0.8515283557094951,
+      "2017": 3.775991905809699,
+      "2018": 4.045322840078496,
+      "2019": 4.661024328290395,
+      "2020": 4.284420210712903,
+      "2021": 5.197383387071211,
+      "2022": 4.879975562697394,
+      "2023": 4.880627349939074,
+      "2024": 4.962142867800377,
+      "2025": 5.2887868581778115
      },
      "ridge_all": {
-      "2016": 3.285594966799164,
-      "2017": 3.2868947246541165,
-      "2018": 0.4049534193419654,
-      "2019": 3.388356284673611,
-      "2020": 3.407132431612597,
-      "2021": 3.391467605909019,
-      "2022": 3.4065729675577874,
-      "2023": 3.3380726300660784,
-      "2024": 3.305041183695903,
-      "2025": 3.416428307028703
+      "2016": 3.2011753347284837,
+      "2017": 3.2244715507656703,
+      "2018": 0.407312416869647,
+      "2019": 3.342135698221968,
+      "2020": 3.344621328433871,
+      "2021": 3.3348745780107767,
+      "2022": 3.3572315215317334,
+      "2023": 3.28458446768507,
+      "2024": 3.2503685701128955,
+      "2025": 3.3684500949744147
      },
      "autumn_placebo": {
       "2016": 10.262749486406202,
@@ -4242,22 +4242,22 @@
        "p_one_sided": 1.0
       },
       "spring_gdd": {
-       "observed_mae_diff": 8.837691794323202,
-       "null_mean": 1.2464151471798233,
-       "null_p05": -0.8779487639250056,
+       "observed_mae_diff": 8.701521788900939,
+       "null_mean": 1.2276773617578156,
+       "null_p05": -0.7988591740430451,
        "p_one_sided": 1.0
       },
       "spring_precip": {
-       "observed_mae_diff": 4.348074182917647,
-       "null_mean": 1.397104970147522,
-       "null_p05": -0.5992832544297805,
-       "p_one_sided": 0.997002997002997
+       "observed_mae_diff": 4.282720366628686,
+       "null_mean": 1.3757912965874624,
+       "null_p05": -0.585422610498957,
+       "p_one_sided": 0.9920079920079921
       },
       "ridge_all": {
-       "observed_mae_diff": 3.0630514521338945,
-       "null_mean": 1.560310641137299,
-       "null_p05": -0.053588220608070336,
-       "p_one_sided": 0.8061938061938062
+       "observed_mae_diff": 3.011522556133453,
+       "null_mean": 1.5747365682692034,
+       "null_p05": -0.06276523162274579,
+       "p_one_sided": 0.7882117882117882
       },
       "best_of_five": {
        "model": "ridge_all",
@@ -4278,22 +4278,22 @@
        "p_one_sided": 0.8121878121878122
       },
       "spring_gdd": {
-       "observed_mae_diff": 8.837691794323202,
-       "null_mean": 3.702047411210614,
-       "null_p05": -5.136211087976938,
-       "p_one_sided": 0.8951048951048951
+       "observed_mae_diff": 8.701521788900939,
+       "null_mean": 3.678023131728325,
+       "null_p05": -4.94527665471372,
+       "p_one_sided": 0.8941058941058941
       },
       "spring_precip": {
-       "observed_mae_diff": 4.348074182917647,
-       "null_mean": 2.480554841745422,
-       "null_p05": -2.964098696658366,
-       "p_one_sided": 0.7422577422577422
+       "observed_mae_diff": 4.282720366628686,
+       "null_mean": 2.349712912612706,
+       "null_p05": -3.2331726761693433,
+       "p_one_sided": 0.7532467532467533
       },
       "ridge_all": {
-       "observed_mae_diff": 3.0630514521338945,
-       "null_mean": 3.0520583644960335,
-       "null_p05": -3.40096121200988,
-       "p_one_sided": 0.5504495504495505
+       "observed_mae_diff": 3.011522556133453,
+       "null_mean": 3.0692220162314787,
+       "null_p05": -4.000512796097831,
+       "p_one_sided": 0.5414585414585414
       },
       "best_of_five": {
        "model": "ridge_all",
@@ -4356,11 +4356,11 @@
      "beats_bar": false
     },
     "spring_gdd": {
-     "mae": 3.781931688618613,
-     "mae_diff": 0.40693168861861284,
+     "mae": 3.7574841783873802,
+     "mae_diff": 0.3824841783873804,
      "ci95": [
-      0.052234107943088054,
-      0.8268825248745758
+      0.04020673752807946,
+      0.787534382867964
      ],
      "n_years": 8,
      "n_region_years": 32,
@@ -4368,11 +4368,11 @@
      "beats_bar": false
     },
     "spring_precip": {
-     "mae": 3.631701925480919,
-     "mae_diff": 0.25670192548091886,
+     "mae": 3.5203567020733653,
+     "mae_diff": 0.14535670207336526,
      "ci95": [
-      -0.33543428550471077,
-      0.8639049722924746
+      -0.461810607955397,
+      0.7538502024889757
      ],
      "n_years": 8,
      "n_region_years": 32,
@@ -4380,15 +4380,15 @@
      "beats_bar": false
     },
     "ridge_all": {
-     "mae": 3.4931030380287122,
-     "mae_diff": 0.118103038028712,
+     "mae": 3.638657895717183,
+     "mae_diff": 0.26365789571718257,
      "ci95": [
-      0.005926174236472965,
-      0.26301452817214854
+      0.013624675095618223,
+      0.6906310077713201
      ],
      "n_years": 8,
      "n_region_years": 32,
-     "years_better": 2,
+     "years_better": 4,
      "beats_bar": false
     },
     "autumn_placebo": {
@@ -4454,11 +4454,11 @@
      "beats_bar": false
     },
     "spring_gdd": {
-     "mae": 3.9731083535235605,
-     "mae_diff": 0.139775020190227,
+     "mae": 3.9391515260868375,
+     "mae_diff": 0.10581819275350401,
      "ci95": [
-      -0.060196989474178765,
-      0.4834473938214447
+      -0.16782660146313533,
+      0.5194868308057933
      ],
      "n_years": 6,
      "n_region_years": 24,
@@ -4466,23 +4466,23 @@
      "beats_bar": false
     },
     "spring_precip": {
-     "mae": 4.254814629430597,
-     "mae_diff": 0.4214812960972634,
+     "mae": 4.245639865756632,
+     "mae_diff": 0.41230653242329907,
      "ci95": [
-      -0.03504052297817295,
-      1.1756412392638902
+      -0.026795345537766534,
+      1.1617700664844441
      ],
      "n_years": 6,
      "n_region_years": 24,
-     "years_better": 3,
+     "years_better": 2,
      "beats_bar": false
     },
     "ridge_all": {
-     "mae": 4.332051543220744,
-     "mae_diff": 0.49871820988741083,
+     "mae": 4.238083351757951,
+     "mae_diff": 0.4047500184246182,
      "ci95": [
-      -0.766362523984597,
-      1.9217296064489888
+      -0.8460835373320497,
+      1.8544755957779264
      ],
      "n_years": 6,
      "n_region_years": 24,
@@ -4552,39 +4552,39 @@
      "beats_bar": false
     },
     "spring_gdd": {
-     "mae": 4.007083698729394,
-     "mae_diff": 0.3570836987293939,
+     "mae": 3.9883617647297624,
+     "mae_diff": 0.33836176472976226,
      "ci95": [
-      0.053681461417275055,
-      0.7516658305168485
+      0.03960053399229778,
+      0.6884907330158813
      ],
      "n_years": 10,
      "n_region_years": 40,
-     "years_better": 2,
+     "years_better": 4,
      "beats_bar": false
     },
     "spring_precip": {
-     "mae": 3.9908114381515305,
-     "mae_diff": 0.34081143815152987,
+     "mae": 3.988778230710684,
+     "mae_diff": 0.3387782307106838,
      "ci95": [
-      0.10477504195300653,
-      0.6527161241352335
+      0.05517424742332123,
+      0.7273226027447417
      ],
      "n_years": 10,
      "n_region_years": 40,
-     "years_better": 2,
+     "years_better": 3,
      "beats_bar": false
     },
     "ridge_all": {
-     "mae": 3.6845875160667036,
-     "mae_diff": 0.03458751606670361,
+     "mae": 3.682612684961807,
+     "mae_diff": 0.032612684961806845,
      "ci95": [
-      0.00927715351519965,
-      0.07165211124429724
+      0.007102174754086616,
+      0.06927095359435599
      ],
      "n_years": 10,
      "n_region_years": 40,
-     "years_better": 2,
+     "years_better": 3,
      "beats_bar": false
     },
     "autumn_placebo": {
@@ -4652,35 +4652,35 @@
      "beats_bar": false
     },
     "spring_gdd": {
-     "mae": 63.788755201151446,
-     "mae_diff": 11.507505201151444,
+     "mae": 63.50491175156529,
+     "mae_diff": 11.22366175156528,
      "ci95": [
-      1.5307299691042404,
-      23.348914972986016
+      1.6799859198392368,
+      22.152705929175834
      ],
      "n_years": 8,
      "n_region_years": 32,
-     "years_better": 3,
+     "years_better": 4,
      "beats_bar": false
     },
     "spring_precip": {
-     "mae": 53.324965531271204,
-     "mae_diff": 1.0437155312712072,
+     "mae": 51.70734653200234,
+     "mae_diff": -0.5739034679976562,
      "ci95": [
-      -8.109436523083769,
-      10.613973771917538
+      -10.813950844722205,
+      9.857029911796769
      ],
      "n_years": 8,
      "n_region_years": 32,
-     "years_better": 5,
+     "years_better": 4,
      "beats_bar": false
     },
     "ridge_all": {
-     "mae": 58.858960753347596,
-     "mae_diff": 6.577710753347593,
+     "mae": 61.54013645480815,
+     "mae_diff": 9.258886454808147,
      "ci95": [
-      -0.07344761810784904,
-      15.513790717308595
+      -0.21237176845783878,
+      19.709429674591373
      ],
      "n_years": 8,
      "n_region_years": 32,
@@ -4750,11 +4750,11 @@
      "beats_bar": false
     },
     "spring_gdd": {
-     "mae": 58.97774094445801,
-     "mae_diff": 0.4152409444580029,
+     "mae": 58.77179163704119,
+     "mae_diff": 0.20929163704118903,
      "ci95": [
-      -8.235283562589956,
-      11.47815068210258
+      -10.309959490512407,
+      12.029820991456225
      ],
      "n_years": 6,
      "n_region_years": 24,
@@ -4762,11 +4762,11 @@
      "beats_bar": false
     },
     "spring_precip": {
-     "mae": 65.2551404531626,
-     "mae_diff": 6.692640453162588,
+     "mae": 64.18883061041207,
+     "mae_diff": 5.626330610412075,
      "ci95": [
-      -1.5792578756191216,
-      21.436304844157593
+      -3.5286083824365875,
+      20.794735340960226
      ],
      "n_years": 6,
      "n_region_years": 24,
@@ -4774,11 +4774,11 @@
      "beats_bar": false
     },
     "ridge_all": {
-     "mae": 58.917085625204656,
-     "mae_diff": 0.35458562520465947,
+     "mae": 62.29775774878186,
+     "mae_diff": 3.7352577487818643,
      "ci95": [
-      -0.1077500480344004,
-      0.890829170470831
+      -10.51066813910573,
+      21.361166034709797
      ],
      "n_years": 6,
      "n_region_years": 24,
@@ -4848,11 +4848,11 @@
      "beats_bar": false
     },
     "spring_gdd": {
-     "mae": 55.9837298253817,
-     "mae_diff": 7.958729825381704,
+     "mae": 55.904239711221365,
+     "mae_diff": 7.879239711221357,
      "ci95": [
-      0.5757311296664415,
-      17.904680734217298
+      0.6994713254130416,
+      17.444154428488197
      ],
      "n_years": 10,
      "n_region_years": 40,
@@ -4860,23 +4860,23 @@
      "beats_bar": false
     },
     "spring_precip": {
-     "mae": 52.65027062696146,
-     "mae_diff": 4.625270626961463,
+     "mae": 52.07079695660919,
+     "mae_diff": 4.0457969566091965,
      "ci95": [
-      0.01357519673849709,
-      10.552803956583706
+      -1.9953279857895323,
+      11.718656395450335
      ],
      "n_years": 10,
      "n_region_years": 40,
-     "years_better": 4,
+     "years_better": 5,
      "beats_bar": false
     },
     "ridge_all": {
-     "mae": 50.695574152161655,
-     "mae_diff": 2.6705741521616533,
+     "mae": 53.464346082680265,
+     "mae_diff": 5.439346082680261,
      "ci95": [
-      0.015572920630626052,
-      7.695384259975213
+      -0.02152010068520933,
+      16.057912773954577
      ],
      "n_years": 10,
      "n_region_years": 40,
@@ -4933,34 +4933,34 @@
       "mae_diff_full_data_same_years": 0.4760452597942
      },
      "spring_gdd": {
-      "mae_diff": 0.22170680690434064,
+      "mae_diff": 0.2244011721621116,
       "ci95": [
-       -0.04812327246842298,
-       0.6791458732752369
+       -0.055101382664954277,
+       0.6903482394986333
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1719053990683359
+      "mae_diff_full_data_same_years": 0.196947765434627
      },
      "spring_precip": {
-      "mae_diff": 0.4754423455842168,
+      "mae_diff": 0.40710529257974687,
       "ci95": [
-       0.00025849807261471016,
-       1.248014089266323
+       -0.06374760042941566,
+       1.2134330697947595
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.05826654114591179
+      "mae_diff_full_data_same_years": 0.05135723498007083
      },
      "ridge_all": {
-      "mae_diff": 0.6546024145157565,
+      "mae_diff": 0.6090955385863573,
       "ci95": [
-       0.0015739964399399823,
-       1.9343740670101834
+       -0.0023506933660039754,
+       1.8018986463546889
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.7310811162575663
+      "mae_diff_full_data_same_years": 0.6913254492467069
      },
      "autumn_placebo": {
       "mae_diff": 0.9145389737875377,
@@ -5005,34 +5005,34 @@
       "mae_diff_full_data_same_years": 0.4760452597942
      },
      "spring_gdd": {
-      "mae_diff": 0.1866179586866048,
+      "mae_diff": 0.22245522302390425,
       "ci95": [
-       -0.11804845510953851,
-       0.5568506714635921
+       -0.13030781028130586,
+       0.6701585151329024
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1719053990683359
+      "mae_diff_full_data_same_years": 0.196947765434627
      },
      "spring_precip": {
-      "mae_diff": 0.15538733055828255,
+      "mae_diff": 0.11981236169422242,
       "ci95": [
-       -0.04729616888718895,
-       0.34131475463323346
+       -0.05422183367086477,
+       0.30728046491560806
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.05826654114591179
+      "mae_diff_full_data_same_years": 0.05135723498007083
      },
      "ridge_all": {
-      "mae_diff": 1.2033793122316456,
+      "mae_diff": 1.1519861460065708,
       "ci95": [
-       -0.0519608334716851,
-       3.6587601622917263
+       -0.07723313210965603,
+       3.5308355421608377
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.7310811162575663
+      "mae_diff_full_data_same_years": 0.6913254492467069
      },
      "autumn_placebo": {
       "mae_diff": 0.5427754015807119,
@@ -5077,34 +5077,34 @@
       "mae_diff_full_data_same_years": 0.4760452597942
      },
      "spring_gdd": {
-      "mae_diff": 0.24682286120785793,
+      "mae_diff": 0.32153696088143635,
       "ci95": [
-       0.06264157279056967,
-       0.497261523072481
+       0.15190762430257082,
+       0.5208405705566398
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1719053990683359
+      "mae_diff_full_data_same_years": 0.196947765434627
      },
      "spring_precip": {
-      "mae_diff": 0.23561240414989806,
+      "mae_diff": 0.22907666258593556,
       "ci95": [
-       -0.06348605110041347,
-       0.5347108594002096
+       0.005880300464716192,
+       0.481140481776157
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.05826654114591179
+      "mae_diff_full_data_same_years": 0.05135723498007083
      },
      "ridge_all": {
-      "mae_diff": 0.7832902393605647,
+      "mae_diff": 0.753948404557214,
       "ci95": [
-       -0.7054759845924842,
-       2.8065918514373687
+       -0.8475765929569047,
+       2.639408821792531
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.7310811162575663
+      "mae_diff_full_data_same_years": 0.6913254492467069
      },
      "autumn_placebo": {
       "mae_diff": 0.5463275374858892,
@@ -5149,34 +5149,34 @@
       "mae_diff_full_data_same_years": 0.4760452597942
      },
      "spring_gdd": {
-      "mae_diff": 0.09909264279723602,
+      "mae_diff": 0.11247366548437636,
       "ci95": [
-       -0.028407157077705136,
-       0.26764079516165273
+       -0.03262725591529429,
+       0.3147034656732627
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1719053990683359
+      "mae_diff_full_data_same_years": 0.196947765434627
      },
      "spring_precip": {
-      "mae_diff": 0.5713927997461269,
+      "mae_diff": 0.5979411000843118,
       "ci95": [
-       -0.23270590165554403,
-       1.3754915011477977
+       -0.06232245301560426,
+       1.2617624730035613
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.05826654114591179
+      "mae_diff_full_data_same_years": 0.05135723498007083
      },
      "ridge_all": {
-      "mae_diff": 1.1540885662938085,
+      "mae_diff": 0.32232586441755595,
       "ci95": [
-       -0.0016018899954272747,
-       2.8686713471839784
+       0.0021429539528054153,
+       0.9386683465491041
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.7310811162575663
+      "mae_diff_full_data_same_years": 0.6913254492467069
      },
      "autumn_placebo": {
       "mae_diff": 0.29872967076197277,
@@ -5221,34 +5221,34 @@
       "mae_diff_full_data_same_years": 0.4760452597942
      },
      "spring_gdd": {
-      "mae_diff": 0.170188554419446,
+      "mae_diff": 0.17808605403539554,
       "ci95": [
-       -0.042214279801037605,
-       0.554861436192456
+       -0.06867369802843952,
+       0.6212283987846857
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1719053990683359
+      "mae_diff_full_data_same_years": 0.196947765434627
      },
      "spring_precip": {
-      "mae_diff": 0.21146850762137878,
+      "mae_diff": 0.18486659348703469,
       "ci95": [
-       -0.1274534030441604,
-       0.7491960583272602
+       -0.18072318694747183,
+       0.6254906871712232
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.05826654114591179
+      "mae_diff_full_data_same_years": 0.05135723498007083
      },
      "ridge_all": {
-      "mae_diff": 1.0865022148015833,
+      "mae_diff": 1.0456812419190964,
       "ci95": [
-       -0.017161467889426428,
-       3.273416215694515
+       -0.012065510247921907,
+       3.138261671555294
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.7310811162575663
+      "mae_diff_full_data_same_years": 0.6913254492467069
      },
      "autumn_placebo": {
       "mae_diff": 0.9937301968759717,
@@ -5293,34 +5293,34 @@
       "mae_diff_full_data_same_years": 0.6166793287794725
      },
      "spring_gdd": {
-      "mae_diff": 0.027943809316080558,
+      "mae_diff": -0.020268656990901458,
       "ci95": [
-       -0.16167948727694756,
-       0.26863437376281474
+       -0.2921787473203723,
+       0.29727728951227317
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.16264889675293226
+      "mae_diff_full_data_same_years": 0.12492563919358535
      },
      "spring_precip": {
-      "mae_diff": 0.6586778564518683,
+      "mae_diff": 0.663797436166994,
       "ci95": [
-       -0.08551074903386993,
-       1.6482013071953028
+       0.0267810177958967,
+       1.634216317886637
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.6228569361347933
+      "mae_diff_full_data_same_years": 0.6303667652346086
      },
      "ridge_all": {
-      "mae_diff": 1.0137235082702265,
+      "mae_diff": 0.9762610097938378,
       "ci95": [
-       0.0036132357585106243,
-       2.7433556769202143
+       0.0054105647875487325,
+       2.645188106126237
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.8752929590968384
+      "mae_diff_full_data_same_years": 0.8282663975151427
      },
      "autumn_placebo": {
       "mae_diff": 0.9089656436922636,
@@ -5365,34 +5365,34 @@
       "mae_diff_full_data_same_years": 0.6231657817796497
      },
      "spring_gdd": {
-      "mae_diff": 0.11354607591287938,
+      "mae_diff": 0.08170283431395498,
       "ci95": [
-       -0.03925808326477078,
-       0.3618522668064886
+       -0.2287085413938729,
+       0.457035348583368
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1794722274691316
+      "mae_diff_full_data_same_years": 0.14542475425674395
      },
      "spring_precip": {
-      "mae_diff": 0.5063510160223454,
+      "mae_diff": 0.514423510975181,
       "ci95": [
-       -0.2127327532798235,
-       1.5676580598920622
+       -0.22516566195154075,
+       1.595124780017954
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.5929551617965401
+      "mae_diff_full_data_same_years": 0.5490748205629585
      },
      "ridge_all": {
-      "mae_diff": 1.0031544336467424,
+      "mae_diff": 0.9854310844092184,
       "ci95": [
-       -0.009906979339227462,
-       2.734044378076145
+       -0.009606766936390843,
+       2.693818785471325
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 1.0516357335861097
+      "mae_diff_full_data_same_years": 1.0190036695415752
      },
      "autumn_placebo": {
       "mae_diff": 0.7932911350842564,
@@ -5437,34 +5437,34 @@
       "mae_diff_full_data_same_years": 0.32414582234217226
      },
      "spring_gdd": {
-      "mae_diff": 0.16827555730667787,
+      "mae_diff": 0.12317410026955936,
       "ci95": [
-       -0.07442200590476915,
-       0.6108735603309189
+       -0.26187877081375716,
+       0.6772134637130682
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.1462188082934377
+      "mae_diff_full_data_same_years": 0.10179653720580095
      },
      "spring_precip": {
-      "mae_diff": 0.5222728500629175,
+      "mae_diff": 0.518824838043374,
       "ci95": [
-       -0.1752843863151466,
-       1.5184867986515016
+       -0.15855171474390772,
+       1.5568954321441246
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.4005521352479833
+      "mae_diff_full_data_same_years": 0.44108649148326995
      },
      "ridge_all": {
-      "mae_diff": 0.4268144167330926,
+      "mae_diff": 0.6690659369372345,
       "ci95": [
-       -0.38910193223539885,
-       1.3945039835184114
+       -0.30351119259447545,
+       1.5878467427109477
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.03093632508961841
+      "mae_diff_full_data_same_years": -0.05315905654515518
      },
      "autumn_placebo": {
       "mae_diff": -0.05027671248948366,
@@ -5509,34 +5509,34 @@
       "mae_diff_full_data_same_years": 0.6832390310951411
      },
      "spring_gdd": {
-      "mae_diff": -0.0227395711333489,
+      "mae_diff": -0.08107167582399448,
       "ci95": [
-       -0.07442200590476915,
-       0.027027925536920173
+       -0.24824503029386155,
+       0.04447488672874731
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.026503473918502607
+      "mae_diff_full_data_same_years": -0.09010904366250738
      },
      "spring_precip": {
-      "mae_diff": 0.5386606759293194,
+      "mae_diff": 0.5239129210535608,
       "ci95": [
-       -0.1945460135463266,
-       1.5842511851687826
+       -0.16771763434737735,
+       1.6006400368909843
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.5366227632420593
+      "mae_diff_full_data_same_years": 0.5523066117579551
      },
      "ridge_all": {
-      "mae_diff": 0.8675669813951643,
+      "mae_diff": 0.819929482636837,
       "ci95": [
-       -0.38910193223539885,
-       2.714402400952512
+       -0.44045214086291173,
+       2.6390950891288427
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.8736405711514941
+      "mae_diff_full_data_same_years": 0.826474169141826
      },
      "autumn_placebo": {
       "mae_diff": 0.9054754210388125,
@@ -5581,34 +5581,34 @@
       "mae_diff_full_data_same_years": 0.6086944540077086
      },
      "spring_gdd": {
-      "mae_diff": 0.15724028625776407,
+      "mae_diff": 0.11745034640782741,
       "ci95": [
-       -0.07442200590476915,
-       0.5451947721727425
+       -0.24162858893034805,
+       0.5964127363732699
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.15724028625776487
+      "mae_diff_full_data_same_years": 0.1174503464078267
      },
      "spring_precip": {
-      "mae_diff": 0.541304568083753,
+      "mae_diff": 0.5253138259252779,
       "ci95": [
-       -0.1892582292374593,
-       1.5842511851687826
+       -0.1649158246039432,
+       1.6020409417627015
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.5413045680837527
+      "mae_diff_full_data_same_years": 0.5253138259252772
      },
      "ridge_all": {
-      "mae_diff": 0.8714652888749436,
+      "mae_diff": 0.8242400856235677,
       "ci95": [
-       -0.38910193223539885,
-       2.7160960985964895
+       -0.44045214086291173,
+       2.6409321232114924
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.8714652888749432
+      "mae_diff_full_data_same_years": 0.8242400856235674
      },
      "autumn_placebo": {
       "mae_diff": 0.9054132880492493,
@@ -5655,34 +5655,34 @@
       "mae_diff_full_data_same_years": 0.45855338883559993
      },
      "spring_gdd": {
-      "mae_diff": 0.4062463443401168,
+      "mae_diff": 0.38035474873253167,
       "ci95": [
-       0.0684326679754395,
-       0.8457983687408398
+       0.06682583438792677,
+       0.7771918127088324
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.42234520738572545
+      "mae_diff_full_data_same_years": 0.40086610909257825
      },
      "spring_precip": {
-      "mae_diff": 0.18711062156065894,
+      "mae_diff": 0.1061924763904682,
       "ci95": [
-       -0.19461230443272404,
-       0.6183352417745016
+       -0.2555597864145463,
+       0.4974812780342399
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.20316488131376875
+      "mae_diff_full_data_same_years": 0.16968184959767152
      },
      "ridge_all": {
-      "mae_diff": 0.033165797196370854,
+      "mae_diff": 0.027734732890520395,
       "ci95": [
-       0.0024635121809877198,
-       0.07194729919881798
+       -0.00424439601450323,
+       0.06649862130723626
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04101990853730797
+      "mae_diff_full_data_same_years": 0.038433986761542194
      },
      "autumn_placebo": {
       "mae_diff": 0.7864541980558778,
@@ -5727,34 +5727,34 @@
       "mae_diff_full_data_same_years": 0.39370153150478426
      },
      "spring_gdd": {
-      "mae_diff": 0.37537976631562026,
+      "mae_diff": 0.3612163531455016,
       "ci95": [
-       0.03249921436325194,
-       0.7655664044717517
+       0.020222041772870555,
+       0.778143463898014
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3788937240828645
+      "mae_diff_full_data_same_years": 0.3542594592133068
      },
      "spring_precip": {
-      "mae_diff": 0.3741805450201141,
+      "mae_diff": 0.35276137245014483,
       "ci95": [
-       -0.04201773050864413,
-       1.0134877724388023
+       -0.1369113282271306,
+       1.114127949761616
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3432104214041649
+      "mae_diff_full_data_same_years": 0.3459488548426757
      },
      "ridge_all": {
-      "mae_diff": 0.03718036916068668,
+      "mae_diff": 0.035415989518721186,
       "ci95": [
-       0.013599568842955006,
-       0.06324560258359756
+       0.009561936325531421,
+       0.06422817691036332
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04170040543466147
+      "mae_diff_full_data_same_years": 0.04026922830182578
      },
      "autumn_placebo": {
       "mae_diff": 0.5721948043193961,
@@ -5799,34 +5799,34 @@
       "mae_diff_full_data_same_years": 0.2312574920461401
      },
      "spring_gdd": {
-      "mae_diff": 0.038000562713082636,
+      "mae_diff": 0.05005787328161085,
       "ci95": [
-       -0.11482307824977551,
-       0.1814654289004983
+       -0.0671718835069413,
+       0.17069026728050693
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.19323867008540452
+      "mae_diff_full_data_same_years": 0.20894299985726272
      },
      "spring_precip": {
-      "mae_diff": 0.39200206001123944,
+      "mae_diff": 0.3809464898374417,
       "ci95": [
-       0.08206809265701813,
-       0.8294275965376491
+       0.00603419664363381,
+       0.9358408675630989
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3794895730509875
+      "mae_diff_full_data_same_years": 0.3855583436874257
      },
      "ridge_all": {
-      "mae_diff": 0.13890147810694603,
+      "mae_diff": 0.14557343408216006,
       "ci95": [
-       -0.019039748728314085,
-       0.4314496871775696
+       -0.016058902309825998,
+       0.4458109249067715
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.025045493383559325
+      "mae_diff_full_data_same_years": 0.02506115307878387
      },
      "autumn_placebo": {
       "mae_diff": 0.5815790426589571,
@@ -5871,34 +5871,34 @@
       "mae_diff_full_data_same_years": 0.46958030913132953
      },
      "spring_gdd": {
-      "mae_diff": 0.4663479975316514,
+      "mae_diff": 0.4611292443446471,
       "ci95": [
-       0.05349440378728257,
-       1.1035828544358735
+       0.04405591326397989,
+       1.0917906909323707
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.4221114216598165
+      "mae_diff_full_data_same_years": 0.4005784213300476
      },
      "spring_precip": {
-      "mae_diff": 0.19891982102641725,
+      "mae_diff": 0.2529659555246576,
       "ci95": [
-       -0.10772567206989074,
-       0.5407165080360594
+       0.007856716541347484,
+       0.5344095699667447
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.33599158290747155
+      "mae_diff_full_data_same_years": 0.36140821580445603
      },
      "ridge_all": {
-      "mae_diff": 0.04354177046496104,
+      "mae_diff": 0.04507532899309403,
       "ci95": [
-       0.00921323917193897,
-       0.08462171663643596
+       0.012623741602525192,
+       0.08542057840072524
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04600388780718889
+      "mae_diff_full_data_same_years": 0.04545903987014199
      },
      "autumn_placebo": {
       "mae_diff": 0.23219211163777015,
@@ -5943,34 +5943,34 @@
       "mae_diff_full_data_same_years": 0.4447780952420466
      },
      "spring_gdd": {
-      "mae_diff": 0.5257892626284476,
+      "mae_diff": 0.521441289905905,
       "ci95": [
-       0.13213455146466913,
-       1.0196700205832387
+       0.1314056954601676,
+       0.9534291216930785
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.42464196997966663
+      "mae_diff_full_data_same_years": 0.403836696773789
      },
      "spring_precip": {
-      "mae_diff": 0.4102454276755513,
+      "mae_diff": 0.4005087650985223,
       "ci95": [
-       0.1371545085826905,
-       0.7631451976683311
+       0.06594737037348655,
+       0.876236537746844
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3929031681680488
+      "mae_diff_full_data_same_years": 0.40591998024160336
      },
      "ridge_all": {
-      "mae_diff": 0.048668659018564195,
+      "mae_diff": 0.04817821179105776,
       "ci95": [
-       0.014395476801676233,
-       0.0919492005872524
+       0.013779254398029713,
+       0.08983715923594818
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04676768732386671
+      "mae_diff_full_data_same_years": 0.046213001076683025
      },
      "autumn_placebo": {
       "mae_diff": 0.7413187236379639,
@@ -6015,34 +6015,34 @@
       "mae_diff_full_data_same_years": 0.4772096503190131
      },
      "spring_gdd": {
-      "mae_diff": 0.34347347803018674,
+      "mae_diff": 0.3033315946314427,
       "ci95": [
-       0.07554916592372615,
-       0.689855818144917
+       0.011385690424756553,
+       0.6408550853232142
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3831093480397305
+      "mae_diff_full_data_same_years": 0.3470572120772726
      },
      "spring_precip": {
-      "mae_diff": 0.434418094353685,
+      "mae_diff": 0.4737068866721949,
       "ci95": [
-       0.09588409364247474,
-       0.8475655715478877
+       0.08085837333639971,
+       1.0139421556412562
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.37872320113614055
+      "mae_diff_full_data_same_years": 0.4057064134072883
      },
      "ridge_all": {
-      "mae_diff": 0.04355468679590565,
+      "mae_diff": 0.04260165180721609,
       "ci95": [
-       0.01724383064208857,
-       0.0723501049363826
+       0.015532945648574771,
+       0.07111297589599858
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.0462543267677038
+      "mae_diff_full_data_same_years": 0.0452562874157354
      },
      "autumn_placebo": {
       "mae_diff": 0.6207723595348744,
@@ -6087,34 +6087,34 @@
       "mae_diff_full_data_same_years": 0.4506640506209689
      },
      "spring_gdd": {
-      "mae_diff": 0.4169705174399144,
+      "mae_diff": 0.39430847922490436,
       "ci95": [
-       0.06271090576888344,
-       0.9788376826016689
+       0.06839976202277578,
+       0.8752467917305695
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.4140635434751476
+      "mae_diff_full_data_same_years": 0.39720442239364306
      },
      "spring_precip": {
-      "mae_diff": 0.43346670187498076,
+      "mae_diff": 0.43203372507914567,
       "ci95": [
-       -0.015767783659852003,
-       1.14149389835848
+       -0.00832425317865082,
+       1.1286604325097187
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.37382319727308033
+      "mae_diff_full_data_same_years": 0.3972349106121569
      },
      "ridge_all": {
-      "mae_diff": 0.03976873714123622,
+      "mae_diff": 0.03901830804902754,
       "ci95": [
-       0.004102904964092027,
-       0.08453091911825365
+       0.005346552406054814,
+       0.0805745518212714
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04639495814403238
+      "mae_diff_full_data_same_years": 0.045939555548832
      },
      "autumn_placebo": {
       "mae_diff": 0.5860771304963216,
@@ -6159,34 +6159,34 @@
       "mae_diff_full_data_same_years": 0.3231672376410444
      },
      "spring_gdd": {
-      "mae_diff": 0.4127856445924887,
+      "mae_diff": 0.3908487309846243,
       "ci95": [
-       0.08400611130200901,
-       0.8336334803177563
+       0.07373749774646451,
+       0.7544782146903991
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.4224923902479558
+      "mae_diff_full_data_same_years": 0.40152141540722486
      },
      "spring_precip": {
-      "mae_diff": 0.2997125273615611,
+      "mae_diff": 0.3335369775596854,
       "ci95": [
-       0.06714882533078217,
-       0.5409895029418936
+       0.1083814657269416,
+       0.6002894065250051
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.35157588756404845
+      "mae_diff_full_data_same_years": 0.38048946921216453
      },
      "ridge_all": {
-      "mae_diff": 0.5541273416448932,
+      "mae_diff": 0.7071723358138831,
       "ci95": [
-       -0.012696130441016591,
-       1.2590860726444775
+       0.006244956744121212,
+       1.4167266644047727
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04049828748566675
+      "mae_diff_full_data_same_years": 0.040074871447607574
      },
      "autumn_placebo": {
       "mae_diff": 0.11241879366597433,
@@ -6231,34 +6231,34 @@
       "mae_diff_full_data_same_years": 0.4660440079721564
      },
      "spring_gdd": {
-      "mae_diff": 0.40781573723381265,
+      "mae_diff": 0.2783239527001412,
       "ci95": [
-       -0.05969328587822188,
-       1.073892899592676
+       -0.07429580708119639,
+       0.6976028772452803
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3157364619140637
+      "mae_diff_full_data_same_years": 0.28022243136825953
      },
      "spring_precip": {
-      "mae_diff": 0.40153514410857105,
+      "mae_diff": 0.40397076438494617,
       "ci95": [
-       0.15339737404729933,
-       0.7493736734639039
+       0.10203158100824607,
+       0.870262761020013
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3898780209810848
+      "mae_diff_full_data_same_years": 0.4072447057191564
      },
      "ridge_all": {
-      "mae_diff": 0.456229963246055,
+      "mae_diff": 0.446357017901738,
       "ci95": [
-       0.011073028084126208,
-       1.2946664051850625
+       0.010133991640146504,
+       1.272435653821012
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04665553991372384
+      "mae_diff_full_data_same_years": 0.04533874799144755
      },
      "autumn_placebo": {
       "mae_diff": 0.6416751815334991,
@@ -6303,34 +6303,34 @@
       "mae_diff_full_data_same_years": 0.4283072944441617
      },
      "spring_gdd": {
-      "mae_diff": 0.430848806810989,
+      "mae_diff": 0.40824279898730365,
       "ci95": [
-       0.07847998135636519,
-       0.9071666260420298
+       0.08244732339822033,
+       0.8282791965648743
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.4214815030295114
+      "mae_diff_full_data_same_years": 0.39816311258955484
      },
      "spring_precip": {
-      "mae_diff": 0.4206618371227292,
+      "mae_diff": 0.42537389641426593,
       "ci95": [
-       0.15574868305540046,
-       0.7954393613201476
+       0.10703453574421885,
+       0.9111505903722116
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.3878405835708154
+      "mae_diff_full_data_same_years": 0.3920320153508552
      },
      "ridge_all": {
-      "mae_diff": 0.04220984411484133,
+      "mae_diff": 0.3693762349576502,
       "ci95": [
-       0.009954345803990195,
-       0.08682267683788264
+       0.012069680753401906,
+       1.0381209213796678
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.04568594941188664
+      "mae_diff_full_data_same_years": 0.04463694813584729
      },
      "autumn_placebo": {
       "mae_diff": 0.6514588225036881,
@@ -6379,34 +6379,34 @@
       "mae_diff_full_data_same_years": 4.35025761574996
      },
      "spring_gdd": {
-      "mae_diff": 4.923426399326255,
+      "mae_diff": 4.472163670164427,
       "ci95": [
-       -6.2322324949672225,
-       19.742035941351222
+       -6.848571017289798,
+       18.815842429908002
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 4.819420436404307
+      "mae_diff_full_data_same_years": 5.462405993356349
      },
      "spring_precip": {
-      "mae_diff": 2.148035640529637,
+      "mae_diff": 0.7886160651599677,
       "ci95": [
-       -3.260275499828478,
-       9.171534622263511
+       -4.842931160696127,
+       8.808695256358838
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.8516007598363089
+      "mae_diff_full_data_same_years": -1.5493135056379046
      },
      "ridge_all": {
-      "mae_diff": -4.061300195875573,
+      "mae_diff": -5.395340378489903,
       "ci95": [
-       -12.753203743394621,
-       0.7142580919413486
+       -16.58521661116703,
+       0.6282145250848477
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.9263177346477036
+      "mae_diff_full_data_same_years": -1.8523593601276716
      },
      "autumn_placebo": {
       "mae_diff": 10.620817067502777,
@@ -6451,34 +6451,34 @@
       "mae_diff_full_data_same_years": 4.35025761574996
      },
      "spring_gdd": {
-      "mae_diff": 7.102300524655485,
+      "mae_diff": 7.651355806269035,
       "ci95": [
-       -2.376454885643544,
-       19.3689688082438
+       -2.0426054894746923,
+       19.449229525070926
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 4.819420436404307
+      "mae_diff_full_data_same_years": 5.462405993356349
      },
      "spring_precip": {
-      "mae_diff": -0.8231225706600981,
+      "mae_diff": -1.7182492027593212,
       "ci95": [
-       -4.202987620275318,
-       2.5567424789551216
+       -5.926381693821232,
+       2.3590886853961752
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.8516007598363089
+      "mae_diff_full_data_same_years": -1.5493135056379046
      },
      "ridge_all": {
-      "mae_diff": 0.20156460037738774,
+      "mae_diff": 0.17653404444551485,
       "ci95": [
-       -0.14358469546625016,
-       0.7164998404433327
+       -0.19348603020788815,
+       0.7008283567634734
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.9263177346477036
+      "mae_diff_full_data_same_years": -1.8523593601276716
      },
      "autumn_placebo": {
       "mae_diff": 10.260633885776985,
@@ -6523,34 +6523,34 @@
       "mae_diff_full_data_same_years": 4.35025761574996
      },
      "spring_gdd": {
-      "mae_diff": -2.739372170221267,
+      "mae_diff": 0.48761304290053004,
       "ci95": [
-       -11.879643987516328,
-       3.2577643319153298
+       -7.568122160282084,
+       7.1845356729767955
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 4.819420436404307
+      "mae_diff_full_data_same_years": 5.462405993356349
      },
      "spring_precip": {
-      "mae_diff": -0.2654219086655445,
+      "mae_diff": -1.0317611206218384,
       "ci95": [
-       -3.5984613068470126,
-       2.7850597664648933
+       -4.957191792672991,
+       2.5666557750472885
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.8516007598363089
+      "mae_diff_full_data_same_years": -1.5493135056379046
      },
      "ridge_all": {
-      "mae_diff": 11.131133970817023,
+      "mae_diff": 12.240241430004383,
       "ci95": [
-       -2.3807594072800575,
-       32.72057987889083
+       -2.3855306706389015,
+       33.30051037463822
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.9263177346477036
+      "mae_diff_full_data_same_years": -1.8523593601276716
      },
      "autumn_placebo": {
       "mae_diff": 9.700408070100405,
@@ -6595,34 +6595,34 @@
       "mae_diff_full_data_same_years": 4.35025761574996
      },
      "spring_gdd": {
-      "mae_diff": 6.57781656365511,
+      "mae_diff": 6.941164451767742,
       "ci95": [
-       -0.2268220792640257,
-       14.922990946138611
+       0.08293091455058992,
+       15.184198461392114
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 4.819420436404307
+      "mae_diff_full_data_same_years": 5.462405993356349
      },
      "spring_precip": {
-      "mae_diff": 4.106727389277847,
+      "mae_diff": 4.089802588096544,
       "ci95": [
-       -0.6390167206203277,
-       8.303853667024294
+       1.221383826405693,
+       7.310724021578072
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.8516007598363089
+      "mae_diff_full_data_same_years": -1.5493135056379046
      },
      "ridge_all": {
-      "mae_diff": 3.068996111039696,
+      "mae_diff": 3.070822692120852,
       "ci95": [
-       0.09376772465709848,
-       8.651389212175662
+       0.11164835795448447,
+       8.652086548801542
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.9263177346477036
+      "mae_diff_full_data_same_years": -1.8523593601276716
      },
      "autumn_placebo": {
       "mae_diff": 9.326434016143867,
@@ -6667,34 +6667,34 @@
       "mae_diff_full_data_same_years": 4.35025761574996
      },
      "spring_gdd": {
-      "mae_diff": 2.9771459111982854,
+      "mae_diff": 2.6107211752656196,
       "ci95": [
-       -6.785975638814617,
-       16.42974881573293
+       -8.009410084377496,
+       16.409340036433562
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 4.819420436404307
+      "mae_diff_full_data_same_years": 5.462405993356349
      },
      "spring_precip": {
-      "mae_diff": 3.87249986778844,
+      "mae_diff": 3.2334499456787342,
       "ci95": [
-       0.07241511088415109,
-       8.496740852052165
+       -1.792035863398047,
+       8.473363548017346
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -0.8516007598363089
+      "mae_diff_full_data_same_years": -1.5493135056379046
      },
      "ridge_all": {
-      "mae_diff": 14.972505654693572,
+      "mae_diff": 14.59021702679755,
       "ci95": [
-       0.021226768226577698,
-       44.46353239936267
+       -0.0015603784166231093,
+       43.34586796116839
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.9263177346477036
+      "mae_diff_full_data_same_years": -1.8523593601276716
      },
      "autumn_placebo": {
       "mae_diff": 20.102270977489972,
@@ -6739,34 +6739,34 @@
       "mae_diff_full_data_same_years": 4.273330809829034
      },
      "spring_gdd": {
-      "mae_diff": 1.719840002944079,
+      "mae_diff": 0.8913718753456635,
       "ci95": [
-       -11.670188360988368,
-       18.211519543348352
+       -14.640649003425073,
+       18.439048008591744
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 2.109676839246873
+      "mae_diff_full_data_same_years": 1.3290318362313371
      },
      "spring_precip": {
-      "mae_diff": 9.132605697774277,
+      "mae_diff": 8.758462882464194,
       "ci95": [
-       -0.3539781605926855,
-       25.322250728564885
+       -0.543682829536986,
+       24.813392206581046
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 8.370445919038616
+      "mae_diff_full_data_same_years": 7.7529258243663435
      },
      "ridge_all": {
-      "mae_diff": 9.833087738211002,
+      "mae_diff": 4.697523925582746,
       "ci95": [
-       0.11051503417410799,
-       28.656857514260913
+       -14.797311921893685,
+       28.36768204392298
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.7347599426607019
+      "mae_diff_full_data_same_years": -2.2258228884175253
      },
      "autumn_placebo": {
       "mae_diff": 16.618756612633764,
@@ -6811,34 +6811,34 @@
       "mae_diff_full_data_same_years": 5.648806056357813
      },
      "spring_gdd": {
-      "mae_diff": 1.6348819302378796,
+      "mae_diff": 1.2908685761357184,
       "ci95": [
-       -10.594863754320425,
-       15.065886018690554
+       -12.978736021109686,
+       15.744083634599665
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 1.9134664033018396
+      "mae_diff_full_data_same_years": 1.5782429168630685
      },
      "spring_precip": {
-      "mae_diff": 7.132428761308075,
+      "mae_diff": 6.949317372044355,
       "ci95": [
-       -3.3105541698292966,
-       24.67336571136948
+       -3.6166638503095663,
+       24.499195800184886
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 7.395856268739614
+      "mae_diff_full_data_same_years": 6.057093668159382
      },
      "ridge_all": {
-      "mae_diff": 11.512967690685201,
+      "mae_diff": 11.952324709223124,
       "ci95": [
-       0.023422579081082518,
-       33.85059464850035
+       0.4085837046161114,
+       33.89818472958669
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.3879030910110899
+      "mae_diff_full_data_same_years": 0.8904868618024082
      },
      "autumn_placebo": {
       "mae_diff": 16.354932374753172,
@@ -6883,34 +6883,34 @@
       "mae_diff_full_data_same_years": 3.9624697536240987
      },
      "spring_gdd": {
-      "mae_diff": 1.7333939991704646,
+      "mae_diff": 1.1169425390023953,
       "ci95": [
-       -11.0949145975206,
-       18.156520639852282
+       -13.991102905923375,
+       18.932910957478924
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 0.7580701486988559
+      "mae_diff_full_data_same_years": 0.18223280406819953
      },
      "spring_precip": {
-      "mae_diff": 8.498150899981798,
+      "mae_diff": 8.04415201704386,
       "ci95": [
-       -2.3377351826786783,
-       25.328404853946097
+       -2.6307505414986636,
+       24.952798520845374
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 6.372689399838507
+      "mae_diff_full_data_same_years": 6.083700240291158
      },
      "ridge_all": {
-      "mae_diff": -1.9286664393098953,
+      "mae_diff": -1.8673242944701536,
       "ci95": [
-       -6.370057634005448,
-       0.6243651237385762
+       -7.5198466637114265,
+       1.596693820117998
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.8700663151822852
+      "mae_diff_full_data_same_years": -1.8063436403388238
      },
      "autumn_placebo": {
       "mae_diff": -0.02971374566499918,
@@ -6955,34 +6955,34 @@
       "mae_diff_full_data_same_years": 5.4151817353791785
      },
      "spring_gdd": {
-      "mae_diff": -4.131378419710629,
+      "mae_diff": -4.4352228188307725,
       "ci95": [
-       -11.098682740518552,
-       0.6380426143348202
+       -13.848770165243911,
+       1.8516435893114829
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -4.106602143029043
+      "mae_diff_full_data_same_years": -4.5014804979755425
      },
      "spring_precip": {
-      "mae_diff": 7.7211996165916,
+      "mae_diff": 7.36773340067009,
       "ci95": [
-       -2.620476284115873,
-       25.045663752508904
+       -2.8048777985294095,
+       24.302986476603387
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 7.250956129198158
+      "mae_diff_full_data_same_years": 6.7775051592171
      },
      "ridge_all": {
-      "mae_diff": -1.9309004354190933,
+      "mae_diff": -1.8565384514347798,
       "ci95": [
-       -6.426309053470872,
-       0.518626762761268
+       -7.59161754742191,
+       1.6792505468638566
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.974167977528758
+      "mae_diff_full_data_same_years": -1.9092140015903851
      },
      "autumn_placebo": {
       "mae_diff": 18.717017212294714,
@@ -7027,34 +7027,34 @@
       "mae_diff_full_data_same_years": 5.9222472425796155
      },
      "spring_gdd": {
-      "mae_diff": 1.3768298162253132,
+      "mae_diff": 1.00597262143538,
       "ci95": [
-       -10.455146796310515,
-       15.16752468738658
+       -13.09128802702151,
+       15.65357241481102
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 1.3768298162253103
+      "mae_diff_full_data_same_years": 1.005972621435376
      },
      "spring_precip": {
-      "mae_diff": 7.721060184599516,
+      "mae_diff": 7.473447360927378,
       "ci95": [
-       -2.620476284115873,
-       25.045663752508904
+       -2.8048777985294095,
+       24.408700436860673
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": 7.721060184599523
+      "mae_diff_full_data_same_years": 7.473447360927395
      },
      "ridge_all": {
-      "mae_diff": -1.7500171592722396,
+      "mae_diff": -1.6756069338092003,
       "ci95": [
-       -6.322207391124384,
-       0.80361170125461
+       -7.488747186170359,
+       1.7573117032378842
       ],
       "beats_bar": false,
       "n_years": 5,
-      "mae_diff_full_data_same_years": -1.7500171592722324
+      "mae_diff_full_data_same_years": -1.6756069338092061
      },
      "autumn_placebo": {
       "mae_diff": 18.593195482658192,
@@ -7101,34 +7101,34 @@
       "mae_diff_full_data_same_years": 6.685319289014878
      },
      "spring_gdd": {
-      "mae_diff": 10.22142415128941,
+      "mae_diff": 9.796893990919875,
       "ci95": [
-       0.8453222719678757,
-       24.47859291464025
+       0.8649453938419658,
+       22.72005049273013
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.81913082483507
+      "mae_diff_full_data_same_years": 9.67415065729746
      },
      "spring_precip": {
-      "mae_diff": 1.1885101759162842,
+      "mae_diff": -0.8064641055522243,
       "ci95": [
-       -4.104015913602825,
-       6.576641942420536
+       -6.729184219126212,
+       5.207088925306118
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 1.7161060216085886
+      "mae_diff_full_data_same_years": 0.8515283557094975
      },
      "ridge_all": {
-      "mae_diff": 3.1859196550941937,
+      "mae_diff": 3.045657875172845,
       "ci95": [
-       0.10885183942203211,
-       8.99604625735115
+       0.01125914567128977,
+       8.7392718101716
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.2855949667991595
+      "mae_diff_full_data_same_years": 3.2011753347284753
      },
      "autumn_placebo": {
       "mae_diff": 11.097346350226767,
@@ -7173,34 +7173,34 @@
       "mae_diff_full_data_same_years": 5.368520714916251
      },
      "spring_gdd": {
-      "mae_diff": 10.617804672281771,
+      "mae_diff": 10.488701549325512,
       "ci95": [
-       1.7685432937331853,
-       21.120277182684582
+       1.9950889500962117,
+       20.354249957731213
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.352252025177108
+      "mae_diff_full_data_same_years": 9.164367915143359
      },
      "spring_precip": {
-      "mae_diff": 4.525680446547359,
+      "mae_diff": 4.056471461194956,
       "ci95": [
-       -2.927723872267355,
-       13.880789865701212
+       -4.935352630646203,
+       15.518730679643534
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.966742549270876
+      "mae_diff_full_data_same_years": 3.775991905809697
      },
      "ridge_all": {
-      "mae_diff": 2.4584263240263193,
+      "mae_diff": 2.362704889349677,
       "ci95": [
-       0.20319724835981517,
-       6.555334253107246
+       0.14223152932418165,
+       6.3549929732457615
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.2868947246541182
+      "mae_diff_full_data_same_years": 3.224471550765678
      },
      "autumn_placebo": {
       "mae_diff": 10.035211348921896,
@@ -7245,34 +7245,34 @@
       "mae_diff_full_data_same_years": 3.778602062087721
      },
      "spring_gdd": {
-      "mae_diff": -5.972867177518018,
+      "mae_diff": -4.881968697026807,
       "ci95": [
-       -12.377337510418926,
-       0.021607960020951323
+       -11.098773203712065,
+       1.2373470939157227
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.731604550048189
+      "mae_diff_full_data_same_years": 4.009047975102803
      },
      "spring_precip": {
-      "mae_diff": 4.558486682317342,
+      "mae_diff": 4.222946791189714,
       "ci95": [
-       -1.9415165210103038,
-       12.6233527302938
+       -3.822883663994183,
+       14.21632704920178
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 4.20298167085101
+      "mae_diff_full_data_same_years": 4.045322840078498
      },
      "ridge_all": {
-      "mae_diff": -2.73728804737489,
+      "mae_diff": -2.320279727972301,
       "ci95": [
-       -5.209771435340173,
-       -0.14179948057042088
+       -5.316812984911517,
+       1.024199632024065
       ],
-      "beats_bar": true,
+      "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 0.4049534193419717
+      "mae_diff_full_data_same_years": 0.407312416869658
      },
      "autumn_placebo": {
       "mae_diff": 10.074817985297083,
@@ -7317,34 +7317,34 @@
       "mae_diff_full_data_same_years": 6.9954237211944985
      },
      "spring_gdd": {
-      "mae_diff": 10.986069663701887,
+      "mae_diff": 11.037662300913944,
       "ci95": [
-       1.3899111002865185,
-       25.355321438509765
+       1.4586732950319743,
+       25.556387301232796
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.819914174501186
+      "mae_diff_full_data_same_years": 9.673769356328982
      },
      "spring_precip": {
-      "mae_diff": 2.2008745744109866,
+      "mae_diff": 2.847652276280481,
       "ci95": [
-       0.46611848961979935,
-       4.053426412543479
+       1.2343988006020088,
+       4.623945307397925
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 4.422873744900663
+      "mae_diff_full_data_same_years": 4.661024328290395
      },
      "ridge_all": {
-      "mae_diff": 6.858796034850716,
+      "mae_diff": 6.998247587086096,
       "ci95": [
-       0.2075252727810682,
-       19.79718080109736
+       0.21813831728563515,
+       20.225004409511484
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.3883562846736126
+      "mae_diff_full_data_same_years": 3.3421356982219663
      },
      "autumn_placebo": {
       "mae_diff": 6.025518290529691,
@@ -7389,34 +7389,34 @@
       "mae_diff_full_data_same_years": 7.118624757750119
      },
      "spring_gdd": {
-      "mae_diff": 11.19380686726621,
+      "mae_diff": 11.120401412964931,
       "ci95": [
-       1.7142792455547822,
-       24.442106797141328
+       1.825155147148729,
+       23.89073152633373
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.820395947852582
+      "mae_diff_full_data_same_years": 9.62404159860484
      },
      "spring_precip": {
-      "mae_diff": 5.213421482789438,
+      "mae_diff": 4.825293366061662,
       "ci95": [
-       0.20591425433815003,
-       11.895934028990265
+       -1.6694669523138843,
+       13.756679875022924
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 4.5151242121625685
+      "mae_diff_full_data_same_years": 4.284420210712916
      },
      "ridge_all": {
-      "mae_diff": 3.488383397365783,
+      "mae_diff": 3.432034270070706,
       "ci95": [
-       0.2457806202403734,
-       9.556115724024252
+       0.20589287427382585,
+       9.429545012430156
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.4071324316126024
+      "mae_diff_full_data_same_years": 3.344621328433867
      },
      "autumn_placebo": {
       "mae_diff": 12.086070736512088,
@@ -7461,34 +7461,34 @@
       "mae_diff_full_data_same_years": 6.931669203767733
      },
      "spring_gdd": {
-      "mae_diff": 10.774606675144359,
+      "mae_diff": 10.570776125841043,
       "ci95": [
-       1.7794648339539212,
-       21.368756669236582
+       2.2215385593749004,
+       20.567320007772363
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.259954842410465
+      "mae_diff_full_data_same_years": 8.901284011843458
      },
      "spring_precip": {
-      "mae_diff": 5.585154621329725,
+      "mae_diff": 6.122380887809212,
       "ci95": [
-       1.4229462782551459,
-       11.061706750332705
+       0.47547416177100127,
+       14.16978467554099
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 5.049451296626543
+      "mae_diff_full_data_same_years": 5.197383387071213
      },
      "ridge_all": {
-      "mae_diff": 2.8208281535849866,
+      "mae_diff": 2.7383758674276915,
       "ci95": [
-       0.24094016548599775,
-       7.577416643065584
+       0.22098177582724124,
+       7.365271696674192
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.391467605909014
+      "mae_diff_full_data_same_years": 3.334874578010769
      },
      "autumn_placebo": {
       "mae_diff": 10.470707250635563,
@@ -7533,34 +7533,34 @@
       "mae_diff_full_data_same_years": 6.988851161482877
      },
      "spring_gdd": {
-      "mae_diff": 9.837957282660827,
+      "mae_diff": 9.482567298286526,
       "ci95": [
-       0.7066580890457691,
-       23.127335140306172
+       0.9485393997875581,
+       21.713605476825727
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.783822072403652
+      "mae_diff_full_data_same_years": 9.648664365971285
      },
      "spring_precip": {
-      "mae_diff": 5.656391771418988,
+      "mae_diff": 5.463559999793987,
       "ci95": [
-       -0.8655818039814771,
-       15.871204125573634
+       -0.9539647384509148,
+       15.455561808012183
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 4.729746723906516
+      "mae_diff_full_data_same_years": 4.879975562697396
      },
      "ridge_all": {
-      "mae_diff": 3.178865361706194,
+      "mae_diff": 3.070016405367244,
       "ci95": [
-       0.1846310957197955,
-       8.78002457643507
+       0.18699023938869622,
+       8.442551249055649
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.4065729675577927
+      "mae_diff_full_data_same_years": 3.3572315215317303
      },
      "autumn_placebo": {
       "mae_diff": 9.960526454718051,
@@ -7605,34 +7605,34 @@
       "mae_diff_full_data_same_years": 5.4671744968758915
      },
      "spring_gdd": {
-      "mae_diff": 9.906903752873392,
+      "mae_diff": 9.635767779190036,
       "ci95": [
-       0.8123477531673016,
-       21.96964865466732
+       0.841139916090013,
+       21.064023137367617
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.815675506922503
+      "mae_diff_full_data_same_years": 9.669030613188475
      },
      "spring_precip": {
-      "mae_diff": 4.60867466602944,
+      "mae_diff": 4.9277191599239805,
       "ci95": [
-       1.5771485980492976,
-       8.733272053030467
+       0.7975588121607403,
+       11.116451468824982
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 4.839374782211571
+      "mae_diff_full_data_same_years": 4.880627349939068
      },
      "ridge_all": {
-      "mae_diff": 3.3474385541139164,
+      "mae_diff": 7.586316631363805,
       "ci95": [
-       -0.06936998176878083,
-       9.955354141152826
+       -0.07104520997765665,
+       22.654823884223678
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.3380726300660797
+      "mae_diff_full_data_same_years": 3.2845844676850717
      },
      "autumn_placebo": {
       "mae_diff": -0.6336505587927712,
@@ -7677,34 +7677,34 @@
       "mae_diff_full_data_same_years": 6.826970942494022
      },
      "spring_gdd": {
-      "mae_diff": 8.685617500968922,
+      "mae_diff": 7.337550813571945,
       "ci95": [
-       0.033083657618777566,
-       19.555189861776064
+       -0.044072685312717776,
+       15.981342500140093
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 7.153034052024594
+      "mae_diff_full_data_same_years": 6.9854530263945875
      },
      "spring_precip": {
-      "mae_diff": 5.080014641635114,
+      "mae_diff": 5.217204268796853,
       "ci95": [
-       1.1450678583951375,
-       10.993056339171016
+       -0.13309337968231613,
+       13.47309673599693
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 4.946492426460786
+      "mae_diff_full_data_same_years": 4.962142867800381
      },
      "ridge_all": {
-      "mae_diff": 0.8347595160899998,
+      "mae_diff": 0.7949519395967923,
       "ci95": [
-       0.25995040105207173,
-       1.5699881357235468
+       0.22232154010062657,
+       1.477441630678561
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.3050411836959057
+      "mae_diff_full_data_same_years": 3.25036857011289
      },
      "autumn_placebo": {
       "mae_diff": 10.197900170558789,
@@ -7749,34 +7749,34 @@
       "mae_diff_full_data_same_years": 7.025012418620314
      },
      "spring_gdd": {
-      "mae_diff": 10.125609603543014,
+      "mae_diff": 9.921372765528595,
       "ci95": [
-       1.3454200250034063,
-       21.57483621394344
+       1.449104453496922,
+       20.805924982799954
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 9.821133947056715
+      "mae_diff_full_data_same_years": 9.66540836913417
      },
      "spring_precip": {
-      "mae_diff": 5.120849069315421,
+      "mae_diff": 5.424144850201005,
       "ci95": [
-       1.4623022499849236,
-       10.253646486023591
+       0.5556604254079883,
+       12.630901073131055
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 5.091848401177323
+      "mae_diff_full_data_same_years": 5.288786858177808
      },
      "ridge_all": {
-      "mae_diff": 3.3522947359517272,
+      "mae_diff": 3.32371486906244,
       "ci95": [
-       0.28168805932675556,
-       9.204306903244985
+       0.2727366644617205,
+       9.081669311539297
       ],
       "beats_bar": false,
       "n_years": 9,
-      "mae_diff_full_data_same_years": 3.41642830702871
+      "mae_diff_full_data_same_years": 3.3684500949744134
      },
      "autumn_placebo": {
       "mae_diff": 11.312545422920177,

@@ -328,11 +328,11 @@ We also added artificial berry-only jumps to the earlier windows. Each cell is t
 
 | Added berry-only jump | +0% | +25% | +50% | +75% | +100% |
 |---|---:|---:|---:|---:|---:|
-| 2-year baseline | 5% | 23% | 45% | 64% | 91% |
-| 5-year baseline | 5% | 16% | 42% | 79% | 84% |
-| 10-year baseline | 7% | 21% | 43% | 71% | 86% |
+| 2-year baseline | 5% | 18% | 41% | 59% | 86% |
+| 5-year baseline | 5% | 11% | 58% | 79% | 84% |
+| 10-year baseline | 7% | 7% | 43% | 71% | 86% |
 
-The rank test is weak. With any of the three baselines it would put a true 50% jump first less than half the time.
+The rank test has limited power. At +50%, it puts a true jump first 41% of the time with a 2-year baseline, 58% with a 5-year baseline, and 43% with a 10-year baseline.
 
 ## 5. Why this does not identify a cause
 

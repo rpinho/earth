@@ -56,13 +56,16 @@ def read_yields():
 
 
 def read_station(name):
-    """{(year, month): [daily values]} from one gzipped SMHI file."""
+    """{(year, month): [daily values]} from one gzipped SMHI file, enforcing strict May 31 UTC cutoff."""
     out = {}
     with gzip.open(ROOT / "data" / name, "rt", encoding="utf-8-sig") as f:
         for line in f:
             cell = line.split(";")
             if len(cell) > 4 and cell[2][:4].isdigit() and cell[2][4:5] == "-" and int(cell[2][:4]) in YEARS:
-                out.setdefault((int(cell[2][:4]), int(cell[2][5:7])), []).append(float(cell[3]))
+                y, m = int(cell[2][:4]), int(cell[2][5:7])
+                if m == 5 and cell[1][:10] >= f"{y}-06-01":
+                    continue
+                out.setdefault((y, m), []).append(float(cell[3]))
     return out
 
 

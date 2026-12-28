@@ -613,10 +613,19 @@ def analysis_2(prices, real, volumes, foreign):
                 hits += stat(list(itertools.accumulate(steps[:n + 1], initial=0))) >= seen - 1e-12
             out["bootstrap_of_annual_gap_changes_p"][f"block_{block}"] = r((hits + 1) / (DRAWS + 1), 5)
         # Injection control: how often would a true berry-only jump rank first of all windows?
-        early = [did(t, n) for t in range(2000 + n, 2024)]
-        out["injected_jump_share_ranked_first"] = {
-            f"+{p}%": r(mean(v + math.log(1 + p / 100) > max(x for j, x in enumerate(early) if j != i)
-                             for i, v in enumerate(early)), 2) for p in (0, 25, 50, 75, 100)}
+        # Update the underlying gap series for the two injected years (t, t+1) so overlapping windows update consistently.
+        ts = list(range(2000 + n, 2024))
+        def did_gap(g, t):
+            return (g[t] + g[t + 1]) / 2 - sum(g[t - k] for k in range(1, n + 1)) / n
+        out["injected_jump_share_ranked_first"] = {}
+        for p in (0, 25, 50, 75, 100):
+            delta = math.log(1 + p / 100)
+            wins = 0
+            for t in ts:
+                g_inj = {y: gap[y] + (delta if y in (t, t + 1) else 0.0) for y in YEARS}
+                if did_gap(g_inj, t) > max(did_gap(g_inj, u) for u in ts if u != t):
+                    wins += 1
+            out["injected_jump_share_ranked_first"][f"+{p}%"] = r(wins / len(ts), 2)
         return out
 
     null = {f"{n} years": controls(n) for n in BASELINES}
