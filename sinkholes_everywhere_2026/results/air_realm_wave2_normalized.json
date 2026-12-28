@@ -1,0 +1,1328 @@
+{
+  "source": "Iowa Environmental Mesonet (IEM) FAA PIREP Archive (2024-01-01T00:00Z to 2026-12-27T00:00Z)",
+  "total_valid_pireps_global": 3666201,
+  "total_turb_pireps_global": 2056943,
+  "conus_valid_pireps": 3339347,
+  "conus_turb_pireps": 1862599,
+  "conus_dedup_sev_extrm": 19927,
+  "conus_interior_grid_sev_extrm": 19925,
+  "conus_exact_boundary_points_excluded_from_half_open_grid": 2,
+  "conus_overall_sev_per_1000_pireps": 5.967,
+  "conus_overall_sev_per_1000_turb_pireps": 10.698,
+  "separate_field_mod_sev_count": 8427,
+  "separate_field_mod_extrm_count": 154,
+  "literal_mod_sev_count": 7145,
+  "conus_strict_no_lower_count": 9916,
+  "artcc_ranked_by_sev_per_1000_pireps": [
+    {
+      "artcc": "ZLA",
+      "total_pireps": 107655,
+      "turb_pireps": 37425,
+      "sev_extrm_count": 1871,
+      "extrm_inclusive_count": 30,
+      "strict_no_lower_count": 1039,
+      "sev_per_1000_pireps": 17.38,
+      "sev_per_1000_pireps_ci95": [
+        16.616,
+        18.178
+      ],
+      "sev_per_1000_turb_pireps": 49.993,
+      "sev_per_1000_turb_ci95": [
+        47.831,
+        52.248
+      ],
+      "strict_per_1000_pireps": 9.651
+    },
+    {
+      "artcc": "ZDC",
+      "total_pireps": 114368,
+      "turb_pireps": 50365,
+      "sev_extrm_count": 1352,
+      "extrm_inclusive_count": 31,
+      "strict_no_lower_count": 737,
+      "sev_per_1000_pireps": 11.821,
+      "sev_per_1000_pireps_ci95": [
+        11.211,
+        12.464
+      ],
+      "sev_per_1000_turb_pireps": 26.844,
+      "sev_per_1000_turb_ci95": [
+        25.468,
+        28.292
+      ],
+      "strict_per_1000_pireps": 6.444
+    },
+    {
+      "artcc": "ZAB",
+      "total_pireps": 82990,
+      "turb_pireps": 57975,
+      "sev_extrm_count": 970,
+      "extrm_inclusive_count": 50,
+      "strict_no_lower_count": 422,
+      "sev_per_1000_pireps": 11.688,
+      "sev_per_1000_pireps_ci95": [
+        10.979,
+        12.442
+      ],
+      "sev_per_1000_turb_pireps": 16.731,
+      "sev_per_1000_turb_ci95": [
+        15.719,
+        17.808
+      ],
+      "strict_per_1000_pireps": 5.085
+    },
+    {
+      "artcc": "ZNY",
+      "total_pireps": 80239,
+      "turb_pireps": 32161,
+      "sev_extrm_count": 862,
+      "extrm_inclusive_count": 29,
+      "strict_no_lower_count": 457,
+      "sev_per_1000_pireps": 10.743,
+      "sev_per_1000_pireps_ci95": [
+        10.053,
+        11.48
+      ],
+      "sev_per_1000_turb_pireps": 26.803,
+      "sev_per_1000_turb_ci95": [
+        25.093,
+        28.625
+      ],
+      "strict_per_1000_pireps": 5.695
+    },
+    {
+      "artcc": "ZLC",
+      "total_pireps": 82045,
+      "turb_pireps": 47368,
+      "sev_extrm_count": 865,
+      "extrm_inclusive_count": 16,
+      "strict_no_lower_count": 392,
+      "sev_per_1000_pireps": 10.543,
+      "sev_per_1000_pireps_ci95": [
+        9.867,
+        11.265
+      ],
+      "sev_per_1000_turb_pireps": 18.261,
+      "sev_per_1000_turb_ci95": [
+        17.094,
+        19.507
+      ],
+      "strict_per_1000_pireps": 4.778
+    },
+    {
+      "artcc": "ZOA",
+      "total_pireps": 71997,
+      "turb_pireps": 20134,
+      "sev_extrm_count": 622,
+      "extrm_inclusive_count": 17,
+      "strict_no_lower_count": 291,
+      "sev_per_1000_pireps": 8.639,
+      "sev_per_1000_pireps_ci95": [
+        7.989,
+        9.342
+      ],
+      "sev_per_1000_turb_pireps": 30.893,
+      "sev_per_1000_turb_ci95": [
+        28.591,
+        33.374
+      ],
+      "strict_per_1000_pireps": 4.042
+    },
+    {
+      "artcc": "ZDV",
+      "total_pireps": 299014,
+      "turb_pireps": 240912,
+      "sev_extrm_count": 2347,
+      "extrm_inclusive_count": 51,
+      "strict_no_lower_count": 1305,
+      "sev_per_1000_pireps": 7.849,
+      "sev_per_1000_pireps_ci95": [
+        7.539,
+        8.172
+      ],
+      "sev_per_1000_turb_pireps": 9.742,
+      "sev_per_1000_turb_ci95": [
+        9.358,
+        10.142
+      ],
+      "strict_per_1000_pireps": 4.364
+    },
+    {
+      "artcc": "ZFW",
+      "total_pireps": 148962,
+      "turb_pireps": 75487,
+      "sev_extrm_count": 1092,
+      "extrm_inclusive_count": 59,
+      "strict_no_lower_count": 530,
+      "sev_per_1000_pireps": 7.331,
+      "sev_per_1000_pireps_ci95": [
+        6.91,
+        7.777
+      ],
+      "sev_per_1000_turb_pireps": 14.466,
+      "sev_per_1000_turb_ci95": [
+        13.639,
+        15.343
+      ],
+      "strict_per_1000_pireps": 3.558
+    },
+    {
+      "artcc": "ZKC",
+      "total_pireps": 109393,
+      "turb_pireps": 65229,
+      "sev_extrm_count": 659,
+      "extrm_inclusive_count": 23,
+      "strict_no_lower_count": 260,
+      "sev_per_1000_pireps": 6.024,
+      "sev_per_1000_pireps_ci95": [
+        5.583,
+        6.5
+      ],
+      "sev_per_1000_turb_pireps": 10.103,
+      "sev_per_1000_turb_ci95": [
+        9.364,
+        10.9
+      ],
+      "strict_per_1000_pireps": 2.377
+    },
+    {
+      "artcc": "ZHU",
+      "total_pireps": 135708,
+      "turb_pireps": 49905,
+      "sev_extrm_count": 814,
+      "extrm_inclusive_count": 41,
+      "strict_no_lower_count": 563,
+      "sev_per_1000_pireps": 5.998,
+      "sev_per_1000_pireps_ci95": [
+        5.601,
+        6.423
+      ],
+      "sev_per_1000_turb_pireps": 16.311,
+      "sev_per_1000_turb_ci95": [
+        15.236,
+        17.46
+      ],
+      "strict_per_1000_pireps": 4.149
+    },
+    {
+      "artcc": "ZBW",
+      "total_pireps": 199389,
+      "turb_pireps": 109689,
+      "sev_extrm_count": 1173,
+      "extrm_inclusive_count": 32,
+      "strict_no_lower_count": 468,
+      "sev_per_1000_pireps": 5.883,
+      "sev_per_1000_pireps_ci95": [
+        5.557,
+        6.228
+      ],
+      "sev_per_1000_turb_pireps": 10.694,
+      "sev_per_1000_turb_ci95": [
+        10.102,
+        11.32
+      ],
+      "strict_per_1000_pireps": 2.347
+    },
+    {
+      "artcc": "ZME",
+      "total_pireps": 126814,
+      "turb_pireps": 71779,
+      "sev_extrm_count": 734,
+      "extrm_inclusive_count": 47,
+      "strict_no_lower_count": 332,
+      "sev_per_1000_pireps": 5.788,
+      "sev_per_1000_pireps_ci95": [
+        5.385,
+        6.221
+      ],
+      "sev_per_1000_turb_pireps": 10.226,
+      "sev_per_1000_turb_ci95": [
+        9.516,
+        10.988
+      ],
+      "strict_per_1000_pireps": 2.618
+    },
+    {
+      "artcc": "ZTL",
+      "total_pireps": 260746,
+      "turb_pireps": 176984,
+      "sev_extrm_count": 1261,
+      "extrm_inclusive_count": 57,
+      "strict_no_lower_count": 602,
+      "sev_per_1000_pireps": 4.836,
+      "sev_per_1000_pireps_ci95": [
+        4.577,
+        5.11
+      ],
+      "sev_per_1000_turb_pireps": 7.125,
+      "sev_per_1000_turb_ci95": [
+        6.744,
+        7.528
+      ],
+      "strict_per_1000_pireps": 2.309
+    },
+    {
+      "artcc": "ZSE",
+      "total_pireps": 116392,
+      "turb_pireps": 37433,
+      "sev_extrm_count": 502,
+      "extrm_inclusive_count": 20,
+      "strict_no_lower_count": 178,
+      "sev_per_1000_pireps": 4.313,
+      "sev_per_1000_pireps_ci95": [
+        3.953,
+        4.706
+      ],
+      "sev_per_1000_turb_pireps": 13.411,
+      "sev_per_1000_turb_ci95": [
+        12.294,
+        14.627
+      ],
+      "strict_per_1000_pireps": 1.529
+    },
+    {
+      "artcc": "ZMA",
+      "total_pireps": 153002,
+      "turb_pireps": 89239,
+      "sev_extrm_count": 636,
+      "extrm_inclusive_count": 50,
+      "strict_no_lower_count": 369,
+      "sev_per_1000_pireps": 4.157,
+      "sev_per_1000_pireps_ci95": [
+        3.847,
+        4.492
+      ],
+      "sev_per_1000_turb_pireps": 7.127,
+      "sev_per_1000_turb_ci95": [
+        6.596,
+        7.7
+      ],
+      "strict_per_1000_pireps": 2.412
+    },
+    {
+      "artcc": "ZOB",
+      "total_pireps": 162893,
+      "turb_pireps": 72003,
+      "sev_extrm_count": 654,
+      "extrm_inclusive_count": 24,
+      "strict_no_lower_count": 274,
+      "sev_per_1000_pireps": 4.015,
+      "sev_per_1000_pireps_ci95": [
+        3.719,
+        4.334
+      ],
+      "sev_per_1000_turb_pireps": 9.083,
+      "sev_per_1000_turb_ci95": [
+        8.416,
+        9.803
+      ],
+      "strict_per_1000_pireps": 1.682
+    },
+    {
+      "artcc": "ZJX",
+      "total_pireps": 264566,
+      "turb_pireps": 130272,
+      "sev_extrm_count": 960,
+      "extrm_inclusive_count": 73,
+      "strict_no_lower_count": 544,
+      "sev_per_1000_pireps": 3.629,
+      "sev_per_1000_pireps_ci95": [
+        3.407,
+        3.865
+      ],
+      "sev_per_1000_turb_pireps": 7.369,
+      "sev_per_1000_turb_ci95": [
+        6.919,
+        7.848
+      ],
+      "strict_per_1000_pireps": 2.056
+    },
+    {
+      "artcc": "ZAU",
+      "total_pireps": 275022,
+      "turb_pireps": 156712,
+      "sev_extrm_count": 698,
+      "extrm_inclusive_count": 43,
+      "strict_no_lower_count": 340,
+      "sev_per_1000_pireps": 2.538,
+      "sev_per_1000_pireps_ci95": [
+        2.357,
+        2.733
+      ],
+      "sev_per_1000_turb_pireps": 4.454,
+      "sev_per_1000_turb_ci95": [
+        4.136,
+        4.796
+      ],
+      "strict_per_1000_pireps": 1.236
+    },
+    {
+      "artcc": "ZMP",
+      "total_pireps": 265531,
+      "turb_pireps": 151301,
+      "sev_extrm_count": 657,
+      "extrm_inclusive_count": 34,
+      "strict_no_lower_count": 261,
+      "sev_per_1000_pireps": 2.474,
+      "sev_per_1000_pireps_ci95": [
+        2.292,
+        2.671
+      ],
+      "sev_per_1000_turb_pireps": 4.342,
+      "sev_per_1000_turb_ci95": [
+        4.023,
+        4.686
+      ],
+      "strict_per_1000_pireps": 0.983
+    },
+    {
+      "artcc": "ZID",
+      "total_pireps": 242658,
+      "turb_pireps": 161549,
+      "sev_extrm_count": 539,
+      "extrm_inclusive_count": 33,
+      "strict_no_lower_count": 242,
+      "sev_per_1000_pireps": 2.221,
+      "sev_per_1000_pireps_ci95": [
+        2.042,
+        2.417
+      ],
+      "sev_per_1000_turb_pireps": 3.336,
+      "sev_per_1000_turb_ci95": [
+        3.067,
+        3.63
+      ],
+      "strict_per_1000_pireps": 0.997
+    }
+  ],
+  "artcc_ranked_by_sev_per_1000_turb_pireps": [
+    {
+      "artcc": "ZLA",
+      "total_pireps": 107655,
+      "turb_pireps": 37425,
+      "sev_extrm_count": 1871,
+      "extrm_inclusive_count": 30,
+      "strict_no_lower_count": 1039,
+      "sev_per_1000_pireps": 17.38,
+      "sev_per_1000_pireps_ci95": [
+        16.616,
+        18.178
+      ],
+      "sev_per_1000_turb_pireps": 49.993,
+      "sev_per_1000_turb_ci95": [
+        47.831,
+        52.248
+      ],
+      "strict_per_1000_pireps": 9.651
+    },
+    {
+      "artcc": "ZOA",
+      "total_pireps": 71997,
+      "turb_pireps": 20134,
+      "sev_extrm_count": 622,
+      "extrm_inclusive_count": 17,
+      "strict_no_lower_count": 291,
+      "sev_per_1000_pireps": 8.639,
+      "sev_per_1000_pireps_ci95": [
+        7.989,
+        9.342
+      ],
+      "sev_per_1000_turb_pireps": 30.893,
+      "sev_per_1000_turb_ci95": [
+        28.591,
+        33.374
+      ],
+      "strict_per_1000_pireps": 4.042
+    },
+    {
+      "artcc": "ZDC",
+      "total_pireps": 114368,
+      "turb_pireps": 50365,
+      "sev_extrm_count": 1352,
+      "extrm_inclusive_count": 31,
+      "strict_no_lower_count": 737,
+      "sev_per_1000_pireps": 11.821,
+      "sev_per_1000_pireps_ci95": [
+        11.211,
+        12.464
+      ],
+      "sev_per_1000_turb_pireps": 26.844,
+      "sev_per_1000_turb_ci95": [
+        25.468,
+        28.292
+      ],
+      "strict_per_1000_pireps": 6.444
+    },
+    {
+      "artcc": "ZNY",
+      "total_pireps": 80239,
+      "turb_pireps": 32161,
+      "sev_extrm_count": 862,
+      "extrm_inclusive_count": 29,
+      "strict_no_lower_count": 457,
+      "sev_per_1000_pireps": 10.743,
+      "sev_per_1000_pireps_ci95": [
+        10.053,
+        11.48
+      ],
+      "sev_per_1000_turb_pireps": 26.803,
+      "sev_per_1000_turb_ci95": [
+        25.093,
+        28.625
+      ],
+      "strict_per_1000_pireps": 5.695
+    },
+    {
+      "artcc": "ZLC",
+      "total_pireps": 82045,
+      "turb_pireps": 47368,
+      "sev_extrm_count": 865,
+      "extrm_inclusive_count": 16,
+      "strict_no_lower_count": 392,
+      "sev_per_1000_pireps": 10.543,
+      "sev_per_1000_pireps_ci95": [
+        9.867,
+        11.265
+      ],
+      "sev_per_1000_turb_pireps": 18.261,
+      "sev_per_1000_turb_ci95": [
+        17.094,
+        19.507
+      ],
+      "strict_per_1000_pireps": 4.778
+    },
+    {
+      "artcc": "ZAB",
+      "total_pireps": 82990,
+      "turb_pireps": 57975,
+      "sev_extrm_count": 970,
+      "extrm_inclusive_count": 50,
+      "strict_no_lower_count": 422,
+      "sev_per_1000_pireps": 11.688,
+      "sev_per_1000_pireps_ci95": [
+        10.979,
+        12.442
+      ],
+      "sev_per_1000_turb_pireps": 16.731,
+      "sev_per_1000_turb_ci95": [
+        15.719,
+        17.808
+      ],
+      "strict_per_1000_pireps": 5.085
+    },
+    {
+      "artcc": "ZHU",
+      "total_pireps": 135708,
+      "turb_pireps": 49905,
+      "sev_extrm_count": 814,
+      "extrm_inclusive_count": 41,
+      "strict_no_lower_count": 563,
+      "sev_per_1000_pireps": 5.998,
+      "sev_per_1000_pireps_ci95": [
+        5.601,
+        6.423
+      ],
+      "sev_per_1000_turb_pireps": 16.311,
+      "sev_per_1000_turb_ci95": [
+        15.236,
+        17.46
+      ],
+      "strict_per_1000_pireps": 4.149
+    },
+    {
+      "artcc": "ZFW",
+      "total_pireps": 148962,
+      "turb_pireps": 75487,
+      "sev_extrm_count": 1092,
+      "extrm_inclusive_count": 59,
+      "strict_no_lower_count": 530,
+      "sev_per_1000_pireps": 7.331,
+      "sev_per_1000_pireps_ci95": [
+        6.91,
+        7.777
+      ],
+      "sev_per_1000_turb_pireps": 14.466,
+      "sev_per_1000_turb_ci95": [
+        13.639,
+        15.343
+      ],
+      "strict_per_1000_pireps": 3.558
+    },
+    {
+      "artcc": "ZSE",
+      "total_pireps": 116392,
+      "turb_pireps": 37433,
+      "sev_extrm_count": 502,
+      "extrm_inclusive_count": 20,
+      "strict_no_lower_count": 178,
+      "sev_per_1000_pireps": 4.313,
+      "sev_per_1000_pireps_ci95": [
+        3.953,
+        4.706
+      ],
+      "sev_per_1000_turb_pireps": 13.411,
+      "sev_per_1000_turb_ci95": [
+        12.294,
+        14.627
+      ],
+      "strict_per_1000_pireps": 1.529
+    },
+    {
+      "artcc": "ZBW",
+      "total_pireps": 199389,
+      "turb_pireps": 109689,
+      "sev_extrm_count": 1173,
+      "extrm_inclusive_count": 32,
+      "strict_no_lower_count": 468,
+      "sev_per_1000_pireps": 5.883,
+      "sev_per_1000_pireps_ci95": [
+        5.557,
+        6.228
+      ],
+      "sev_per_1000_turb_pireps": 10.694,
+      "sev_per_1000_turb_ci95": [
+        10.102,
+        11.32
+      ],
+      "strict_per_1000_pireps": 2.347
+    }
+  ],
+  "artcc_ranked_by_raw_count": [
+    {
+      "artcc": "ZDV",
+      "total_pireps": 299014,
+      "turb_pireps": 240912,
+      "sev_extrm_count": 2347,
+      "extrm_inclusive_count": 51,
+      "strict_no_lower_count": 1305,
+      "sev_per_1000_pireps": 7.849,
+      "sev_per_1000_pireps_ci95": [
+        7.539,
+        8.172
+      ],
+      "sev_per_1000_turb_pireps": 9.742,
+      "sev_per_1000_turb_ci95": [
+        9.358,
+        10.142
+      ],
+      "strict_per_1000_pireps": 4.364
+    },
+    {
+      "artcc": "ZLA",
+      "total_pireps": 107655,
+      "turb_pireps": 37425,
+      "sev_extrm_count": 1871,
+      "extrm_inclusive_count": 30,
+      "strict_no_lower_count": 1039,
+      "sev_per_1000_pireps": 17.38,
+      "sev_per_1000_pireps_ci95": [
+        16.616,
+        18.178
+      ],
+      "sev_per_1000_turb_pireps": 49.993,
+      "sev_per_1000_turb_ci95": [
+        47.831,
+        52.248
+      ],
+      "strict_per_1000_pireps": 9.651
+    },
+    {
+      "artcc": "ZDC",
+      "total_pireps": 114368,
+      "turb_pireps": 50365,
+      "sev_extrm_count": 1352,
+      "extrm_inclusive_count": 31,
+      "strict_no_lower_count": 737,
+      "sev_per_1000_pireps": 11.821,
+      "sev_per_1000_pireps_ci95": [
+        11.211,
+        12.464
+      ],
+      "sev_per_1000_turb_pireps": 26.844,
+      "sev_per_1000_turb_ci95": [
+        25.468,
+        28.292
+      ],
+      "strict_per_1000_pireps": 6.444
+    },
+    {
+      "artcc": "ZTL",
+      "total_pireps": 260746,
+      "turb_pireps": 176984,
+      "sev_extrm_count": 1261,
+      "extrm_inclusive_count": 57,
+      "strict_no_lower_count": 602,
+      "sev_per_1000_pireps": 4.836,
+      "sev_per_1000_pireps_ci95": [
+        4.577,
+        5.11
+      ],
+      "sev_per_1000_turb_pireps": 7.125,
+      "sev_per_1000_turb_ci95": [
+        6.744,
+        7.528
+      ],
+      "strict_per_1000_pireps": 2.309
+    },
+    {
+      "artcc": "ZBW",
+      "total_pireps": 199389,
+      "turb_pireps": 109689,
+      "sev_extrm_count": 1173,
+      "extrm_inclusive_count": 32,
+      "strict_no_lower_count": 468,
+      "sev_per_1000_pireps": 5.883,
+      "sev_per_1000_pireps_ci95": [
+        5.557,
+        6.228
+      ],
+      "sev_per_1000_turb_pireps": 10.694,
+      "sev_per_1000_turb_ci95": [
+        10.102,
+        11.32
+      ],
+      "strict_per_1000_pireps": 2.347
+    },
+    {
+      "artcc": "ZFW",
+      "total_pireps": 148962,
+      "turb_pireps": 75487,
+      "sev_extrm_count": 1092,
+      "extrm_inclusive_count": 59,
+      "strict_no_lower_count": 530,
+      "sev_per_1000_pireps": 7.331,
+      "sev_per_1000_pireps_ci95": [
+        6.91,
+        7.777
+      ],
+      "sev_per_1000_turb_pireps": 14.466,
+      "sev_per_1000_turb_ci95": [
+        13.639,
+        15.343
+      ],
+      "strict_per_1000_pireps": 3.558
+    },
+    {
+      "artcc": "ZAB",
+      "total_pireps": 82990,
+      "turb_pireps": 57975,
+      "sev_extrm_count": 970,
+      "extrm_inclusive_count": 50,
+      "strict_no_lower_count": 422,
+      "sev_per_1000_pireps": 11.688,
+      "sev_per_1000_pireps_ci95": [
+        10.979,
+        12.442
+      ],
+      "sev_per_1000_turb_pireps": 16.731,
+      "sev_per_1000_turb_ci95": [
+        15.719,
+        17.808
+      ],
+      "strict_per_1000_pireps": 5.085
+    },
+    {
+      "artcc": "ZJX",
+      "total_pireps": 264566,
+      "turb_pireps": 130272,
+      "sev_extrm_count": 960,
+      "extrm_inclusive_count": 73,
+      "strict_no_lower_count": 544,
+      "sev_per_1000_pireps": 3.629,
+      "sev_per_1000_pireps_ci95": [
+        3.407,
+        3.865
+      ],
+      "sev_per_1000_turb_pireps": 7.369,
+      "sev_per_1000_turb_ci95": [
+        6.919,
+        7.848
+      ],
+      "strict_per_1000_pireps": 2.056
+    },
+    {
+      "artcc": "ZLC",
+      "total_pireps": 82045,
+      "turb_pireps": 47368,
+      "sev_extrm_count": 865,
+      "extrm_inclusive_count": 16,
+      "strict_no_lower_count": 392,
+      "sev_per_1000_pireps": 10.543,
+      "sev_per_1000_pireps_ci95": [
+        9.867,
+        11.265
+      ],
+      "sev_per_1000_turb_pireps": 18.261,
+      "sev_per_1000_turb_ci95": [
+        17.094,
+        19.507
+      ],
+      "strict_per_1000_pireps": 4.778
+    },
+    {
+      "artcc": "ZNY",
+      "total_pireps": 80239,
+      "turb_pireps": 32161,
+      "sev_extrm_count": 862,
+      "extrm_inclusive_count": 29,
+      "strict_no_lower_count": 457,
+      "sev_per_1000_pireps": 10.743,
+      "sev_per_1000_pireps_ci95": [
+        10.053,
+        11.48
+      ],
+      "sev_per_1000_turb_pireps": 26.803,
+      "sev_per_1000_turb_ci95": [
+        25.093,
+        28.625
+      ],
+      "strict_per_1000_pireps": 5.695
+    }
+  ],
+  "cells_ge_1000_pireps_count": 629,
+  "top15_cells_by_rate_min1000": [
+    {
+      "cell": "33,-117",
+      "lat_center": 33.5,
+      "lon_center": -116.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 4419,
+      "turb_pireps": 2518,
+      "sev_extrm_count": 336,
+      "extrm_inclusive_count": 5,
+      "strict_no_lower_count": 207,
+      "sev_per_1000_pireps": 76.035,
+      "sev_per_1000_pireps_ci95": [
+        68.583,
+        84.224
+      ],
+      "sev_per_1000_turb_pireps": 133.439,
+      "strict_per_1000_pireps": 46.843
+    },
+    {
+      "cell": "34,-117",
+      "lat_center": 34.5,
+      "lon_center": -116.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 1643,
+      "turb_pireps": 1112,
+      "sev_extrm_count": 62,
+      "extrm_inclusive_count": 0,
+      "strict_no_lower_count": 38,
+      "sev_per_1000_pireps": 37.736,
+      "sev_per_1000_pireps_ci95": [
+        29.548,
+        48.08
+      ],
+      "sev_per_1000_turb_pireps": 55.755,
+      "strict_per_1000_pireps": 23.128
+    },
+    {
+      "cell": "34,-120",
+      "lat_center": 34.5,
+      "lon_center": -119.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 3393,
+      "turb_pireps": 1498,
+      "sev_extrm_count": 100,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 57,
+      "sev_per_1000_pireps": 29.472,
+      "sev_per_1000_pireps_ci95": [
+        24.292,
+        35.717
+      ],
+      "sev_per_1000_turb_pireps": 66.756,
+      "strict_per_1000_pireps": 16.799
+    },
+    {
+      "cell": "39,-120",
+      "lat_center": 39.5,
+      "lon_center": -119.5,
+      "leading_artcc": "ZOA",
+      "total_pireps": 5864,
+      "turb_pireps": 4061,
+      "sev_extrm_count": 170,
+      "extrm_inclusive_count": 7,
+      "strict_no_lower_count": 84,
+      "sev_per_1000_pireps": 28.99,
+      "sev_per_1000_pireps_ci95": [
+        24.995,
+        33.603
+      ],
+      "sev_per_1000_turb_pireps": 41.862,
+      "strict_per_1000_pireps": 14.325
+    },
+    {
+      "cell": "41,-77",
+      "lat_center": 41.5,
+      "lon_center": -76.5,
+      "leading_artcc": "ZNY",
+      "total_pireps": 1894,
+      "turb_pireps": 1135,
+      "sev_extrm_count": 53,
+      "extrm_inclusive_count": 4,
+      "strict_no_lower_count": 34,
+      "sev_per_1000_pireps": 27.983,
+      "sev_per_1000_pireps_ci95": [
+        21.457,
+        36.42
+      ],
+      "sev_per_1000_turb_pireps": 46.696,
+      "strict_per_1000_pireps": 17.951
+    },
+    {
+      "cell": "34,-118",
+      "lat_center": 34.5,
+      "lon_center": -117.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 8196,
+      "turb_pireps": 2902,
+      "sev_extrm_count": 223,
+      "extrm_inclusive_count": 6,
+      "strict_no_lower_count": 148,
+      "sev_per_1000_pireps": 27.208,
+      "sev_per_1000_pireps_ci95": [
+        23.902,
+        30.958
+      ],
+      "sev_per_1000_turb_pireps": 76.844,
+      "strict_per_1000_pireps": 18.058
+    },
+    {
+      "cell": "41,-78",
+      "lat_center": 41.5,
+      "lon_center": -77.5,
+      "leading_artcc": "ZNY",
+      "total_pireps": 1494,
+      "turb_pireps": 1195,
+      "sev_extrm_count": 40,
+      "extrm_inclusive_count": 0,
+      "strict_no_lower_count": 20,
+      "sev_per_1000_pireps": 26.774,
+      "sev_per_1000_pireps_ci95": [
+        19.723,
+        36.252
+      ],
+      "sev_per_1000_turb_pireps": 33.473,
+      "strict_per_1000_pireps": 13.387
+    },
+    {
+      "cell": "39,-79",
+      "lat_center": 39.5,
+      "lon_center": -78.5,
+      "leading_artcc": "ZDC",
+      "total_pireps": 1990,
+      "turb_pireps": 1341,
+      "sev_extrm_count": 52,
+      "extrm_inclusive_count": 0,
+      "strict_no_lower_count": 28,
+      "sev_per_1000_pireps": 26.131,
+      "sev_per_1000_pireps_ci95": [
+        19.982,
+        34.105
+      ],
+      "sev_per_1000_turb_pireps": 38.777,
+      "strict_per_1000_pireps": 14.07
+    },
+    {
+      "cell": "35,-116",
+      "lat_center": 35.5,
+      "lon_center": -115.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 3129,
+      "turb_pireps": 2201,
+      "sev_extrm_count": 80,
+      "extrm_inclusive_count": 1,
+      "strict_no_lower_count": 44,
+      "sev_per_1000_pireps": 25.567,
+      "sev_per_1000_pireps_ci95": [
+        20.591,
+        31.707
+      ],
+      "sev_per_1000_turb_pireps": 36.347,
+      "strict_per_1000_pireps": 14.062
+    },
+    {
+      "cell": "40,-106",
+      "lat_center": 40.5,
+      "lon_center": -105.5,
+      "leading_artcc": "ZDV",
+      "total_pireps": 12160,
+      "turb_pireps": 9542,
+      "sev_extrm_count": 304,
+      "extrm_inclusive_count": 7,
+      "strict_no_lower_count": 180,
+      "sev_per_1000_pireps": 25.0,
+      "sev_per_1000_pireps_ci95": [
+        22.371,
+        27.929
+      ],
+      "sev_per_1000_turb_pireps": 31.859,
+      "strict_per_1000_pireps": 14.803
+    },
+    {
+      "cell": "38,-79",
+      "lat_center": 38.5,
+      "lon_center": -78.5,
+      "leading_artcc": "ZDC",
+      "total_pireps": 5061,
+      "turb_pireps": 2639,
+      "sev_extrm_count": 126,
+      "extrm_inclusive_count": 3,
+      "strict_no_lower_count": 70,
+      "sev_per_1000_pireps": 24.896,
+      "sev_per_1000_pireps_ci95": [
+        20.951,
+        29.563
+      ],
+      "sev_per_1000_turb_pireps": 47.745,
+      "strict_per_1000_pireps": 13.831
+    },
+    {
+      "cell": "39,-106",
+      "lat_center": 39.5,
+      "lon_center": -105.5,
+      "leading_artcc": "ZDV",
+      "total_pireps": 22598,
+      "turb_pireps": 18077,
+      "sev_extrm_count": 526,
+      "extrm_inclusive_count": 8,
+      "strict_no_lower_count": 293,
+      "sev_per_1000_pireps": 23.276,
+      "sev_per_1000_pireps_ci95": [
+        21.39,
+        25.325
+      ],
+      "sev_per_1000_turb_pireps": 29.098,
+      "strict_per_1000_pireps": 12.966
+    },
+    {
+      "cell": "34,-119",
+      "lat_center": 34.5,
+      "lon_center": -118.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 16260,
+      "turb_pireps": 5064,
+      "sev_extrm_count": 378,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 201,
+      "sev_per_1000_pireps": 23.247,
+      "sev_per_1000_pireps_ci95": [
+        21.041,
+        25.678
+      ],
+      "sev_per_1000_turb_pireps": 74.645,
+      "strict_per_1000_pireps": 12.362
+    },
+    {
+      "cell": "31,-107",
+      "lat_center": 31.5,
+      "lon_center": -106.5,
+      "leading_artcc": "ZAB",
+      "total_pireps": 2083,
+      "turb_pireps": 1621,
+      "sev_extrm_count": 47,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 24,
+      "sev_per_1000_pireps": 22.564,
+      "sev_per_1000_pireps_ci95": [
+        17.01,
+        29.874
+      ],
+      "sev_per_1000_turb_pireps": 28.994,
+      "strict_per_1000_pireps": 11.522
+    },
+    {
+      "cell": "39,-74",
+      "lat_center": 39.5,
+      "lon_center": -73.5,
+      "leading_artcc": "ZNY",
+      "total_pireps": 1108,
+      "turb_pireps": 638,
+      "sev_extrm_count": 25,
+      "extrm_inclusive_count": 1,
+      "strict_no_lower_count": 9,
+      "sev_per_1000_pireps": 22.563,
+      "sev_per_1000_pireps_ci95": [
+        15.329,
+        33.096
+      ],
+      "sev_per_1000_turb_pireps": 39.185,
+      "strict_per_1000_pireps": 8.123
+    }
+  ],
+  "top15_cells_by_rate_min2000": [
+    {
+      "cell": "33,-117",
+      "lat_center": 33.5,
+      "lon_center": -116.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 4419,
+      "turb_pireps": 2518,
+      "sev_extrm_count": 336,
+      "extrm_inclusive_count": 5,
+      "strict_no_lower_count": 207,
+      "sev_per_1000_pireps": 76.035,
+      "sev_per_1000_pireps_ci95": [
+        68.583,
+        84.224
+      ],
+      "sev_per_1000_turb_pireps": 133.439,
+      "strict_per_1000_pireps": 46.843
+    },
+    {
+      "cell": "34,-120",
+      "lat_center": 34.5,
+      "lon_center": -119.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 3393,
+      "turb_pireps": 1498,
+      "sev_extrm_count": 100,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 57,
+      "sev_per_1000_pireps": 29.472,
+      "sev_per_1000_pireps_ci95": [
+        24.292,
+        35.717
+      ],
+      "sev_per_1000_turb_pireps": 66.756,
+      "strict_per_1000_pireps": 16.799
+    },
+    {
+      "cell": "39,-120",
+      "lat_center": 39.5,
+      "lon_center": -119.5,
+      "leading_artcc": "ZOA",
+      "total_pireps": 5864,
+      "turb_pireps": 4061,
+      "sev_extrm_count": 170,
+      "extrm_inclusive_count": 7,
+      "strict_no_lower_count": 84,
+      "sev_per_1000_pireps": 28.99,
+      "sev_per_1000_pireps_ci95": [
+        24.995,
+        33.603
+      ],
+      "sev_per_1000_turb_pireps": 41.862,
+      "strict_per_1000_pireps": 14.325
+    },
+    {
+      "cell": "34,-118",
+      "lat_center": 34.5,
+      "lon_center": -117.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 8196,
+      "turb_pireps": 2902,
+      "sev_extrm_count": 223,
+      "extrm_inclusive_count": 6,
+      "strict_no_lower_count": 148,
+      "sev_per_1000_pireps": 27.208,
+      "sev_per_1000_pireps_ci95": [
+        23.902,
+        30.958
+      ],
+      "sev_per_1000_turb_pireps": 76.844,
+      "strict_per_1000_pireps": 18.058
+    },
+    {
+      "cell": "35,-116",
+      "lat_center": 35.5,
+      "lon_center": -115.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 3129,
+      "turb_pireps": 2201,
+      "sev_extrm_count": 80,
+      "extrm_inclusive_count": 1,
+      "strict_no_lower_count": 44,
+      "sev_per_1000_pireps": 25.567,
+      "sev_per_1000_pireps_ci95": [
+        20.591,
+        31.707
+      ],
+      "sev_per_1000_turb_pireps": 36.347,
+      "strict_per_1000_pireps": 14.062
+    },
+    {
+      "cell": "40,-106",
+      "lat_center": 40.5,
+      "lon_center": -105.5,
+      "leading_artcc": "ZDV",
+      "total_pireps": 12160,
+      "turb_pireps": 9542,
+      "sev_extrm_count": 304,
+      "extrm_inclusive_count": 7,
+      "strict_no_lower_count": 180,
+      "sev_per_1000_pireps": 25.0,
+      "sev_per_1000_pireps_ci95": [
+        22.371,
+        27.929
+      ],
+      "sev_per_1000_turb_pireps": 31.859,
+      "strict_per_1000_pireps": 14.803
+    },
+    {
+      "cell": "38,-79",
+      "lat_center": 38.5,
+      "lon_center": -78.5,
+      "leading_artcc": "ZDC",
+      "total_pireps": 5061,
+      "turb_pireps": 2639,
+      "sev_extrm_count": 126,
+      "extrm_inclusive_count": 3,
+      "strict_no_lower_count": 70,
+      "sev_per_1000_pireps": 24.896,
+      "sev_per_1000_pireps_ci95": [
+        20.951,
+        29.563
+      ],
+      "sev_per_1000_turb_pireps": 47.745,
+      "strict_per_1000_pireps": 13.831
+    },
+    {
+      "cell": "39,-106",
+      "lat_center": 39.5,
+      "lon_center": -105.5,
+      "leading_artcc": "ZDV",
+      "total_pireps": 22598,
+      "turb_pireps": 18077,
+      "sev_extrm_count": 526,
+      "extrm_inclusive_count": 8,
+      "strict_no_lower_count": 293,
+      "sev_per_1000_pireps": 23.276,
+      "sev_per_1000_pireps_ci95": [
+        21.39,
+        25.325
+      ],
+      "sev_per_1000_turb_pireps": 29.098,
+      "strict_per_1000_pireps": 12.966
+    },
+    {
+      "cell": "34,-119",
+      "lat_center": 34.5,
+      "lon_center": -118.5,
+      "leading_artcc": "ZLA",
+      "total_pireps": 16260,
+      "turb_pireps": 5064,
+      "sev_extrm_count": 378,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 201,
+      "sev_per_1000_pireps": 23.247,
+      "sev_per_1000_pireps_ci95": [
+        21.041,
+        25.678
+      ],
+      "sev_per_1000_turb_pireps": 74.645,
+      "strict_per_1000_pireps": 12.362
+    },
+    {
+      "cell": "31,-107",
+      "lat_center": 31.5,
+      "lon_center": -106.5,
+      "leading_artcc": "ZAB",
+      "total_pireps": 2083,
+      "turb_pireps": 1621,
+      "sev_extrm_count": 47,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 24,
+      "sev_per_1000_pireps": 22.564,
+      "sev_per_1000_pireps_ci95": [
+        17.01,
+        29.874
+      ],
+      "sev_per_1000_turb_pireps": 28.994,
+      "strict_per_1000_pireps": 11.522
+    },
+    {
+      "cell": "34,-113",
+      "lat_center": 34.5,
+      "lon_center": -112.5,
+      "leading_artcc": "ZAB",
+      "total_pireps": 3081,
+      "turb_pireps": 1592,
+      "sev_extrm_count": 64,
+      "extrm_inclusive_count": 3,
+      "strict_no_lower_count": 31,
+      "sev_per_1000_pireps": 20.772,
+      "sev_per_1000_pireps_ci95": [
+        16.301,
+        26.437
+      ],
+      "sev_per_1000_turb_pireps": 40.201,
+      "strict_per_1000_pireps": 10.062
+    },
+    {
+      "cell": "39,-80",
+      "lat_center": 39.5,
+      "lon_center": -79.5,
+      "leading_artcc": "ZOB",
+      "total_pireps": 2382,
+      "turb_pireps": 1663,
+      "sev_extrm_count": 48,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 19,
+      "sev_per_1000_pireps": 20.151,
+      "sev_per_1000_pireps_ci95": [
+        15.233,
+        26.615
+      ],
+      "sev_per_1000_turb_pireps": 28.863,
+      "strict_per_1000_pireps": 7.976
+    },
+    {
+      "cell": "35,-83",
+      "lat_center": 35.5,
+      "lon_center": -82.5,
+      "leading_artcc": "ZTL",
+      "total_pireps": 8846,
+      "turb_pireps": 5506,
+      "sev_extrm_count": 172,
+      "extrm_inclusive_count": 3,
+      "strict_no_lower_count": 73,
+      "sev_per_1000_pireps": 19.444,
+      "sev_per_1000_pireps_ci95": [
+        16.768,
+        22.537
+      ],
+      "sev_per_1000_turb_pireps": 31.239,
+      "strict_per_1000_pireps": 8.252
+    },
+    {
+      "cell": "40,-112",
+      "lat_center": 40.5,
+      "lon_center": -111.5,
+      "leading_artcc": "ZLC",
+      "total_pireps": 4753,
+      "turb_pireps": 2214,
+      "sev_extrm_count": 89,
+      "extrm_inclusive_count": 2,
+      "strict_no_lower_count": 48,
+      "sev_per_1000_pireps": 18.725,
+      "sev_per_1000_pireps_ci95": [
+        15.242,
+        22.985
+      ],
+      "sev_per_1000_turb_pireps": 40.199,
+      "strict_per_1000_pireps": 10.099
+    },
+    {
+      "cell": "40,-113",
+      "lat_center": 40.5,
+      "lon_center": -112.5,
+      "leading_artcc": "ZLC",
+      "total_pireps": 2715,
+      "turb_pireps": 1885,
+      "sev_extrm_count": 50,
+      "extrm_inclusive_count": 0,
+      "strict_no_lower_count": 24,
+      "sev_per_1000_pireps": 18.416,
+      "sev_per_1000_pireps_ci95": [
+        13.997,
+        24.196
+      ],
+      "sev_per_1000_turb_pireps": 26.525,
+      "strict_per_1000_pireps": 8.84
+    }
+  ],
+  "normalization_caveat": "Normalizing SEV/EXTRM PIREPs by total PIREPs per cell or ARTCC adjusts for raw PIREP reporting volume (e.g., busy hubs vs mountain corridors), revealing per-report severity share. Because PIREPs remain voluntary, smooth-air reports are underreported relative to turbulence, and the numerator is deduplicated while the denominator counts raw reports, this hybrid metric measures severe-turbulence share of pilot reports rather than true hazard rate per flight-hour."
+}

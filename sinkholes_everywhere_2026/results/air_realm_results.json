@@ -1,0 +1,186 @@
+{
+  "source": "Iowa Environmental Mesonet (IEM) FAA PIREP Archive",
+  "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/gis/pireps.py",
+  "date_range": "2024-01-01T00:00Z to 2026-12-27T00:00Z",
+  "months_ok": 36,
+  "months_failed": 0,
+  "total_valid_pireps": 3666201,
+  "total_malformed_quarantined": 0,
+  "total_turb_field_mentions": 2056943,
+  "raw_sev_extrm_rows": 24650,
+  "quarantined_bad_coords": 5,
+  "quarantined_icing_in_tb": 16,
+  "quarantined_negated_sev_extrm": 5,
+  "dedup_global_sev_extrm": 23105,
+  "dedup_conus_box_sev_extrm": 19927,
+  "dedup_conus_box_extrm_inclusive": 776,
+  "dedup_conus_box_extrm_exclusive": 663,
+  "dedup_conus_box_both_sev_and_extrm": 113,
+  "dedup_conus_box_sev_without_extrm": 19151,
+  "conus_mod_sev_range_count": 8593,
+  "conus_no_lower_token_sensitivity_count": 9916,
+  "sliding_5min_0_1deg_matched_conus_count": 19693,
+  "conus_box_definition": "24.0 to 50.0 N, -126.0 to -66.0 E (inclusive bounding box)",
+  "median_altitude_ft": 13000,
+  "valid_altitude_count": 18359,
+  "altitude_bands": {
+    "0-9,999 ft": 6654,
+    "30,000-39,999 ft": 3283,
+    "20,000-29,999 ft": 2815,
+    "10,000-19,999 ft": 4790,
+    "40,000-60,000 ft": 817,
+    "Missing or invalid (>60,000 ft)": 1568
+  },
+  "years": {
+    "2024": 6838,
+    "2025": 6984,
+    "2026": 6105
+  },
+  "seasons": {
+    "Winter (DJF)": 6582,
+    "Spring (MAM)": 7033,
+    "Summer (JJA)": 3056,
+    "Fall (SON)": 3256
+  },
+  "top_artcc": [
+    [
+      "ZDV",
+      2347
+    ],
+    [
+      "ZLA",
+      1871
+    ],
+    [
+      "ZDC",
+      1352
+    ],
+    [
+      "ZTL",
+      1261
+    ],
+    [
+      "ZBW",
+      1173
+    ],
+    [
+      "ZFW",
+      1092
+    ],
+    [
+      "ZAB",
+      970
+    ],
+    [
+      "ZJX",
+      960
+    ],
+    [
+      "ZLC",
+      865
+    ],
+    [
+      "ZNY",
+      862
+    ]
+  ],
+  "top_1deg_conus_cells": [
+    {
+      "cell_bounds": "39N to 40N, -106E to -105E",
+      "lat_center": 39.5,
+      "lon_center": -105.5,
+      "leading_artcc": "ZDV",
+      "sev_extrm_count": 526,
+      "extrm_inclusive_count": 8
+    },
+    {
+      "cell_bounds": "39N to 40N, -105E to -104E",
+      "lat_center": 39.5,
+      "lon_center": -104.5,
+      "leading_artcc": "ZDV",
+      "sev_extrm_count": 382,
+      "extrm_inclusive_count": 7
+    },
+    {
+      "cell_bounds": "34N to 35N, -119E to -118E",
+      "lat_center": 34.5,
+      "lon_center": -118.5,
+      "leading_artcc": "ZLA",
+      "sev_extrm_count": 378,
+      "extrm_inclusive_count": 2
+    },
+    {
+      "cell_bounds": "33N to 34N, -117E to -116E",
+      "lat_center": 33.5,
+      "lon_center": -116.5,
+      "leading_artcc": "ZLA",
+      "sev_extrm_count": 336,
+      "extrm_inclusive_count": 5
+    },
+    {
+      "cell_bounds": "40N to 41N, -106E to -105E",
+      "lat_center": 40.5,
+      "lon_center": -105.5,
+      "leading_artcc": "ZDV",
+      "sev_extrm_count": 304,
+      "extrm_inclusive_count": 7
+    },
+    {
+      "cell_bounds": "34N to 35N, -118E to -117E",
+      "lat_center": 34.5,
+      "lon_center": -117.5,
+      "leading_artcc": "ZLA",
+      "sev_extrm_count": 223,
+      "extrm_inclusive_count": 6
+    },
+    {
+      "cell_bounds": "40N to 41N, -75E to -74E",
+      "lat_center": 40.5,
+      "lon_center": -74.5,
+      "leading_artcc": "ZNY",
+      "sev_extrm_count": 188,
+      "extrm_inclusive_count": 9
+    },
+    {
+      "cell_bounds": "35N to 36N, -83E to -82E",
+      "lat_center": 35.5,
+      "lon_center": -82.5,
+      "leading_artcc": "ZTL",
+      "sev_extrm_count": 172,
+      "extrm_inclusive_count": 3
+    },
+    {
+      "cell_bounds": "39N to 40N, -120E to -119E",
+      "lat_center": 39.5,
+      "lon_center": -119.5,
+      "leading_artcc": "ZOA",
+      "sev_extrm_count": 170,
+      "extrm_inclusive_count": 7
+    },
+    {
+      "cell_bounds": "38N to 39N, -105E to -104E",
+      "lat_center": 38.5,
+      "lon_center": -104.5,
+      "leading_artcc": "ZDV",
+      "sev_extrm_count": 169,
+      "extrm_inclusive_count": 3
+    },
+    {
+      "cell_bounds": "42N to 43N, -72E to -71E",
+      "lat_center": 42.5,
+      "lon_center": -71.5,
+      "leading_artcc": "ZBW",
+      "sev_extrm_count": 163,
+      "extrm_inclusive_count": 4
+    },
+    {
+      "cell_bounds": "38N to 39N, -78E to -77E",
+      "lat_center": 38.5,
+      "lon_center": -77.5,
+      "leading_artcc": "ZDC",
+      "sev_extrm_count": 157,
+      "extrm_inclusive_count": 3
+    }
+  ],
+  "reporting_bias_caveat": "FAA PIREPs are voluntary pilot reports, not uniform meteorological sensors. Spatial counts reflect report concentration (traffic density x atmospheric hazard x solicitation/avoidance/aircraft-response effects), not hazard rate per flight-hour or unique physical events."
+}

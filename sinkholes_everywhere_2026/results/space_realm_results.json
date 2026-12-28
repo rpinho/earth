@@ -1,0 +1,275 @@
+{
+  "barnard68": {
+    "catalog": "ESA Gaia DR3 (VizieR I/355/gaiadr3, 9 arcmin cone)",
+    "total_unique_sources_in_cone": 56656,
+    "sources_with_g_photometry": 56403,
+    "sources_without_g_excluded": 253,
+    "sources_with_g_in_plot_box_pm7arcmin": 41322,
+    "nominal_center_deg": [
+      260.6592,
+      -23.8261
+    ],
+    "refined_core_center_deg": [
+      260.66284,
+      -23.83443
+    ],
+    "refined_core_r1_0_stars": 4,
+    "refined_core_r1_0_density_per_sq_arcmin": 1.273,
+    "refined_core_r1_0_optical_drop_pct": 99.45,
+    "refined_core_r1_25_stars": 15,
+    "refined_core_r1_25_optical_drop_pct": 98.69,
+    "fixed_nominal_center_r1_0_stars": 9,
+    "fixed_nominal_center_r1_0_optical_drop_pct": 98.79,
+    "control_annulus_5_to_8_arcmin_stars": 28571,
+    "control_annulus_density_per_sq_arcmin": 233.191,
+    "binned_half_density_diameter_arcmin": 4.5,
+    "assumed_distance_diameter_ly_at_125pc": 0.534,
+    "assumed_distance_diameter_ly_at_144pc": 0.615,
+    "physical_interpretation_note": "Measures projected optical star-count contrast caused by dense molecular-cloud dust extinction blocking background Milky Way stars, not an absence of matter.",
+    "radial_profile": [
+      {
+        "r_in_arcmin": 0.0,
+        "r_out_arcmin": 0.5,
+        "r_mid_arcmin": 0.25,
+        "stars": 0,
+        "density_per_sq_arcmin": 0.0
+      },
+      {
+        "r_in_arcmin": 0.5,
+        "r_out_arcmin": 1.0,
+        "r_mid_arcmin": 0.75,
+        "stars": 4,
+        "density_per_sq_arcmin": 1.698
+      },
+      {
+        "r_in_arcmin": 1.0,
+        "r_out_arcmin": 1.5,
+        "r_mid_arcmin": 1.25,
+        "stars": 93,
+        "density_per_sq_arcmin": 23.682
+      },
+      {
+        "r_in_arcmin": 1.5,
+        "r_out_arcmin": 2.0,
+        "r_mid_arcmin": 1.75,
+        "stars": 482,
+        "density_per_sq_arcmin": 87.672
+      },
+      {
+        "r_in_arcmin": 2.0,
+        "r_out_arcmin": 2.5,
+        "r_mid_arcmin": 2.25,
+        "stars": 1039,
+        "density_per_sq_arcmin": 146.988
+      },
+      {
+        "r_in_arcmin": 2.5,
+        "r_out_arcmin": 3.0,
+        "r_mid_arcmin": 2.75,
+        "stars": 1783,
+        "density_per_sq_arcmin": 206.381
+      },
+      {
+        "r_in_arcmin": 3.0,
+        "r_out_arcmin": 3.5,
+        "r_mid_arcmin": 3.25,
+        "stars": 2223,
+        "density_per_sq_arcmin": 217.724
+      },
+      {
+        "r_in_arcmin": 3.5,
+        "r_out_arcmin": 4.0,
+        "r_mid_arcmin": 3.75,
+        "stars": 2704,
+        "density_per_sq_arcmin": 229.523
+      },
+      {
+        "r_in_arcmin": 4.0,
+        "r_out_arcmin": 4.5,
+        "r_mid_arcmin": 4.25,
+        "stars": 3141,
+        "density_per_sq_arcmin": 235.25
+      },
+      {
+        "r_in_arcmin": 4.5,
+        "r_out_arcmin": 5.0,
+        "r_mid_arcmin": 4.75,
+        "stars": 3538,
+        "density_per_sq_arcmin": 237.091
+      },
+      {
+        "r_in_arcmin": 5.0,
+        "r_out_arcmin": 5.5,
+        "r_mid_arcmin": 5.25,
+        "stars": 3848,
+        "density_per_sq_arcmin": 233.306
+      },
+      {
+        "r_in_arcmin": 5.5,
+        "r_out_arcmin": 6.0,
+        "r_mid_arcmin": 5.75,
+        "stars": 4226,
+        "density_per_sq_arcmin": 233.944
+      },
+      {
+        "r_in_arcmin": 6.0,
+        "r_out_arcmin": 6.5,
+        "r_mid_arcmin": 6.25,
+        "stars": 4606,
+        "density_per_sq_arcmin": 234.582
+      },
+      {
+        "r_in_arcmin": 6.5,
+        "r_out_arcmin": 7.0,
+        "r_mid_arcmin": 6.75,
+        "stars": 5096,
+        "density_per_sq_arcmin": 240.312
+      },
+      {
+        "r_in_arcmin": 7.0,
+        "r_out_arcmin": 7.5,
+        "r_mid_arcmin": 7.25,
+        "stars": 5258,
+        "density_per_sq_arcmin": 230.852
+      },
+      {
+        "r_in_arcmin": 7.5,
+        "r_out_arcmin": 8.0,
+        "r_mid_arcmin": 7.75,
+        "stars": 5537,
+        "density_per_sq_arcmin": 227.417
+      }
+    ]
+  },
+  "sdss_dr7_voidfinder_douglass2023": {
+    "catalog": "Douglass et al. (2023, ApJS 265, 7) SDSS DR7 VAST VoidFinder (VizieR J/ApJS/265/7 table1, Planck2018)",
+    "native_length_unit": "h^-1 Mpc (comoving)",
+    "display_cosmology": "Planck 2018 (h = 0.6736; 1 h^-1 Mpc = 4.8420 Mly)",
+    "total_voids": 1163,
+    "interior_voids_edge0": 805,
+    "min_interior_reff_hmpc": 12.04,
+    "min_interior_diameter_mly_p18": 116.6,
+    "median_interior_reff_hmpc": 15.51,
+    "median_interior_diameter_mly_p18": 150.2,
+    "max_interior_reff_hmpc": 28.69,
+    "max_interior_diameter_mly_p18": 277.9,
+    "pct_interior_diameter_ge_100mly": 100.0,
+    "top5_largest_interior": [
+      {
+        "void_id": 4,
+        "edge": 0,
+        "ra": 154.17864995236,
+        "dec": 22.14259611102,
+        "rad_hmpc": 21.1448,
+        "reff_hmpc": 28.6943,
+        "diameter_mly_p18": 277.9
+      },
+      {
+        "void_id": 5,
+        "edge": 0,
+        "ra": 140.49608135952,
+        "dec": 21.69555919529,
+        "rad_hmpc": 20.9915,
+        "reff_hmpc": 28.4901,
+        "diameter_mly_p18": 275.9
+      },
+      {
+        "void_id": 7,
+        "edge": 0,
+        "ra": 151.11786164722,
+        "dec": 32.06543452762,
+        "rad_hmpc": 19.5907,
+        "reff_hmpc": 26.0897,
+        "diameter_mly_p18": 252.7
+      },
+      {
+        "void_id": 11,
+        "edge": 0,
+        "ra": 211.72654715639,
+        "dec": 31.51426082927,
+        "rad_hmpc": 19.4229,
+        "reff_hmpc": 26.0702,
+        "diameter_mly_p18": 252.5
+      },
+      {
+        "void_id": 13,
+        "edge": 0,
+        "ra": 218.03677132917,
+        "dec": 41.4665290948,
+        "rad_hmpc": 19.3305,
+        "reff_hmpc": 25.9219,
+        "diameter_mly_p18": 251.0
+      }
+    ]
+  },
+  "boss_dr12_zobov_mao2017": {
+    "catalog": "Mao et al. (2017, ApJ 835, 161) BOSS DR12 ZOBOV Cosmic Voids (VizieR J/ApJ/835/161)",
+    "native_length_unit": "h^-1 Mpc (verified from VizieR #Column metadata: Mpc/h)",
+    "total_voids": 1228,
+    "voids_with_delmin_le_minus_0_80": 746,
+    "pct_voids_delmin_le_minus_0_80": 60.7,
+    "median_reff_hmpc": 54.06,
+    "median_diameter_mly_at_h0_6736": 523.5,
+    "median_diameter_mly_at_h0_70": 503.8,
+    "median_delmin": -0.818,
+    "min_delmin": -0.953,
+    "boundary_diagnostic_reff_le_dbound_count": 1106,
+    "boundary_diagnostic_reff_gt_dbound_count": 122,
+    "boundary_diagnostic_median_reff_hmpc": 52.49,
+    "boundary_diagnostic_max_reff_hmpc": 153.08,
+    "boundary_diagnostic_max_diameter_mly_at_h0_6736": 1482.4,
+    "tail_caveat": "122 of 1,228 ZOBOV watershed voids have formal spherical Reff > Dbound (including extreme tail entry LOWZ North ID 13788 with Reff=452.73 h^-1 Mpc, Dbound=7.26 h^-1 Mpc, NGal=109,066). Because watershed zone trees are absent from the TSV, extreme-tail equivalent diameters must not be interpreted as single physically empty spheres; delta_min is local minimum tracer density contrast, not empty volume fraction.",
+    "top5_deepest_delmin": [
+      {
+        "sample": "CMASS South",
+        "id": 6142,
+        "z": 0.471,
+        "reff_hmpc": 90.625,
+        "diameter_mly_at_h0_6736": 877.6,
+        "delmin": -0.953,
+        "min_density_deficit_pct": 95.3,
+        "reff_le_dbound": true
+      },
+      {
+        "sample": "LOWZ South",
+        "id": 5589,
+        "z": 0.351,
+        "reff_hmpc": 170.261,
+        "diameter_mly_at_h0_6736": 1648.8,
+        "delmin": -0.94,
+        "min_density_deficit_pct": 94.0,
+        "reff_le_dbound": false
+      },
+      {
+        "sample": "LOWZ South",
+        "id": 4653,
+        "z": 0.342,
+        "reff_hmpc": 246.915,
+        "diameter_mly_at_h0_6736": 2391.1,
+        "delmin": -0.934,
+        "min_density_deficit_pct": 93.4,
+        "reff_le_dbound": false
+      },
+      {
+        "sample": "CMASS North",
+        "id": 21507,
+        "z": 0.54,
+        "reff_hmpc": 104.931,
+        "diameter_mly_at_h0_6736": 1016.1,
+        "delmin": -0.93,
+        "min_density_deficit_pct": 93.0,
+        "reff_le_dbound": true
+      },
+      {
+        "sample": "CMASS South",
+        "id": 5079,
+        "z": 0.494,
+        "reff_hmpc": 93.826,
+        "diameter_mly_at_h0_6736": 908.6,
+        "delmin": -0.929,
+        "min_density_deficit_pct": 92.9,
+        "reff_le_dbound": true
+      }
+    ]
+  }
+}

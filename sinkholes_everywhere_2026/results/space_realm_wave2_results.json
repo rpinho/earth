@@ -1,0 +1,814 @@
+{
+  "dark_nebulae_gaia_dr3": [
+    {
+      "id": "barnard68",
+      "name": "Barnard 68 (Ophiuchus Bok globule)",
+      "catalog": "ESA Gaia DR3 (VizieR I/355/gaiadr3, 9.0 arcmin cone)",
+      "total_unique_sources_in_cone": 56656,
+      "sources_with_g_photometry": 56403,
+      "sources_without_g_excluded": 253,
+      "nominal_center_deg": [
+        260.6592,
+        -23.8261
+      ],
+      "refined_core_center_deg": [
+        260.66284,
+        -23.83443
+      ],
+      "refined_core_r1_0_stars": 4,
+      "refined_core_r1_0_density_per_sq_arcmin": 1.273,
+      "refined_core_r1_0_optical_drop_pct": 99.45,
+      "refined_core_r1_25_stars": 15,
+      "refined_core_r1_25_optical_drop_pct": 98.69,
+      "fixed_nominal_center_r1_0_stars": 9,
+      "fixed_nominal_center_r1_0_optical_drop_pct": 98.79,
+      "control_annulus_arcmin": [
+        5.0,
+        8.0
+      ],
+      "control_annulus_stars": 28571,
+      "control_annulus_density_per_sq_arcmin": 233.191,
+      "binned_half_density_diameter_arcmin": 4.5,
+      "assumed_distance_pc_range": [
+        125.0,
+        144.0
+      ],
+      "assumed_distance_diameter_ly_range": [
+        0.534,
+        0.615
+      ],
+      "distance_ref": "Alves et al. 2001 (125 pc); Zucker et al. 2020 (144 pc)",
+      "radial_profile": [
+        {
+          "r_in_arcmin": 0.0,
+          "r_out_arcmin": 0.5,
+          "r_mid_arcmin": 0.25,
+          "stars": 0,
+          "density_per_sq_arcmin": 0.0
+        },
+        {
+          "r_in_arcmin": 0.5,
+          "r_out_arcmin": 1.0,
+          "r_mid_arcmin": 0.75,
+          "stars": 4,
+          "density_per_sq_arcmin": 1.698
+        },
+        {
+          "r_in_arcmin": 1.0,
+          "r_out_arcmin": 1.5,
+          "r_mid_arcmin": 1.25,
+          "stars": 93,
+          "density_per_sq_arcmin": 23.682
+        },
+        {
+          "r_in_arcmin": 1.5,
+          "r_out_arcmin": 2.0,
+          "r_mid_arcmin": 1.75,
+          "stars": 482,
+          "density_per_sq_arcmin": 87.672
+        },
+        {
+          "r_in_arcmin": 2.0,
+          "r_out_arcmin": 2.5,
+          "r_mid_arcmin": 2.25,
+          "stars": 1039,
+          "density_per_sq_arcmin": 146.988
+        },
+        {
+          "r_in_arcmin": 2.5,
+          "r_out_arcmin": 3.0,
+          "r_mid_arcmin": 2.75,
+          "stars": 1783,
+          "density_per_sq_arcmin": 206.381
+        },
+        {
+          "r_in_arcmin": 3.0,
+          "r_out_arcmin": 3.5,
+          "r_mid_arcmin": 3.25,
+          "stars": 2223,
+          "density_per_sq_arcmin": 217.724
+        },
+        {
+          "r_in_arcmin": 3.5,
+          "r_out_arcmin": 4.0,
+          "r_mid_arcmin": 3.75,
+          "stars": 2704,
+          "density_per_sq_arcmin": 229.523
+        },
+        {
+          "r_in_arcmin": 4.0,
+          "r_out_arcmin": 4.5,
+          "r_mid_arcmin": 4.25,
+          "stars": 3141,
+          "density_per_sq_arcmin": 235.25
+        },
+        {
+          "r_in_arcmin": 4.5,
+          "r_out_arcmin": 5.0,
+          "r_mid_arcmin": 4.75,
+          "stars": 3538,
+          "density_per_sq_arcmin": 237.091
+        },
+        {
+          "r_in_arcmin": 5.0,
+          "r_out_arcmin": 5.5,
+          "r_mid_arcmin": 5.25,
+          "stars": 3848,
+          "density_per_sq_arcmin": 233.306
+        },
+        {
+          "r_in_arcmin": 5.5,
+          "r_out_arcmin": 6.0,
+          "r_mid_arcmin": 5.75,
+          "stars": 4226,
+          "density_per_sq_arcmin": 233.944
+        },
+        {
+          "r_in_arcmin": 6.0,
+          "r_out_arcmin": 6.5,
+          "r_mid_arcmin": 6.25,
+          "stars": 4606,
+          "density_per_sq_arcmin": 234.582
+        },
+        {
+          "r_in_arcmin": 6.5,
+          "r_out_arcmin": 7.0,
+          "r_mid_arcmin": 6.75,
+          "stars": 5096,
+          "density_per_sq_arcmin": 240.312
+        },
+        {
+          "r_in_arcmin": 7.0,
+          "r_out_arcmin": 7.5,
+          "r_mid_arcmin": 7.25,
+          "stars": 5258,
+          "density_per_sq_arcmin": 230.852
+        },
+        {
+          "r_in_arcmin": 7.5,
+          "r_out_arcmin": 8.0,
+          "r_mid_arcmin": 7.75,
+          "stars": 5537,
+          "density_per_sq_arcmin": 227.417
+        }
+      ]
+    },
+    {
+      "id": "barnard72",
+      "name": "Barnard 72 (Snake Nebula, Ophiuchus)",
+      "catalog": "ESA Gaia DR3 (VizieR I/355/gaiadr3, 14.0 arcmin cone)",
+      "total_unique_sources_in_cone": 112842,
+      "sources_with_g_photometry": 112369,
+      "sources_without_g_excluded": 473,
+      "nominal_center_deg": [
+        260.8833,
+        -23.6333
+      ],
+      "refined_core_center_deg": [
+        260.89967,
+        -23.6783
+      ],
+      "refined_core_r1_0_stars": 38,
+      "refined_core_r1_0_density_per_sq_arcmin": 12.096,
+      "refined_core_r1_0_optical_drop_pct": 93.23,
+      "refined_core_r1_25_stars": 63,
+      "refined_core_r1_25_optical_drop_pct": 92.81,
+      "fixed_nominal_center_r1_0_stars": 395,
+      "fixed_nominal_center_r1_0_optical_drop_pct": 21.35,
+      "control_annulus_arcmin": [
+        6.0,
+        9.0
+      ],
+      "control_annulus_stars": 25240,
+      "control_annulus_density_per_sq_arcmin": 178.536,
+      "binned_half_density_diameter_arcmin": 5.5,
+      "assumed_distance_pc_range": [
+        125.0,
+        144.0
+      ],
+      "assumed_distance_diameter_ly_range": [
+        0.652,
+        0.751
+      ],
+      "distance_ref": "Pipe Nebula complex: Alves & Franco 2007 (~130 pc); Zucker et al. 2020 (~144 pc)",
+      "radial_profile": [
+        {
+          "r_in_arcmin": 0.0,
+          "r_out_arcmin": 0.5,
+          "r_mid_arcmin": 0.25,
+          "stars": 9,
+          "density_per_sq_arcmin": 11.459
+        },
+        {
+          "r_in_arcmin": 0.5,
+          "r_out_arcmin": 1.0,
+          "r_mid_arcmin": 0.75,
+          "stars": 29,
+          "density_per_sq_arcmin": 12.308
+        },
+        {
+          "r_in_arcmin": 1.0,
+          "r_out_arcmin": 1.5,
+          "r_mid_arcmin": 1.25,
+          "stars": 87,
+          "density_per_sq_arcmin": 22.154
+        },
+        {
+          "r_in_arcmin": 1.5,
+          "r_out_arcmin": 2.0,
+          "r_mid_arcmin": 1.75,
+          "stars": 211,
+          "density_per_sq_arcmin": 38.379
+        },
+        {
+          "r_in_arcmin": 2.0,
+          "r_out_arcmin": 2.5,
+          "r_mid_arcmin": 2.25,
+          "stars": 562,
+          "density_per_sq_arcmin": 79.507
+        },
+        {
+          "r_in_arcmin": 2.5,
+          "r_out_arcmin": 3.0,
+          "r_mid_arcmin": 2.75,
+          "stars": 1040,
+          "density_per_sq_arcmin": 120.379
+        },
+        {
+          "r_in_arcmin": 3.0,
+          "r_out_arcmin": 3.5,
+          "r_mid_arcmin": 3.25,
+          "stars": 1392,
+          "density_per_sq_arcmin": 136.335
+        },
+        {
+          "r_in_arcmin": 3.5,
+          "r_out_arcmin": 4.0,
+          "r_mid_arcmin": 3.75,
+          "stars": 1761,
+          "density_per_sq_arcmin": 149.478
+        },
+        {
+          "r_in_arcmin": 4.0,
+          "r_out_arcmin": 4.5,
+          "r_mid_arcmin": 4.25,
+          "stars": 2030,
+          "density_per_sq_arcmin": 152.04
+        },
+        {
+          "r_in_arcmin": 4.5,
+          "r_out_arcmin": 5.0,
+          "r_mid_arcmin": 4.75,
+          "stars": 2452,
+          "density_per_sq_arcmin": 164.315
+        },
+        {
+          "r_in_arcmin": 5.0,
+          "r_out_arcmin": 5.5,
+          "r_mid_arcmin": 5.25,
+          "stars": 2665,
+          "density_per_sq_arcmin": 161.58
+        },
+        {
+          "r_in_arcmin": 5.5,
+          "r_out_arcmin": 6.0,
+          "r_mid_arcmin": 5.75,
+          "stars": 2948,
+          "density_per_sq_arcmin": 163.196
+        },
+        {
+          "r_in_arcmin": 6.0,
+          "r_out_arcmin": 6.5,
+          "r_mid_arcmin": 6.25,
+          "stars": 3272,
+          "density_per_sq_arcmin": 166.642
+        },
+        {
+          "r_in_arcmin": 6.5,
+          "r_out_arcmin": 7.0,
+          "r_mid_arcmin": 6.75,
+          "stars": 3554,
+          "density_per_sq_arcmin": 167.596
+        },
+        {
+          "r_in_arcmin": 7.0,
+          "r_out_arcmin": 7.5,
+          "r_mid_arcmin": 7.25,
+          "stars": 3988,
+          "density_per_sq_arcmin": 175.092
+        },
+        {
+          "r_in_arcmin": 7.5,
+          "r_out_arcmin": 8.0,
+          "r_mid_arcmin": 7.75,
+          "stars": 4406,
+          "density_per_sq_arcmin": 180.964
+        },
+        {
+          "r_in_arcmin": 8.0,
+          "r_out_arcmin": 8.5,
+          "r_mid_arcmin": 8.25,
+          "stars": 4868,
+          "density_per_sq_arcmin": 187.822
+        },
+        {
+          "r_in_arcmin": 8.5,
+          "r_out_arcmin": 9.0,
+          "r_mid_arcmin": 8.75,
+          "stars": 5152,
+          "density_per_sq_arcmin": 187.421
+        }
+      ]
+    },
+    {
+      "id": "barnard335",
+      "name": "Barnard 335 (Aquila isolated Bok globule)",
+      "catalog": "ESA Gaia DR3 (VizieR I/355/gaiadr3, 9.0 arcmin cone)",
+      "total_unique_sources_in_cone": 16636,
+      "sources_with_g_photometry": 16618,
+      "sources_without_g_excluded": 18,
+      "nominal_center_deg": [
+        294.2533,
+        7.5694
+      ],
+      "refined_core_center_deg": [
+        294.24994,
+        7.5744
+      ],
+      "refined_core_r1_0_stars": 5,
+      "refined_core_r1_0_density_per_sq_arcmin": 1.592,
+      "refined_core_r1_0_optical_drop_pct": 97.72,
+      "refined_core_r1_25_stars": 11,
+      "refined_core_r1_25_optical_drop_pct": 96.79,
+      "fixed_nominal_center_r1_0_stars": 4,
+      "fixed_nominal_center_r1_0_optical_drop_pct": 98.18,
+      "control_annulus_arcmin": [
+        5.0,
+        8.0
+      ],
+      "control_annulus_stars": 8557,
+      "control_annulus_density_per_sq_arcmin": 69.84,
+      "binned_half_density_diameter_arcmin": 4.5,
+      "assumed_distance_pc_range": [
+        100.0,
+        165.0
+      ],
+      "assumed_distance_diameter_ly_range": [
+        0.427,
+        0.704
+      ],
+      "distance_ref": "Olofsson & Olofsson 2009 (~100 pc); Watson 2020 (164.5 pc)",
+      "radial_profile": [
+        {
+          "r_in_arcmin": 0.0,
+          "r_out_arcmin": 0.5,
+          "r_mid_arcmin": 0.25,
+          "stars": 0,
+          "density_per_sq_arcmin": 0.0
+        },
+        {
+          "r_in_arcmin": 0.5,
+          "r_out_arcmin": 1.0,
+          "r_mid_arcmin": 0.75,
+          "stars": 5,
+          "density_per_sq_arcmin": 2.122
+        },
+        {
+          "r_in_arcmin": 1.0,
+          "r_out_arcmin": 1.5,
+          "r_mid_arcmin": 1.25,
+          "stars": 40,
+          "density_per_sq_arcmin": 10.186
+        },
+        {
+          "r_in_arcmin": 1.5,
+          "r_out_arcmin": 2.0,
+          "r_mid_arcmin": 1.75,
+          "stars": 143,
+          "density_per_sq_arcmin": 26.01
+        },
+        {
+          "r_in_arcmin": 2.0,
+          "r_out_arcmin": 2.5,
+          "r_mid_arcmin": 2.25,
+          "stars": 301,
+          "density_per_sq_arcmin": 42.583
+        },
+        {
+          "r_in_arcmin": 2.5,
+          "r_out_arcmin": 3.0,
+          "r_mid_arcmin": 2.75,
+          "stars": 480,
+          "density_per_sq_arcmin": 55.56
+        },
+        {
+          "r_in_arcmin": 3.0,
+          "r_out_arcmin": 3.5,
+          "r_mid_arcmin": 3.25,
+          "stars": 593,
+          "density_per_sq_arcmin": 58.079
+        },
+        {
+          "r_in_arcmin": 3.5,
+          "r_out_arcmin": 4.0,
+          "r_mid_arcmin": 3.75,
+          "stars": 722,
+          "density_per_sq_arcmin": 61.285
+        },
+        {
+          "r_in_arcmin": 4.0,
+          "r_out_arcmin": 4.5,
+          "r_mid_arcmin": 4.25,
+          "stars": 900,
+          "density_per_sq_arcmin": 67.407
+        },
+        {
+          "r_in_arcmin": 4.5,
+          "r_out_arcmin": 5.0,
+          "r_mid_arcmin": 4.75,
+          "stars": 1004,
+          "density_per_sq_arcmin": 67.281
+        },
+        {
+          "r_in_arcmin": 5.0,
+          "r_out_arcmin": 5.5,
+          "r_mid_arcmin": 5.25,
+          "stars": 1072,
+          "density_per_sq_arcmin": 64.996
+        },
+        {
+          "r_in_arcmin": 5.5,
+          "r_out_arcmin": 6.0,
+          "r_mid_arcmin": 5.75,
+          "stars": 1320,
+          "density_per_sq_arcmin": 73.073
+        },
+        {
+          "r_in_arcmin": 6.0,
+          "r_out_arcmin": 6.5,
+          "r_mid_arcmin": 6.25,
+          "stars": 1395,
+          "density_per_sq_arcmin": 71.047
+        },
+        {
+          "r_in_arcmin": 6.5,
+          "r_out_arcmin": 7.0,
+          "r_mid_arcmin": 6.75,
+          "stars": 1492,
+          "density_per_sq_arcmin": 70.358
+        },
+        {
+          "r_in_arcmin": 7.0,
+          "r_out_arcmin": 7.5,
+          "r_mid_arcmin": 7.25,
+          "stars": 1595,
+          "density_per_sq_arcmin": 70.028
+        },
+        {
+          "r_in_arcmin": 7.5,
+          "r_out_arcmin": 8.0,
+          "r_mid_arcmin": 7.75,
+          "stars": 1683,
+          "density_per_sq_arcmin": 69.125
+        }
+      ]
+    },
+    {
+      "id": "coalsack_g2",
+      "name": "Coalsack Globule 2 (Tapia's Globule 2, Crux)",
+      "catalog": "ESA Gaia DR3 (VizieR I/355/gaiadr3, 16.0 arcmin cone)",
+      "total_unique_sources_in_cone": 45095,
+      "sources_with_g_photometry": 44707,
+      "sources_without_g_excluded": 388,
+      "nominal_center_deg": [
+        187.9083,
+        -63.7333
+      ],
+      "refined_core_center_deg": [
+        187.87441,
+        -63.74997
+      ],
+      "refined_core_r1_0_stars": 2,
+      "refined_core_r1_0_density_per_sq_arcmin": 0.637,
+      "refined_core_r1_0_optical_drop_pct": 98.61,
+      "refined_core_r1_25_stars": 2,
+      "refined_core_r1_25_optical_drop_pct": 99.11,
+      "fixed_nominal_center_r1_0_stars": 3,
+      "fixed_nominal_center_r1_0_optical_drop_pct": 97.82,
+      "control_annulus_arcmin": [
+        7.0,
+        11.0
+      ],
+      "control_annulus_stars": 10386,
+      "control_annulus_density_per_sq_arcmin": 45.916,
+      "binned_half_density_diameter_arcmin": 8.5,
+      "assumed_distance_pc_range": [
+        150.0,
+        188.0
+      ],
+      "assumed_distance_diameter_ly_range": [
+        1.21,
+        1.516
+      ],
+      "distance_ref": "Franco 1989 (~150-180 pc); Zucker et al. 2020 (188 pc)",
+      "radial_profile": [
+        {
+          "r_in_arcmin": 0.0,
+          "r_out_arcmin": 0.5,
+          "r_mid_arcmin": 0.25,
+          "stars": 0,
+          "density_per_sq_arcmin": 0.0
+        },
+        {
+          "r_in_arcmin": 0.5,
+          "r_out_arcmin": 1.0,
+          "r_mid_arcmin": 0.75,
+          "stars": 2,
+          "density_per_sq_arcmin": 0.849
+        },
+        {
+          "r_in_arcmin": 1.0,
+          "r_out_arcmin": 1.5,
+          "r_mid_arcmin": 1.25,
+          "stars": 8,
+          "density_per_sq_arcmin": 2.037
+        },
+        {
+          "r_in_arcmin": 1.5,
+          "r_out_arcmin": 2.0,
+          "r_mid_arcmin": 1.75,
+          "stars": 23,
+          "density_per_sq_arcmin": 4.184
+        },
+        {
+          "r_in_arcmin": 2.0,
+          "r_out_arcmin": 2.5,
+          "r_mid_arcmin": 2.25,
+          "stars": 37,
+          "density_per_sq_arcmin": 5.234
+        },
+        {
+          "r_in_arcmin": 2.5,
+          "r_out_arcmin": 3.0,
+          "r_mid_arcmin": 2.75,
+          "stars": 69,
+          "density_per_sq_arcmin": 7.987
+        },
+        {
+          "r_in_arcmin": 3.0,
+          "r_out_arcmin": 3.5,
+          "r_mid_arcmin": 3.25,
+          "stars": 123,
+          "density_per_sq_arcmin": 12.047
+        },
+        {
+          "r_in_arcmin": 3.5,
+          "r_out_arcmin": 4.0,
+          "r_mid_arcmin": 3.75,
+          "stars": 212,
+          "density_per_sq_arcmin": 17.995
+        },
+        {
+          "r_in_arcmin": 4.0,
+          "r_out_arcmin": 4.5,
+          "r_mid_arcmin": 4.25,
+          "stars": 335,
+          "density_per_sq_arcmin": 25.09
+        },
+        {
+          "r_in_arcmin": 4.5,
+          "r_out_arcmin": 5.0,
+          "r_mid_arcmin": 4.75,
+          "stars": 427,
+          "density_per_sq_arcmin": 28.614
+        },
+        {
+          "r_in_arcmin": 5.0,
+          "r_out_arcmin": 5.5,
+          "r_mid_arcmin": 5.25,
+          "stars": 526,
+          "density_per_sq_arcmin": 31.892
+        },
+        {
+          "r_in_arcmin": 5.5,
+          "r_out_arcmin": 6.0,
+          "r_mid_arcmin": 5.75,
+          "stars": 670,
+          "density_per_sq_arcmin": 37.09
+        },
+        {
+          "r_in_arcmin": 6.0,
+          "r_out_arcmin": 6.5,
+          "r_mid_arcmin": 6.25,
+          "stars": 743,
+          "density_per_sq_arcmin": 37.841
+        },
+        {
+          "r_in_arcmin": 6.5,
+          "r_out_arcmin": 7.0,
+          "r_mid_arcmin": 6.75,
+          "stars": 706,
+          "density_per_sq_arcmin": 33.293
+        },
+        {
+          "r_in_arcmin": 7.0,
+          "r_out_arcmin": 7.5,
+          "r_mid_arcmin": 7.25,
+          "stars": 833,
+          "density_per_sq_arcmin": 36.573
+        },
+        {
+          "r_in_arcmin": 7.5,
+          "r_out_arcmin": 8.0,
+          "r_mid_arcmin": 7.75,
+          "stars": 904,
+          "density_per_sq_arcmin": 37.129
+        },
+        {
+          "r_in_arcmin": 8.0,
+          "r_out_arcmin": 8.5,
+          "r_mid_arcmin": 8.25,
+          "stars": 1029,
+          "density_per_sq_arcmin": 39.702
+        },
+        {
+          "r_in_arcmin": 8.5,
+          "r_out_arcmin": 9.0,
+          "r_mid_arcmin": 8.75,
+          "stars": 1179,
+          "density_per_sq_arcmin": 42.89
+        },
+        {
+          "r_in_arcmin": 9.0,
+          "r_out_arcmin": 9.5,
+          "r_mid_arcmin": 9.25,
+          "stars": 1343,
+          "density_per_sq_arcmin": 46.215
+        },
+        {
+          "r_in_arcmin": 9.5,
+          "r_out_arcmin": 10.0,
+          "r_mid_arcmin": 9.75,
+          "stars": 1464,
+          "density_per_sq_arcmin": 47.795
+        },
+        {
+          "r_in_arcmin": 10.0,
+          "r_out_arcmin": 10.5,
+          "r_mid_arcmin": 10.25,
+          "stars": 1729,
+          "density_per_sq_arcmin": 53.693
+        },
+        {
+          "r_in_arcmin": 10.5,
+          "r_out_arcmin": 11.0,
+          "r_mid_arcmin": 10.75,
+          "stars": 1905,
+          "density_per_sq_arcmin": 56.407
+        }
+      ]
+    }
+  ],
+  "sdss_dr7_voidfinder_douglass2023": {
+    "catalog": "Douglass et al. (2023, ApJS 265, 7) SDSS DR7 VAST VoidFinder (Planck2018)",
+    "total_voids": 1163,
+    "interior_voids_edge0": 805,
+    "interior_diameter_mly_p18_stats": {
+      "min": 116.6,
+      "p25": 136.2,
+      "median": 150.2,
+      "p75": 170.4,
+      "p90": 195.0,
+      "max": 277.9
+    },
+    "top5_largest_interior": [
+      {
+        "void_id": 4,
+        "edge": 0,
+        "ra": 154.17864995236,
+        "dec": 22.14259611102,
+        "rad_hmpc": 21.1448,
+        "reff_hmpc": 28.6943,
+        "diameter_mly_p18": 277.9
+      },
+      {
+        "void_id": 5,
+        "edge": 0,
+        "ra": 140.49608135952,
+        "dec": 21.69555919529,
+        "rad_hmpc": 20.9915,
+        "reff_hmpc": 28.4901,
+        "diameter_mly_p18": 275.9
+      },
+      {
+        "void_id": 7,
+        "edge": 0,
+        "ra": 151.11786164722,
+        "dec": 32.06543452762,
+        "rad_hmpc": 19.5907,
+        "reff_hmpc": 26.0897,
+        "diameter_mly_p18": 252.7
+      },
+      {
+        "void_id": 11,
+        "edge": 0,
+        "ra": 211.72654715639,
+        "dec": 31.51426082927,
+        "rad_hmpc": 19.4229,
+        "reff_hmpc": 26.0702,
+        "diameter_mly_p18": 252.5
+      },
+      {
+        "void_id": 13,
+        "edge": 0,
+        "ra": 218.03677132917,
+        "dec": 41.4665290948,
+        "rad_hmpc": 19.3305,
+        "reff_hmpc": 25.9219,
+        "diameter_mly_p18": 251.0
+      }
+    ]
+  },
+  "boss_dr12_zobov_mao2017": {
+    "catalog": "Mao et al. (2017, ApJ 835, 161) BOSS DR12 ZOBOV (native h^-1 Mpc)",
+    "total_voids": 1228,
+    "clean_interior_reff_le_dbound_count": 1106,
+    "boundary_tail_reff_gt_dbound_count": 122,
+    "all_voids_median_diameter_mly_p18": 523.5,
+    "all_voids_pct_delmin_le_minus_0_80": 60.7,
+    "clean_interior_median_diameter_mly_p18": 508.3,
+    "clean_interior_max_diameter_mly_p18": 1482.4,
+    "clean_interior_pct_delmin_le_minus_0_80": 57.5,
+    "clean_interior_pct_delmin_le_minus_0_90": 2.7,
+    "clean_interior_deepest_delmin": -0.953,
+    "top5_deepest_clean_interior": [
+      {
+        "sample": "CMASS South",
+        "id": 6142,
+        "z": 0.471,
+        "reff_hmpc": 90.625,
+        "dbound_hmpc": 98.172,
+        "diameter_mly_p18": 877.6,
+        "delmin": -0.953,
+        "min_density_deficit_pct": 95.3
+      },
+      {
+        "sample": "CMASS North",
+        "id": 21507,
+        "z": 0.54,
+        "reff_hmpc": 104.931,
+        "dbound_hmpc": 142.341,
+        "diameter_mly_p18": 1016.1,
+        "delmin": -0.93,
+        "min_density_deficit_pct": 93.0
+      },
+      {
+        "sample": "CMASS South",
+        "id": 5079,
+        "z": 0.494,
+        "reff_hmpc": 93.826,
+        "dbound_hmpc": 150.22,
+        "diameter_mly_p18": 908.6,
+        "delmin": -0.929,
+        "min_density_deficit_pct": 92.9
+      },
+      {
+        "sample": "CMASS South",
+        "id": 7225,
+        "z": 0.598,
+        "reff_hmpc": 132.644,
+        "dbound_hmpc": 215.422,
+        "diameter_mly_p18": 1284.5,
+        "delmin": -0.928,
+        "min_density_deficit_pct": 92.8
+      },
+      {
+        "sample": "LOWZ South",
+        "id": 5547,
+        "z": 0.337,
+        "reff_hmpc": 119.861,
+        "dbound_hmpc": 201.142,
+        "diameter_mly_p18": 1160.7,
+        "delmin": -0.922,
+        "min_density_deficit_pct": 92.2
+      }
+    ]
+  },
+  "local_void_comparison": {
+    "name": "Local Void (adjacent to the Local Group / Milky Way)",
+    "source": "Tully et al. (2019), ApJ 880, 24 (Cosmicflows-3)",
+    "literature_diameter_mpc": 60.0,
+    "literature_diameter_mpc_range": [
+      51.0,
+      69.0
+    ],
+    "literature_diameter_mly": 195.7,
+    "note": "Literature benchmark from Tully et al. (2019, ApJ 880, 24, Cosmicflows-3: ~69 x 51 x 60 Mpc at a specified density contour, characteristic scale ~60 Mpc / ~195.7 Mly; not a row in SDSS DR7 or BOSS DR12 because it is too nearby). At 60 Mpc (195.7 Mly), it sits at the 90.2nd percentile of SDSS DR7 VoidFinder interior voids (70.8th to 97.0th percentile across the 51-69 Mpc axis range) and the 1.2nd percentile of BOSS DR12 ZOBOV Reff<=Dbound voids (median 508.3 Mly at h=0.6736).",
+    "sdss_dr7_interior_percentile_of_local_void": 90.2,
+    "sdss_dr7_interior_percentile_range_51_69mpc": [
+      70.8,
+      97.0
+    ],
+    "boss_dr12_interior_percentile_of_local_void": 1.2
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "published_wave1_summary": {
+    "repo": "rpinho/ocean/blue_holes_2026/",
+    "tiles_swept": 57,
+    "data_mb": 946.6,
+    "marathon_control_background_relief_m": 61.03,
+    "marathon_control_background_relief_ft": 200.2,
+    "pourtales_C1": {
+      "lat": 24.773856,
+      "lon": -80.419792,
+      "floor_depth_m": -262.82,
+      "background_relief_m": 68.14,
+      "background_relief_ft": 223.6,
+      "escape_closure_bounds_m": [
+        19.63,
+        58.52
+      ],
+      "survey_campaign": "W00424 (multi-product campaign)",
+      "classification": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "comparability_note": "Wave 1 C1 relief (68.14 m / 223.6 ft) is background-referenced relief across the multi-product W00424 campaign (escape-closure bounds 19.63-58.52 m); it is NOT directly comparable to single-contributor-ID restricted D4 routing used in Wave 2."
+    }
+  },
+  "wave2_expansion": {
+    "additional_tiles_swept": 44,
+    "total_tiles_combined": 101,
+    "total_data_gb_combined": 1.78,
+    "additional_regions": {
+      "Dry_Tortugas_LowerKeys_8m": 14,
+      "Miami_Terrace_8m": 7,
+      "PR_USVI_Caribbean_8m": 23
+    },
+    "additional_data_mb": 834.6,
+    "uncapped_coarse_search": true,
+    "dedup_eligible_native_ge15m_60_to_1800m": 502,
+    "rejected_total_among_eligible": 501,
+    "rejected_pct_among_eligible": 99.8,
+    "rejection_breakdown": {
+      "legacy_or_gmrt_floor": 484,
+      "mixed_basin_seam_lt85pct": 13,
+      "rim_seam_or_uncertainty_downgraded": 4
+    },
+    "accepted_rim_safe_modern_ge15m": 1,
+    "rim_safe_survivors": [
+      {
+        "tile": "BF2JW2JD",
+        "region": "PR_USVI_Caribbean_8m",
+        "lat": 18.04518,
+        "lon": -67.40547,
+        "floor_depth_m": -48.1,
+        "escape_elev_m": -24.5,
+        "d4_drop_m": 23.57,
+        "d4_drop_ft": 77.3,
+        "restricted_single_survey_d4_drop_m": 23.57,
+        "restricted_single_survey_d4_drop_ft": 77.3,
+        "eq_diam_m": 300.8,
+        "max_wall_slope_deg": 44.2,
+        "same_survey_basin_frac": 1.0,
+        "vertical_uncertainty_m": 1.97,
+        "survey_id": "H11557_LI_3m_MLLW_1of1",
+        "survey_date_end": "2006-05-13",
+        "classification": "RIM_SAFE_MODERN_HYDROGRAPHIC_DEPRESSION_KARST_OR_SCOUR_AMBIGUOUS"
+      }
+    ],
+    "downgraded_rim_seam_or_uncertainty_examples": [
+      {
+        "tile": "BF2HD2KC",
+        "region": "Miami_Terrace_8m",
+        "lat": 26.02038,
+        "lon": -79.87656,
+        "floor_depth_m": -326.8,
+        "escape_elev_m": -303.8,
+        "d4_drop_m": 22.96,
+        "d4_drop_ft": 75.3,
+        "restricted_single_survey_d4_drop_m": 6.84,
+        "restricted_single_survey_d4_drop_ft": 22.4,
+        "eq_diam_m": 299.9,
+        "max_wall_slope_deg": 59.4,
+        "same_survey_basin_frac": 0.88,
+        "vertical_uncertainty_m": 3.39,
+        "survey_id": "W00552_MB_4m_MLLW_5of7",
+        "survey_date_end": "2020-09-15",
+        "downgrade_reason": "restricted_single_survey_d4=6.84m (<15m) or u=3.390000104904175m >= drop"
+      },
+      {
+        "tile": "BF2JW2JC",
+        "region": "PR_USVI_Caribbean_8m",
+        "lat": 17.897,
+        "lon": -67.29566,
+        "floor_depth_m": -49.6,
+        "escape_elev_m": -27.6,
+        "d4_drop_m": 21.93,
+        "d4_drop_ft": 71.9,
+        "restricted_single_survey_d4_drop_m": 0.0,
+        "restricted_single_survey_d4_drop_ft": 0.0,
+        "eq_diam_m": 151.3,
+        "max_wall_slope_deg": 66.8,
+        "same_survey_basin_frac": 1.0,
+        "vertical_uncertainty_m": 2.0,
+        "survey_id": "H11563_LI_3m_MLLW_1of1",
+        "survey_date_end": "2006-05-10",
+        "downgrade_reason": "restricted_single_survey_d4=0.00m (<15m) or u=2.0m >= drop"
+      },
+      {
+        "tile": "BF2JW2JC",
+        "region": "PR_USVI_Caribbean_8m",
+        "lat": 17.9875,
+        "lon": -67.3624,
+        "floor_depth_m": -41.8,
+        "escape_elev_m": -21.8,
+        "d4_drop_m": 20.09,
+        "d4_drop_ft": 65.9,
+        "restricted_single_survey_d4_drop_m": 13.35,
+        "restricted_single_survey_d4_drop_ft": 43.8,
+        "eq_diam_m": 351.7,
+        "max_wall_slope_deg": 44.4,
+        "same_survey_basin_frac": 0.976,
+        "vertical_uncertainty_m": 1.84,
+        "survey_id": "H11559_LI_3m_MLLW_1of1",
+        "survey_date_end": "2006-05-13",
+        "downgrade_reason": "restricted_single_survey_d4=13.35m (<15m) or u=1.840000033378601m >= drop"
+      },
+      {
+        "tile": "BF2GX2K5",
+        "region": "Dry_Tortugas_LowerKeys_8m",
+        "lat": 24.14509,
+        "lon": -83.16075,
+        "floor_depth_m": -935.3,
+        "escape_elev_m": -917.9,
+        "d4_drop_m": 17.43,
+        "d4_drop_ft": 57.2,
+        "restricted_single_survey_d4_drop_m": 0.0,
+        "restricted_single_survey_d4_drop_ft": 0.0,
+        "eq_diam_m": 495.9,
+        "max_wall_slope_deg": 74.6,
+        "same_survey_basin_frac": 0.942,
+        "vertical_uncertainty_m": 19.71,
+        "survey_id": "W00286_4m_MLLW_Xof2.upsampled",
+        "survey_date_end": "2014-03-14",
+        "downgrade_reason": "restricted_single_survey_d4=0.00m (<15m) or u=19.709999084472656m >= drop"
+      }
+    ],
+    "spatial_dedup_radius_m": 280,
+    "spatial_dedup_note": "Applies 35-pixel (280 m) spatial-proximity deduplication around previously evaluated native floors plus exact-floor uniqueness (502 eligible, 501/502 = 99.8% rejected, 1 survivor). Sensitivity without 280 m suppression: 532 exact-floor locations, 531/532 = 99.8% rejected, identical 1 survivor."
+  },
+  "caveat": "All modern-hydrographic closed seafloor depressions remain karst-or-scour ambiguous without submersible/ROV lithology or sub-bottom profiles. 1950s interpolated smooth sheets, GMRT synthesis fills, multi-survey seams, rim-seam artifacts (restricted single-contributor D4 < 15 m), and high-uncertainty hits (u >= drop) are strictly excluded."
+}
