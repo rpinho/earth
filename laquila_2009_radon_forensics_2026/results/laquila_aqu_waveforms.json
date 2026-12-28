@@ -1,0 +1,357 @@
+{
+  "station": "MN.AQU",
+  "channel": "HHZ",
+  "sample_rate_hz": 100,
+  "bandpass_hz": [
+    2.0,
+    10.0
+  ],
+  "window_origin_aligned_s": [
+    -1.0,
+    8.0
+  ],
+  "n_candidates_requested": 40,
+  "n_waveforms_decoded_aligned": 40,
+  "early_jan1_mar30": {
+    "n_events": 19,
+    "n_pairs": 171,
+    "median_cc": 0.3582,
+    "n_pairs_cc_ge_080": 4,
+    "frac_cc_ge_080": 0.0234,
+    "max_cc": 0.9858,
+    "within_nn_cc_median": 0.6945
+  },
+  "late_mar30_apr6": {
+    "n_events": 21,
+    "n_pairs": 210,
+    "median_cc": 0.4501,
+    "n_pairs_cc_ge_080": 14,
+    "frac_cc_ge_080": 0.0667,
+    "max_cc": 0.9517,
+    "within_nn_cc_median": 0.8411
+  },
+  "within_nn_diff_late_minus_early": 0.1466,
+  "within_nn_event_perm_p_1sided": 0.10638,
+  "events": [
+    {
+      "event_id": 1877139,
+      "time": "2009-01-16T22:47:23.670000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.1,
+      "dist_ms_km": 1.55,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1878289,
+      "time": "2009-01-24T09:06:07.210000+00:00",
+      "mag": 2.4,
+      "depth_km": 9.3,
+      "dist_ms_km": 2.63,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1879099,
+      "time": "2009-01-30T00:39:03.520000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.8,
+      "dist_ms_km": 1.07,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1879319,
+      "time": "2009-01-30T21:54:20.020000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.2,
+      "dist_ms_km": 1.43,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1879349,
+      "time": "2009-01-30T23:00:01.510000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.3,
+      "dist_ms_km": 2.05,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1881829,
+      "time": "2009-02-13T10:29:57.750000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.4,
+      "dist_ms_km": 2.14,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1882749,
+      "time": "2009-02-15T19:16:38+00:00",
+      "mag": 2.5,
+      "depth_km": 9.7,
+      "dist_ms_km": 1.4,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1883359,
+      "time": "2009-02-17T06:08:34.520000+00:00",
+      "mag": 2.7,
+      "depth_km": 8.7,
+      "dist_ms_km": 2.23,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1883429,
+      "time": "2009-02-17T07:48:40.270000+00:00",
+      "mag": 2.2,
+      "depth_km": 9.3,
+      "dist_ms_km": 14.3,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1883569,
+      "time": "2009-02-17T13:13:03.990000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.5,
+      "dist_ms_km": 1.06,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1883639,
+      "time": "2009-02-17T18:13:06.890000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.2,
+      "dist_ms_km": 1.9,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1884289,
+      "time": "2009-02-21T17:04:10.350000+00:00",
+      "mag": 2.2,
+      "depth_km": 9.6,
+      "dist_ms_km": 0.93,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1889009,
+      "time": "2009-03-11T21:55:49.610000+00:00",
+      "mag": 2.9,
+      "depth_km": 9.4,
+      "dist_ms_km": 1.91,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1889419,
+      "time": "2009-03-13T15:29:55.780000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.7,
+      "dist_ms_km": 1.46,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1890679,
+      "time": "2009-03-18T09:23:09.350000+00:00",
+      "mag": 2.2,
+      "depth_km": 8.5,
+      "dist_ms_km": 1.57,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1891139,
+      "time": "2009-03-22T07:02:55.430000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.4,
+      "dist_ms_km": 0.92,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1891879,
+      "time": "2009-03-27T07:19:30.980000+00:00",
+      "mag": 2.2,
+      "depth_km": 9.5,
+      "dist_ms_km": 2.02,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1892019,
+      "time": "2009-03-28T01:42:41.850000+00:00",
+      "mag": 2.4,
+      "depth_km": 10.4,
+      "dist_ms_km": 0.82,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1892129,
+      "time": "2009-03-28T20:31:22.860000+00:00",
+      "mag": 2.4,
+      "depth_km": 10.3,
+      "dist_ms_km": 0.99,
+      "post_mar30": false
+    },
+    {
+      "event_id": 1892309,
+      "time": "2009-03-30T13:38:38.960000+00:00",
+      "mag": 4.0,
+      "depth_km": 9.8,
+      "dist_ms_km": 2.36,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892329,
+      "time": "2009-03-30T13:43:26.970000+00:00",
+      "mag": 3.5,
+      "depth_km": 9.7,
+      "dist_ms_km": 3.01,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892369,
+      "time": "2009-03-30T14:10:44.330000+00:00",
+      "mag": 2.4,
+      "depth_km": 10.3,
+      "dist_ms_km": 2.54,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892419,
+      "time": "2009-03-30T14:37:00.090000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.5,
+      "dist_ms_km": 0.85,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892509,
+      "time": "2009-03-30T16:57:23.980000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.6,
+      "dist_ms_km": 2.2,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892519,
+      "time": "2009-03-30T17:11:32.900000+00:00",
+      "mag": 2.7,
+      "depth_km": 9.8,
+      "dist_ms_km": 2.3,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892569,
+      "time": "2009-03-30T19:05:28.550000+00:00",
+      "mag": 3.1,
+      "depth_km": 9.7,
+      "dist_ms_km": 2.95,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892629,
+      "time": "2009-03-30T19:32:51.760000+00:00",
+      "mag": 2.5,
+      "depth_km": 10.3,
+      "dist_ms_km": 3.06,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892649,
+      "time": "2009-03-30T20:04:44.620000+00:00",
+      "mag": 2.2,
+      "depth_km": 10.3,
+      "dist_ms_km": 1.62,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892669,
+      "time": "2009-03-30T20:19:35.570000+00:00",
+      "mag": 2.6,
+      "depth_km": 10.1,
+      "dist_ms_km": 2.91,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892709,
+      "time": "2009-03-30T21:57:17.300000+00:00",
+      "mag": 3.3,
+      "depth_km": 9.5,
+      "dist_ms_km": 2.92,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892839,
+      "time": "2009-03-31T06:04:52.330000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.5,
+      "dist_ms_km": 3.15,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1892949,
+      "time": "2009-03-31T11:14:10.650000+00:00",
+      "mag": 2.7,
+      "depth_km": 9.6,
+      "dist_ms_km": 3.59,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1893259,
+      "time": "2009-04-01T10:23:28.330000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.8,
+      "dist_ms_km": 1.89,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1893339,
+      "time": "2009-04-01T15:15:38.390000+00:00",
+      "mag": 2.3,
+      "depth_km": 9.1,
+      "dist_ms_km": 1.24,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1893389,
+      "time": "2009-04-01T18:24:17.690000+00:00",
+      "mag": 2.3,
+      "depth_km": 10.7,
+      "dist_ms_km": 3.01,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1893679,
+      "time": "2009-04-02T11:11:54.250000+00:00",
+      "mag": 2.6,
+      "depth_km": 10.1,
+      "dist_ms_km": 3.59,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1893929,
+      "time": "2009-04-03T04:44:42.670000+00:00",
+      "mag": 3.0,
+      "depth_km": 9.2,
+      "dist_ms_km": 3.13,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1894069,
+      "time": "2009-04-03T06:43:24.820000+00:00",
+      "mag": 2.5,
+      "depth_km": 9.8,
+      "dist_ms_km": 3.37,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1894909,
+      "time": "2009-04-05T20:48:54.490000+00:00",
+      "mag": 3.9,
+      "depth_km": 9.5,
+      "dist_ms_km": 1.9,
+      "post_mar30": true
+    },
+    {
+      "event_id": 1895159,
+      "time": "2009-04-05T22:39:41.890000+00:00",
+      "mag": 3.5,
+      "depth_km": 10.0,
+      "dist_ms_km": 1.5,
+      "post_mar30": true
+    }
+  ]
+}
