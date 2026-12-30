@@ -1,0 +1,9 @@
+{
+  "source": "https://factpages.sodir.no/public?/Factpages/external/tableview/wellbore_exploration_all&rs:Command=Render&rc:Toolbar=false&rc:Parameters=f&IpAddress=not_used&CultureCode=en&rs:Format=CSV&Top100=false",
+  "retrieved_utc": "2026-12-27T22:04:36Z",
+  "rows": 2205,
+  "columns": 87,
+  "bytes": 1737447,
+  "sha256": "80b17c8e81223d41126c4fd8581664a69546e06bcdb4156fdef75c27da0d1af3",
+  "sha256_analysis_columns": "e01feb52d2edbf33e76f9dd86ec22550dad1e075bf0c3f1bbe0fa9f630bfb992"
+}

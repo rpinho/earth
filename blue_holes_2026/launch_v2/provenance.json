@@ -1,0 +1,45 @@
+{
+  "asset": "blue_holes_cinema_v2_9x16.mp4",
+  "ai_broll_used": false,
+  "verdict": "NO_VERIFIED_UNCATALOGED_KARST",
+  "cross_lab_referee": "GPT-6.3 Astra (independent native-16m GeoTIFF audit) + Claude Opus 5.6 (v2 script & visual audit)",
+  "sources": [
+    {
+      "type": "primary_bathymetry_geotiff",
+      "provider": "NOAA Office of Coast Survey (OCS) BlueTopo",
+      "bucket": "s3://noaa-ocs-nationalbathymetry-pds",
+      "tile": "BF2HB2K7.tiff",
+      "survey": "W00424 (NOAA Ship Nancy Foster multibeam, Sept 2011)",
+      "feature": "Candidate C1 (24.773856 N, -80.419792 W; 68.1 m / 223 ft drop; 370 m / 1214 ft wide at half depth; 38.4 deg walls) and Candidate C4 (24.744468 N, -80.443346 W; 31.4 m / 103 ft drop)"
+    },
+    {
+      "type": "primary_bathymetry_geotiff",
+      "provider": "NOAA Office of Coast Survey (OCS) BlueTopo",
+      "tile": "BF2H92K5.tiff",
+      "survey": "W00424 (NOAA Ship Nancy Foster multibeam, Sept 2011)",
+      "feature": "Marathon Sinkhole calibration control (24.255860 N, -80.905290 W; 61.0 m / 200 ft relief)"
+    },
+    {
+      "type": "primary_bathymetry_geotiff",
+      "provider": "NOAA Office of Coast Survey (OCS) BlueTopo",
+      "tiles": ["BF2GX2KH.tiff", "BC25Z26M.tiff", "BH4S457J.tiff"],
+      "surveys": ["H07793.interpolated (1950)", "H08013.interpolated (1952-1954)", "2020_ngs_topobathyDEM_michael"],
+      "feature": "West Florida Shelf calibration blind spot (Amberjack Hole, Green Banana, Jewfish Sink)"
+    },
+    {
+      "type": "hydrogeology_and_ecology_reference",
+      "provider": "NOAA Ocean Exploration & Mote Marine Laboratory (2019-2020 West Florida Shelf Blue Holes Expeditions: Amberjack Hole & Green Banana)",
+      "description": "Documents submarine karst blue holes as biological oases hosting reef fish, sea turtles, and sharks on the otherwise sandy West Florida Shelf, and investigates groundwater/brackish-water exchange with the Floridan Aquifer."
+    },
+    {
+      "type": "procedural_visualization",
+      "engine": "Python 3 + matplotlib + numpy + rasterio + PIL + ffmpeg",
+      "description": "100% procedural 3D/cross-section Floridan Aquifer limestone karst plumbing diagram with upward aquifer spring flow and tidal breathing cycle, real-GeoTIFF 3D wireframe mesh of C1, and Nature-style comparison chart; zero generative visual assets"
+    },
+    {
+      "type": "narration_tts",
+      "provider": "Gemini TTS (Charon voice, deadpan 1.0x pacing, -16 LUFS)",
+      "script": "vo_script_v2.txt"
+    }
+  ]
+}

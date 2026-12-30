@@ -1,0 +1,189 @@
+[
+  {
+    "name": "Amberjack Hole (WFS)",
+    "lat": 27.0,
+    "lon": -83.3,
+    "type": "known_wfs_blue_hole",
+    "found_in_tiles": true,
+    "tile": "BF2GX2KG",
+    "res_m": 8.0,
+    "z_at_pt_m": -46.12,
+    "local_1km_min_m": -46.12,
+    "local_1km_med_m": -46.12,
+    "local_1km_max_m": -44.32,
+    "local_drop_m": 0.0,
+    "surveys": [
+      "H08013.interpolated"
+    ]
+  },
+  {
+    "name": "Green Banana (WFS)",
+    "lat": 26.8012,
+    "lon": -83.082,
+    "type": "known_wfs_blue_hole",
+    "found_in_tiles": true,
+    "tile": "BF2GZ2KG",
+    "res_m": 8.0,
+    "z_at_pt_m": -38.84,
+    "local_1km_min_m": -38.85,
+    "local_1km_med_m": -38.84,
+    "local_1km_max_m": -37.94,
+    "local_drop_m": 0.01,
+    "surveys": [
+      "H08013.interpolated"
+    ]
+  },
+  {
+    "name": "Jewfish Sink (WFS)",
+    "lat": 28.4293,
+    "lon": -82.7091,
+    "type": "known_wfs_blue_hole",
+    "found_in_tiles": true,
+    "tile": "BH4S457J",
+    "res_m": 4.0,
+    "z_at_pt_m": -1.88,
+    "local_1km_min_m": -2.96,
+    "local_1km_med_m": -1.49,
+    "local_1km_max_m": -0.63,
+    "local_drop_m": 1.47,
+    "surveys": [
+      "2020_ngs_topobathyDEM_michael_J1219754tR0_C5"
+    ]
+  },
+  {
+    "name": "Jordan Sinkhole (Pourtales)",
+    "lat": 24.2737,
+    "lon": -81.0364,
+    "type": "known_pourtales_sinkhole",
+    "found_in_tiles": true,
+    "tile": "BF2H82K5",
+    "res_m": 8.0,
+    "z_at_pt_m": -342.8,
+    "local_1km_min_m": -479.57,
+    "local_1km_med_m": -339.04,
+    "local_1km_max_m": -320.47,
+    "local_drop_m": 140.53,
+    "surveys": [
+      "NBS Generalization",
+      "H08104",
+      "GMRT_61m_US3FL1BF"
+    ]
+  },
+  {
+    "name": "Marathon Sinkhole (Pourtales)",
+    "lat": 24.2555,
+    "lon": -80.9045,
+    "type": "known_pourtales_sinkhole",
+    "found_in_tiles": true,
+    "tile": "BF2H92K5",
+    "res_m": 8.0,
+    "z_at_pt_m": -525.24,
+    "local_1km_min_m": -529.81,
+    "local_1km_med_m": -469.41,
+    "local_1km_max_m": -446.53,
+    "local_drop_m": 60.4,
+    "surveys": [
+      "W00424_4m_MLLW_Xof3.upsampled",
+      "W00424_MB_16m_MLLW_3of3"
+    ]
+  },
+  {
+    "name": "NR-1 Sinkhole (Pourtales)",
+    "lat": 24.2333,
+    "lon": -82.3042,
+    "type": "known_pourtales_sinkhole",
+    "found_in_tiles": false
+  },
+  {
+    "name": "Alligator Bioherm #4",
+    "lat": 24.7452,
+    "lon": -80.4598,
+    "type": "known_bioherm",
+    "found_in_tiles": true,
+    "tile": "BF2HB2K7",
+    "res_m": 8.0,
+    "z_at_pt_m": -172.42,
+    "local_1km_min_m": -222.07,
+    "local_1km_med_m": -181.25,
+    "local_1km_max_m": -167.84,
+    "local_drop_m": 40.82,
+    "surveys": [
+      "W00406_MB_16m_MLLW_4of4",
+      "W00424_4m_MLLW_Xof3.upsampled",
+      "W00406_4m_MLLW_Xof4.upsampled",
+      "W00424_MB_16m_MLLW_3of3"
+    ]
+  },
+  {
+    "name": "Alligator Bioherm #3",
+    "lat": 24.7076,
+    "lon": -80.5175,
+    "type": "known_bioherm",
+    "found_in_tiles": true,
+    "tile": "BF2HB2K7",
+    "res_m": 8.0,
+    "z_at_pt_m": -168.95,
+    "local_1km_min_m": -233.26,
+    "local_1km_med_m": -205.44,
+    "local_1km_max_m": -162.08,
+    "local_drop_m": 27.82,
+    "surveys": [
+      "W00424_4m_MLLW_Xof3.upsampled",
+      "W00424_MB_16m_MLLW_3of3"
+    ]
+  },
+  {
+    "name": "Tennessee Bioherm #2",
+    "lat": 24.5878,
+    "lon": -80.5889,
+    "type": "known_bioherm",
+    "found_in_tiles": true,
+    "tile": "BF2HB2K6",
+    "res_m": 8.0,
+    "z_at_pt_m": -154.15,
+    "local_1km_min_m": -237.82,
+    "local_1km_med_m": -198.61,
+    "local_1km_max_m": -129.89,
+    "local_drop_m": 39.21,
+    "surveys": [
+      "H08060",
+      "H08060.interpolated"
+    ]
+  },
+  {
+    "name": "Tennessee Bioherm #1",
+    "lat": 24.5028,
+    "lon": -80.6698,
+    "type": "known_bioherm",
+    "found_in_tiles": true,
+    "tile": "BF2HB2K6",
+    "res_m": 8.0,
+    "z_at_pt_m": -200.25,
+    "local_1km_min_m": -322.83,
+    "local_1km_med_m": -244.46,
+    "local_1km_max_m": -173.61,
+    "local_drop_m": 78.37,
+    "surveys": [
+      "W00424_4m_MLLW_Xof3.upsampled",
+      "W00424_MB_16m_MLLW_3of3"
+    ]
+  },
+  {
+    "name": "Key West Bioherm",
+    "lat": 24.3634,
+    "lon": -81.8457,
+    "type": "known_bioherm",
+    "found_in_tiles": true,
+    "tile": "BF2H62K6",
+    "res_m": 8.0,
+    "z_at_pt_m": -192.0,
+    "local_1km_min_m": -213.37,
+    "local_1km_med_m": -188.38,
+    "local_1km_max_m": -177.1,
+    "local_drop_m": 24.99,
+    "surveys": [
+      "W00424_4m_MLLW_Xof3.upsampled",
+      "W00424_MB_16m_MLLW_3of3"
+    ]
+  }
+]

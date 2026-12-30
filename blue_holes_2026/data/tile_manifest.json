@@ -1,0 +1,914 @@
+[
+  {
+    "tile": "BC25Z26M",
+    "region": "WFS_16m_outer",
+    "resolution": "16m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:36:58",
+    "sha256": "f8006c4eaecfc30ffdad856987bfbea13fddf9c73d737ede592c5d65e73d5b92",
+    "bounds": [
+      -84.0,
+      26.4,
+      -83.4,
+      27.6
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BC25Z26M/BlueTopo_BC25Z26M_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BC25Z26M/BlueTopo_BC25Z26M_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HB2K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:26:20",
+    "sha256": "b7465fbb70577545da365055bf41adaf0f88c02e3a6e3ca4d11a09782071ad70",
+    "bounds": [
+      -80.7,
+      24.0,
+      -80.4,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HB2K5/BlueTopo_BF2HB2K5_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HB2K5/BlueTopo_BF2HB2K5_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H82K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:20:46",
+    "sha256": "5b43aa2c6023887e267c15c980db0fa9bf26811e6dd370ae7fa8e8edd694bce8",
+    "bounds": [
+      -81.3,
+      24.3,
+      -81.0,
+      24.525
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H82K6/BlueTopo_BF2H82K6_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H82K6/BlueTopo_BF2H82K6_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H62K7",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-13 11:24:43",
+    "sha256": "188c131686457017e5e55f2f5573a0c03958f9cd65102058490d8c3adcd594be",
+    "bounds": [
+      -81.9,
+      24.825,
+      -81.75,
+      24.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K7/BlueTopo_BF2H62K7_20260720.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K7/BlueTopo_BF2H62K7_20260720.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H62K8",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-21 17:00:34",
+    "sha256": "7037c27718f3388236c3ce7be256fc7a46f78882f0d3e44ead0c2c5c71c42979",
+    "bounds": [
+      -81.9,
+      24.9,
+      -81.6,
+      25.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K8/BlueTopo_BF2H62K8_20260814.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K8/BlueTopo_BF2H62K8_20260814.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H72K8",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 21:28:14",
+    "sha256": "fae31cd573bfb9b135ca3670372fd0e6bc96cef17f029df9e104f3a8a08e09bd",
+    "bounds": [
+      -81.6,
+      24.975,
+      -81.3,
+      25.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K8/BlueTopo_BF2H72K8_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K8/BlueTopo_BF2H72K8_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H42KC",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:38:11",
+    "sha256": "2e967eb631e17b74efba46059b069e4105888c095c9a8976022532d7c54c70e8",
+    "bounds": [
+      -82.5,
+      25.8,
+      -82.2,
+      26.1
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KC/BlueTopo_BF2H42KC_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KC/BlueTopo_BF2H42KC_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H22KG",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:42:03",
+    "sha256": "f761485c85c3a42d7e5b1d352a13ddfe649ff24ce4f1bde44050f734f584f63a",
+    "bounds": [
+      -82.8,
+      26.7,
+      -82.5,
+      27.0
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KG/BlueTopo_BF2H22KG_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KG/BlueTopo_BF2H22KG_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H42KG",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:42:25",
+    "sha256": "6271a77e1255f8065e8124e1ee8441d8dd4782d14456074cc3497ac23369414e",
+    "bounds": [
+      -82.5,
+      26.7,
+      -82.425,
+      26.775
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KG/BlueTopo_BF2H42KG_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KG/BlueTopo_BF2H42KG_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H42KF",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:41:54",
+    "sha256": "a34ff72db8c5372d439467c8b7712cba1fc12f92f079ff9a2db909b3adbc6b21",
+    "bounds": [
+      -82.5,
+      26.4,
+      -82.35,
+      26.7
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KF/BlueTopo_BF2H42KF_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KF/BlueTopo_BF2H42KF_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KM",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:48:15",
+    "sha256": "caa841640954f327e3d38c85087d9f78f5c63b282743b4954651e0861d1ff8c0",
+    "bounds": [
+      -83.1,
+      28.2,
+      -82.8,
+      28.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KM/BlueTopo_BF2GZ2KM_20261009.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KM/BlueTopo_BF2GZ2KM_20261009.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KJ",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:47",
+    "sha256": "ee37352f16a31b3eeb09ba19a0505a5693cf4d1087c94e4ae0033ed3f3861dcb",
+    "bounds": [
+      -83.1,
+      27.3,
+      -82.8,
+      27.375
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KJ/BlueTopo_BF2GZ2KJ_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KJ/BlueTopo_BF2GZ2KJ_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KL",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:48:02",
+    "sha256": "abe522eba5e3cbd272202ebdc3f93e0946b0f4fda9d1ada45466a50a09f769e6",
+    "bounds": [
+      -83.4,
+      27.9,
+      -83.1,
+      28.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KL/BlueTopo_BF2GX2KL_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KL/BlueTopo_BF2GX2KL_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H52K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:19:44",
+    "sha256": "05548baf505c9271f2b7c94485490c78fb89d2707a8ebe9d351901cb45f6f9d1",
+    "bounds": [
+      -82.2,
+      24.0,
+      -81.9,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K5/BlueTopo_BF2H52K5_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K5/BlueTopo_BF2H52K5_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H62K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:20:13",
+    "sha256": "959194cd0f5eda2c935648ed0d7f4bccd6e9ac9be6453d1dd7881be5139c4dbd",
+    "bounds": [
+      -81.9,
+      24.0,
+      -81.6,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K5/BlueTopo_BF2H62K5_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K5/BlueTopo_BF2H62K5_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H72K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-10-05 13:24:31",
+    "sha256": "f28d7eedcf4c3283fa83c0a8b2ce7ce86daa5a342067bd0a3ac9e24ed4e0dddf",
+    "bounds": [
+      -81.6,
+      24.0,
+      -81.3,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K5/BlueTopo_BF2H72K5_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K5/BlueTopo_BF2H72K5_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H82K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-10-05 13:24:27",
+    "sha256": "b799c9d9057cc72270d874cc47fef8fbcc671874ca46d90c1e037d0ae28c5c07",
+    "bounds": [
+      -81.3,
+      24.0,
+      -81.0,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H82K5/BlueTopo_BF2H82K5_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H82K5/BlueTopo_BF2H82K5_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HC2K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:19:34",
+    "sha256": "2d9d5373a81fb7c4badb8f0edf7602baf0b3c79d6beff6b4e0c3170a8387d2ce",
+    "bounds": [
+      -80.4,
+      24.0,
+      -80.1,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K5/BlueTopo_BF2HC2K5_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K5/BlueTopo_BF2HC2K5_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HD2K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:20:32",
+    "sha256": "e26bbc8d9bba7d632c1d30199341240114b1349d5b934129703c1e6171c878a1",
+    "bounds": [
+      -80.1,
+      24.0,
+      -79.8,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K5/BlueTopo_BF2HD2K5_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K5/BlueTopo_BF2HD2K5_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H52K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:43:24",
+    "sha256": "a0584333404021c2fc693d5c0d7db49bff52a9325830957ca5c0d6e42e0266bb",
+    "bounds": [
+      -82.2,
+      24.3,
+      -81.9,
+      24.45
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K6/BlueTopo_BF2H52K6_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K6/BlueTopo_BF2H52K6_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H92K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:26:03",
+    "sha256": "a8027079e1b4e336a6b5f377763e5d75e096cad09a876911148e8faf3194c655",
+    "bounds": [
+      -81.0,
+      24.3,
+      -80.7,
+      24.6
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H92K6/BlueTopo_BF2H92K6_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H92K6/BlueTopo_BF2H92K6_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HB2K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:28:08",
+    "sha256": "f31bd9c6c7bf9ef35c98a18220ea39d2a0a077111dfbbe3beef6b4b5375c924e",
+    "bounds": [
+      -80.7,
+      24.3,
+      -80.4,
+      24.6
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HB2K6/BlueTopo_BF2HB2K6_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HB2K6/BlueTopo_BF2HB2K6_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HC2K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-10-08 16:05:29",
+    "sha256": "8ebb2a06a6a665faf8e8a7367fed2c54152abcbd29998dbef0b97b5d44ed97b4",
+    "bounds": [
+      -80.4,
+      24.3,
+      -80.1,
+      24.6
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K6/BlueTopo_BF2HC2K6_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K6/BlueTopo_BF2HC2K6_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HD2K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-10-08 16:05:26",
+    "sha256": "9a017243bfc5ac91b08b20a46d7147fcab687f7d56e74e548e440a554b4a3280",
+    "bounds": [
+      -80.1,
+      24.3,
+      -79.8,
+      24.6
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K6/BlueTopo_BF2HD2K6_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K6/BlueTopo_BF2HD2K6_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HB2K7",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-08 16:11:59",
+    "sha256": "966a5c74a15eac6680d9977c07a55e1cb02bc425246102804c8df4bfd401155c",
+    "bounds": [
+      -80.7,
+      24.6,
+      -80.4,
+      24.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HB2K7/BlueTopo_BF2HB2K7_20260904.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HB2K7/BlueTopo_BF2HB2K7_20260904.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HC2K7",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:34:27",
+    "sha256": "b494a5ad612c93f2614eb40e660a209264234360a5fa93fe17a9d47175fa5ffd",
+    "bounds": [
+      -80.4,
+      24.6,
+      -80.1,
+      24.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K7/BlueTopo_BF2HC2K7_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K7/BlueTopo_BF2HC2K7_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HD2K8",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:34:20",
+    "sha256": "1d11f0f7486366081c9371a77c52cde47b3951709847885a50eb1691079efae2",
+    "bounds": [
+      -80.1,
+      24.9,
+      -79.8,
+      25.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K8/BlueTopo_BF2HD2K8_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K8/BlueTopo_BF2HD2K8_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H22KC",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:38:00",
+    "sha256": "83ccec3f6c3c301a650939870b602ac46094e99eecfe96de7560a0a1f7afc0cc",
+    "bounds": [
+      -82.8,
+      25.8,
+      -82.5,
+      26.1
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KC/BlueTopo_BF2H22KC_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KC/BlueTopo_BF2H22KC_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H22KD",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:16",
+    "sha256": "a1a60d286b9ddde37d2925ed0411c7b596dcb1d31287ada28fcf5ff32036623b",
+    "bounds": [
+      -82.8,
+      26.1,
+      -82.5,
+      26.4
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KD/BlueTopo_BF2H22KD_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KD/BlueTopo_BF2H22KD_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HC2K9",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-25 09:57:58",
+    "sha256": "ef60c1c88ba635189f45970a2273f5169933b591e72f95f6d0049e9a4e756761",
+    "bounds": [
+      -80.175,
+      25.2,
+      -80.1,
+      25.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K9/BlueTopo_BF2HC2K9_20260820.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K9/BlueTopo_BF2HC2K9_20260820.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H52K9",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:38:13",
+    "sha256": "3b543d3d3dc32b89aa356a9b01b5003ad59627595c3cc13f1c99ccfc83650ff5",
+    "bounds": [
+      -82.2,
+      25.2,
+      -81.9,
+      25.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K9/BlueTopo_BF2H52K9_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K9/BlueTopo_BF2H52K9_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H62K9",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:36:54",
+    "sha256": "02454550e048b80a3162002da3a54d0d26615a845943cf441048abce9d49f4d9",
+    "bounds": [
+      -81.9,
+      25.2,
+      -81.6,
+      25.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K9/BlueTopo_BF2H62K9_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K9/BlueTopo_BF2H62K9_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H72K9",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:55:53",
+    "sha256": "4f50f87999879371be0741a1f544fbe9ad90fa8f64e8e1b29ae807c544e073d3",
+    "bounds": [
+      -81.6,
+      25.2,
+      -81.3,
+      25.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K9/BlueTopo_BF2H72K9_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K9/BlueTopo_BF2H72K9_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HD2K9",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:20:36",
+    "sha256": "d636b72bebcda5cb31d6ae40689f71d96d7af8d42e0f9b983683416749d04cf9",
+    "bounds": [
+      -80.1,
+      25.2,
+      -79.8,
+      25.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K9/BlueTopo_BF2HD2K9_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K9/BlueTopo_BF2HD2K9_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KF",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:35",
+    "sha256": "46089689e068631735c295fecef56a0ddfc4c5c9681477263a98f39d3803ae7f",
+    "bounds": [
+      -83.4,
+      26.4,
+      -83.1,
+      26.7
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KF/BlueTopo_BF2GX2KF_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KF/BlueTopo_BF2GX2KF_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KF",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-13 15:06:45",
+    "sha256": "6f836e670c61d4eb91985964bec2d7e7b565344c7c349c76fa45992b502d2766",
+    "bounds": [
+      -83.1,
+      26.4,
+      -82.8,
+      26.7
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KF/BlueTopo_BF2GZ2KF_20250110.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KF/BlueTopo_BF2GZ2KF_20250110.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KG",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:43",
+    "sha256": "20faedec2761a8c93aafdfe4ebaf40b611f8e5ec6873963f82d9a4e2777638d1",
+    "bounds": [
+      -83.4,
+      26.7,
+      -83.1,
+      27.0
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KG/BlueTopo_BF2GX2KG_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KG/BlueTopo_BF2GX2KG_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KH",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:28",
+    "sha256": "29507b45e96ccf4d78d0de49a5c000e3f04641b0769b39df5870960a660240a7",
+    "bounds": [
+      -83.4,
+      27.0,
+      -83.1,
+      27.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KH/BlueTopo_BF2GX2KH_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KH/BlueTopo_BF2GX2KH_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KH",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:45",
+    "sha256": "7497f2f2b1cbd130fc54dbcc4d5d0092acd62b5663b666452f1d47be84913a2d",
+    "bounds": [
+      -83.1,
+      27.0,
+      -82.8,
+      27.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KH/BlueTopo_BF2GZ2KH_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KH/BlueTopo_BF2GZ2KH_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H22KH",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-13 18:23:03",
+    "sha256": "ae2f7f36a65ab0e85ea771bec404a5a84ea3b4da9bf2ae3aace037dc512da27c",
+    "bounds": [
+      -82.8,
+      27.0,
+      -82.65,
+      27.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KH/BlueTopo_BF2H22KH_20260720.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KH/BlueTopo_BF2H22KH_20260720.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KJ",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:19",
+    "sha256": "6473bf8f4ca2802ad03db57c39e803feaa7f6ae2e1ffe066a8ae864d92f53ad4",
+    "bounds": [
+      -83.4,
+      27.3,
+      -83.1,
+      27.6
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KJ/BlueTopo_BF2GX2KJ_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KJ/BlueTopo_BF2GX2KJ_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KK",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:40:54",
+    "sha256": "57760315425facc78b603c0b4a88d3ecfd1fc136ab4b6f1a5b56233ac15c7c4f",
+    "bounds": [
+      -83.4,
+      27.6,
+      -83.1,
+      27.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KK/BlueTopo_BF2GX2KK_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KK/BlueTopo_BF2GX2KK_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KL",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:49:01",
+    "sha256": "09150e0aa0e48b2ba26f67aee1659009dc0b247360eb0dde8632765ee2f8ba12",
+    "bounds": [
+      -83.1,
+      27.9,
+      -83.025,
+      28.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KL/BlueTopo_BF2GZ2KL_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KL/BlueTopo_BF2GZ2KL_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H92K5",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:19:22",
+    "sha256": "45b143c8ab97dba7031c782f8e603811e3f04db62ce4340baa4930c50c92167f",
+    "bounds": [
+      -81.0,
+      24.0,
+      -80.7,
+      24.3
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H92K5/BlueTopo_BF2H92K5_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H92K5/BlueTopo_BF2H92K5_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H52K7",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-13 18:22:55",
+    "sha256": "160f97028de1c47ac63e60ee6ab38933ea2b908d1c92f85041091bc1f73bb7e7",
+    "bounds": [
+      -82.2,
+      24.75,
+      -81.9,
+      24.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K7/BlueTopo_BF2H52K7_20260720.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K7/BlueTopo_BF2H52K7_20260720.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HD2K7",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:34:30",
+    "sha256": "f02903dca36ceffe07458c575d91c1a11aab7cc7000bb89eed4b016fe0e479e0",
+    "bounds": [
+      -80.1,
+      24.6,
+      -79.8,
+      24.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K7/BlueTopo_BF2HD2K7_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HD2K7/BlueTopo_BF2HD2K7_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H52K8",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-08-21 16:57:44",
+    "sha256": "a7cebd1cc188ffd4a6796e57f0d03fdc0d87c763999979adcc818e2b0e1f7f6c",
+    "bounds": [
+      -82.2,
+      24.9,
+      -81.9,
+      25.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K8/BlueTopo_BF2H52K8_20260814.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H52K8/BlueTopo_BF2H52K8_20260814.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2HC2K8",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:21:09",
+    "sha256": "1aafaf6a5bb328e0ba97291b01ab904e8c4748f4c7061ec32d043821eab4e994",
+    "bounds": [
+      -80.325,
+      24.9,
+      -80.1,
+      25.2
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K8/BlueTopo_BF2HC2K8_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2HC2K8/BlueTopo_BF2HC2K8_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H72K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-10-05 13:26:21",
+    "sha256": "b3242a7e8bfa5c63f0f769b9858e98cb02e02d6c780d39e47908013d58e63fa4",
+    "bounds": [
+      -81.6,
+      24.3,
+      -81.3,
+      24.45
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K6/BlueTopo_BF2H72K6_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H72K6/BlueTopo_BF2H72K6_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H42KD",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:38:03",
+    "sha256": "e7d781ddf5fd100d3db415e5cd66de602f50e41da713ada5bfb0a4d308ca8ed7",
+    "bounds": [
+      -82.5,
+      26.1,
+      -82.2,
+      26.4
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KD/BlueTopo_BF2H42KD_20260929.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H42KD/BlueTopo_BF2H42KD_20260929.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KG",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-23 16:37:08",
+    "sha256": "b4ab1e9a2e2c2fcf23b6e55ca5846b49fcc31a4c3cc6ff2d6ac51513bbf0b12a",
+    "bounds": [
+      -83.1,
+      26.7,
+      -82.8,
+      27.0
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KG/BlueTopo_BF2GZ2KG_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KG/BlueTopo_BF2GZ2KG_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H22KF",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:41:37",
+    "sha256": "04c4a96af57b2ef0e4b37eb21aa646334d0be4ce367804a5549c1f33fb94cdbd",
+    "bounds": [
+      -82.8,
+      26.4,
+      -82.5,
+      26.7
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KF/BlueTopo_BF2H22KF_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H22KF/BlueTopo_BF2H22KF_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GX2KM",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:48:31",
+    "sha256": "1a11351cb1f232dd7f4e1947b93affca444698ba2f5976da6eb42b555e984360",
+    "bounds": [
+      -83.4,
+      28.2,
+      -83.1,
+      28.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KM/BlueTopo_BF2GX2KM_20261009.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GX2KM/BlueTopo_BF2GX2KM_20261009.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H62K6",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-01 17:44:22",
+    "sha256": "27bd46bec9b049cd85f7c2e689104fe55812d58bced8b206a14615ce279c4f75",
+    "bounds": [
+      -81.9,
+      24.3,
+      -81.6,
+      24.45
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K6/BlueTopo_BF2H62K6_20260825.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H62K6/BlueTopo_BF2H62K6_20260825.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2GZ2KK",
+    "region": "WFS_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-12-21 16:49:36",
+    "sha256": "04f1a15b34dac16346b9c4d3f9d27bfa93cf3c01edca93342f380b06596f6e98",
+    "bounds": [
+      -83.1,
+      27.675,
+      -83.025,
+      27.9
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KK/BlueTopo_BF2GZ2KK_20260928.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2GZ2KK/BlueTopo_BF2GZ2KK_20260928.tiff.aux.xml"
+  },
+  {
+    "tile": "BF2H92K7",
+    "region": "Keys_Pourtales_8m",
+    "resolution": "8m",
+    "utm": "17",
+    "delivered_date": "2026-09-08 16:14:16",
+    "sha256": "c73d60d27a12b15035816452bc577fa898a7ecb7e38129c28a4c0833da55e5ee",
+    "bounds": [
+      -80.775,
+      24.6,
+      -80.7,
+      24.675
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H92K7/BlueTopo_BF2H92K7_20260904.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BF2H92K7/BlueTopo_BF2H92K7_20260904.tiff.aux.xml"
+  },
+  {
+    "tile": "BH4S457J",
+    "region": "WFS_4m_calib",
+    "resolution": "4m",
+    "utm": "17",
+    "delivered_date": "2026-08-13 16:12:29",
+    "sha256": "3708c4a4978274dd91dcaee680b667cf8144b198337e0dfb5629262eba83b872",
+    "bounds": [
+      -82.725,
+      28.425,
+      -82.65,
+      28.5
+    ],
+    "geotiff_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BH4S457J/BlueTopo_BH4S457J_20251209.tiff",
+    "rat_url": "https://noaa-ocs-nationalbathymetry-pds.s3.amazonaws.com/BlueTopo/BH4S457J/BlueTopo_BH4S457J_20251209.tiff.aux.xml"
+  }
+]

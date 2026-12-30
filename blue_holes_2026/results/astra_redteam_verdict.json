@@ -1,0 +1,5426 @@
+{
+  "VERDICT": "NO_VERIFIED_UNCATALOGED_KARST",
+  "verdict_counts": {
+    "REAL_KARST_OR_SCOUR_AMBIGUOUS": 7,
+    "CURRENT_SCOUR_MOAT_KILLED": 2
+  },
+  "calibration_verdict": "Numerical null reproduced. Amberjack and Green Banana mislocated. Null persists at USGS sites, Amberjack uses H07793.",
+  "limitations": [
+    "C6 is sensitive to the area baseline. Only C8 is rejected with both baselines.",
+    "The broad-high screen misses the K19 escarpment scour analogue. Ambiguity does not imply likely karst.",
+    "A 16 m contributor cell is a gridded estimate. Local sharp steps and within-survey errors remain possible.",
+    "No exhaustive wreck, well or geological inventory clearance. Peak flag is a 4 m follow-up screen only."
+  ],
+  "scope": "Local BlueTopo and RATs, named reference checks and literature. Origin and catalog completeness unproven.",
+  "methods": {
+    "report": "astra_redteam_verdict.md",
+    "order": "verified_karst_candidates.json, 1-based",
+    "spill_m": "Escape to distance or adjacent missing anchor, keyed by metres",
+    "spill_excluding_gaps_m": "Escape to 975 m with missing anchors blocked",
+    "quantiles": "Uncertainty, slope, absolute steps and errors are median, p95, max. Elevation triples are min, median, max.",
+    "azimuth": "Grid north clockwise. NE, SW, SE, NW for ne_sw_medians_m. N, E, S, W wall quadrants.",
+    "half": "8-connected component on 16 m contributor grid at half background relief",
+    "sensitivity": "400-600 and 800-1000 m background rings",
+    "screening": "Reject as flank scour if at least 10 ha at +10 m, peak residual >=10 m and blocked-gap escape <2/3 of background relief. Retrospective, not genetic proof."
+  },
+  "sources": {
+    "Reed2005": "https://sedarweb.org/docs/wsupp/S22_RD11_SinkholesKeys.pdf#page=6",
+    "Reed2013": "https://nsuworks.nova.edu/occ_facarticles/110/",
+    "cruise": "https://repository.library.noaa.gov/view/noaa/988/noaa_988_DS1.pdf",
+    "hapc": "https://www.law.cornell.edu/cfr/text/50/622.224",
+    "USGS": "https://cmgds.marine.usgs.gov/catalog/spcmsc/WFS_Radioisotope_Study.faq.html",
+    "BOEM": "https://www.boem.gov/oil-gas-energy/atlantic-ocs-lease-status-information",
+    "NOAA_WFS": "https://oceanexplorer.noaa.gov/expedition/20blue-holes/",
+    "W00424": "https://www.ngdc.noaa.gov/nos/W00001-W02000/W00424.html",
+    "W00406": "https://www.ngdc.noaa.gov/nos/W00001-W02000/W00406.html",
+    "H07793": "https://www.ngdc.noaa.gov/nos/H06001-H08000/H07793.html",
+    "H08013": "https://www.ngdc.noaa.gov/nos/H08001-H10000/H08013.html",
+    "Michael": "https://www.fisheries.noaa.gov/inport/item/69338",
+    "CaveAtlas": "https://www.caveatlas.com/systems/system.asp?ID=138&co=US"
+  },
+  "extra_checks": [
+    {
+      "tile": "BF2GX2KH",
+      "lat": 27.0,
+      "lon": -83.3,
+      "pixel_m": 8.0,
+      "row": 4183,
+      "col": 1245,
+      "point_z_m": null,
+      "point_id": -1,
+      "point_u_m": null,
+      "name": "Amberjack Hole (WFS)",
+      "offset_km": 0.0,
+      "valid": 31399,
+      "total": 63001,
+      "square_min_med_max_m": [
+        -46.11999893,
+        -45.61000061,
+        -44.36999893
+      ],
+      "drop_m": 0.50999832,
+      "box200_counts": {
+        "47865": 1279
+      },
+      "box1000_counts": {
+        "47863": 2,
+        "47865": 31397
+      },
+      "surveys_box200": [
+        "H08013.interpolated"
+      ],
+      "radial": {
+        "50": {
+          "n": 54,
+          "total": 121,
+          "min_med_max_m": [
+            -46.11999893,
+            -46.11999893,
+            -46.11999893
+          ],
+          "counts": {
+            "47865": 54
+          },
+          "u_m": [
+            1.91999996,
+            1.91999996,
+            1.91999996
+          ]
+        },
+        "200": {
+          "n": 959,
+          "total": 1961,
+          "min_med_max_m": [
+            -46.11999893,
+            -46.11999893,
+            -46.11999893
+          ],
+          "counts": {
+            "47865": 959
+          },
+          "u_m": [
+            1.91999996,
+            1.91999996,
+            1.91999996
+          ]
+        },
+        "1000": {
+          "n": 24438,
+          "total": 49077,
+          "min_med_max_m": [
+            -46.11999893,
+            -45.75999832,
+            -44.45999908
+          ],
+          "counts": {
+            "47863": 2,
+            "47865": 24436
+          },
+          "u_m": [
+            1.90999997,
+            1.91999996,
+            1.91999996
+          ]
+        }
+      }
+    },
+    {
+      "tile": "BF2H92K5",
+      "lat": 24.2555,
+      "lon": -80.9045,
+      "pixel_m": 8.0,
+      "row": 623,
+      "col": 1216,
+      "point_z_m": -525.23999023,
+      "point_id": 29956,
+      "point_u_m": 11.5,
+      "name": "Marathon Sinkhole (Pourtales)",
+      "offset_km": 0.0,
+      "valid": 63001,
+      "total": 63001,
+      "square_min_med_max_m": [
+        -529.80999756,
+        -469.41000366,
+        -446.52999878
+      ],
+      "drop_m": 60.3999939,
+      "box200_counts": {
+        "29956": 1951,
+        "201386": 650
+      },
+      "box1000_counts": {
+        "29956": 47251,
+        "201386": 15750
+      },
+      "surveys_box200": [
+        "W00424_4m_MLLW_Xof3.upsampled",
+        "W00424_MB_16m_MLLW_3of3"
+      ],
+      "radial": {
+        "50": {
+          "n": 121,
+          "total": 121,
+          "min_med_max_m": [
+            -526.84002686,
+            -525.05999756,
+            -521.46002197
+          ],
+          "counts": {
+            "29956": 91,
+            "201386": 30
+          },
+          "u_m": [
+            11.48999977,
+            11.51000023,
+            11.52000046
+          ]
+        },
+        "200": {
+          "n": 1961,
+          "total": 1961,
+          "min_med_max_m": [
+            -526.90002441,
+            -511.86999512,
+            -470.77999878
+          ],
+          "counts": {
+            "29956": 1467,
+            "201386": 494
+          },
+          "u_m": [
+            10.94999981,
+            11.5,
+            11.52000046
+          ]
+        },
+        "1000": {
+          "n": 49077,
+          "total": 49077,
+          "min_med_max_m": [
+            -529.80999756,
+            -469.26000977,
+            -448.08999634
+          ],
+          "counts": {
+            "29956": 36807,
+            "201386": 12270
+          },
+          "u_m": [
+            10.28999996,
+            10.85999966,
+            11.59000015
+          ]
+        }
+      },
+      "matches": true
+    }
+  ],
+  "scour_control": {
+    "tile": "BF2HB2K7",
+    "lat": 24.75338667,
+    "lon": -80.41900333,
+    "pixel_m": 8.0,
+    "row": 2034,
+    "col": 3553,
+    "point_z_m": -221.24000549,
+    "point_id": 29956,
+    "point_u_m": 5.42000008,
+    "id": "K19",
+    "distances_km": {
+      "A3": 11.182112,
+      "A4": 4.22929294,
+      "KW": 150.8481601,
+      "MS": 73.91115047,
+      "JS": 82.08347947,
+      "18a": 5.59296243,
+      "18b": 4.64427449,
+      "19a": 0.71431516,
+      "19b": 0.0,
+      "20a": 11.11358615,
+      "20b": 11.08581166,
+      "26a": 152.88085315,
+      "26b": 153.31997703
+    },
+    "hapc": true,
+    "recenter_east_m": -216.0,
+    "recenter_north_m": -120.0,
+    "bottom_m": -247.75999451,
+    "bg_m": -199.27000427,
+    "drop_m": 48.48999023,
+    "bg_p10_p90_m": [
+      -216.69999695,
+      -188.25
+    ],
+    "bg_mb_frac": 1.0,
+    "alt_bg_m": [
+      -209.55999756,
+      -200.38999939
+    ],
+    "zones": {
+      "floor": {
+        "ids": {
+          "29956": 1116,
+          "201386": 373
+        },
+        "z_m": [
+          -247.75999451,
+          -230.55000305,
+          -191.88999939
+        ],
+        "u_m": [
+          5.51000023,
+          5.88999987,
+          5.94000006
+        ],
+        "u_anchor_m": [
+          1.75999999,
+          2.80399995,
+          3.71000004
+        ],
+        "u_by_id": {
+          "29956": [
+            5.5999999,
+            5.9000001,
+            5.94000006
+          ],
+          "201386": [
+            1.75999999,
+            2.80399995,
+            3.71000004
+          ]
+        }
+      },
+      "wall": {
+        "ids": {
+          "29956": 5924,
+          "201386": 1988
+        },
+        "z_m": [
+          -243.16999817,
+          -217.11499786,
+          -187.41000366
+        ],
+        "u_m": [
+          4.88000011,
+          5.5999999,
+          5.86000013
+        ],
+        "u_anchor_m": [
+          1.39999998,
+          2.48000002,
+          3.70000005
+        ],
+        "u_by_id": {
+          "29956": [
+            5.32999992,
+            5.63000011,
+            5.86000013
+          ],
+          "201386": [
+            1.39999998,
+            2.48000002,
+            3.70000005
+          ]
+        }
+      },
+      "rim": {
+        "ids": {
+          "28685": 695,
+          "29956": 9032,
+          "201385": 1989,
+          "201386": 2948
+        },
+        "z_m": [
+          -232.02999878,
+          -199.72000122,
+          -187.30000305
+        ],
+        "u_m": [
+          4.84000015,
+          5.42000008,
+          6.0
+        ],
+        "u_anchor_m": [
+          1.41999996,
+          2.33999991,
+          6.0
+        ],
+        "u_by_id": {
+          "28685": [
+            1.80999994,
+            2.48600001,
+            6.0
+          ],
+          "29956": [
+            5.21000004,
+            5.44000006,
+            5.63000011
+          ],
+          "201385": [
+            4.80999994,
+            5.36000013,
+            5.48000002
+          ],
+          "201386": [
+            1.35000002,
+            2.27999997,
+            4.38000011
+          ]
+        }
+      },
+      "outer": {
+        "ids": {
+          "28685": 1652,
+          "29956": 11703,
+          "201385": 4899,
+          "201386": 3866
+        },
+        "z_m": [
+          -224.38999939,
+          -199.27000427,
+          -186.30000305
+        ],
+        "u_m": [
+          4.82999992,
+          5.34000015,
+          6.0
+        ],
+        "u_anchor_m": [
+          1.26999998,
+          2.25999999,
+          6.0
+        ],
+        "u_by_id": {
+          "28685": [
+            1.30999994,
+            2.42000008,
+            6.0
+          ],
+          "29956": [
+            5.21999979,
+            5.36000013,
+            5.48000002
+          ],
+          "201385": [
+            4.80999994,
+            5.26999998,
+            5.44000006
+          ],
+          "201386": [
+            1.25999999,
+            2.20000005,
+            4.71000004
+          ]
+        }
+      }
+    },
+    "anchor_drop_m": 48.56499481,
+    "campaign_only": {
+      "W00424": {
+        "rim_n": 2948,
+        "floor_n": 373,
+        "rim_median_minus_floor_min_m": 36.86999512
+      }
+    },
+    "edges": {
+      "id": {
+        "n": 23955,
+        "abs_step_m": [
+          0.16999817,
+          1.79000854,
+          17.63000488
+        ],
+        "nearest_m": 0.0,
+        "max_step_at_m": 562.73617264
+      },
+      "campaign": {
+        "n": 271,
+        "abs_step_m": [
+          0.58999634,
+          5.36000824,
+          17.63000488
+        ],
+        "nearest_m": 462.96436148,
+        "max_step_at_m": 562.73617264
+      },
+      "external": {
+        "n": 0
+      },
+      "same_id": {
+        "n": 23825,
+        "abs_step_m": [
+          0.08999634,
+          1.66000366,
+          13.33000183
+        ],
+        "nearest_m": 8.0,
+        "max_step_at_m": 607.68412847
+      }
+    },
+    "nearest_other_m": 1272.80477686,
+    "nearest_other_campaign_m": 470.57411744,
+    "phase_fraction_500": 1.0,
+    "spill_m": {
+      "500": 18.64020561,
+      "750": 26.17018381,
+      "975": 26.17015315
+    },
+    "all_grid_spill975_m": 30.23999259,
+    "spill_excluding_gaps_m": 29.91027832,
+    "inner_anchor_gaps": 0,
+    "native_to_bg_ratio": 0.53970217,
+    "ne_sw_medians_m": [
+      -233.57000732,
+      -220.24000549,
+      -223.07000732,
+      -191.96000671
+    ],
+    "axis_sensitivity": [
+      {
+        "n": 457,
+        "diameter_m": 385.95186334,
+        "aspect": 4.93083919,
+        "axis_deg": 13.67645913,
+        "delta45_deg": 31.32354087,
+        "offset_m": 24.63031513,
+        "floor_from_centroid_deg": 297.1478235,
+        "ne_span_m": 837.21442892,
+        "cross_span_m": 554.37171645,
+        "touches_limit": false
+      },
+      {
+        "n": 808,
+        "diameter_m": 513.19299815,
+        "aspect": 3.37267426,
+        "axis_deg": 14.33589668,
+        "delta45_deg": 30.66410332,
+        "offset_m": 62.52430642,
+        "floor_from_centroid_deg": 287.70042779,
+        "ne_span_m": 916.41038842,
+        "cross_span_m": 622.25396744,
+        "touches_limit": false
+      }
+    ],
+    "upsample_signed_median_m": 0.03000641,
+    "upsample_abs_errors_m": [
+      0.0799942,
+      0.89000702,
+      7.77500153
+    ],
+    "upsample_pairs": 23805,
+    "campaign_step_residual": {
+      "n": 88,
+      "signed_median_m": 0.30249786,
+      "abs_m": [
+        0.5399971,
+        2.41399002,
+        11.86000061
+      ]
+    },
+    "half": {
+      "n": 862,
+      "diameter_m": 530.06444591,
+      "aspect": 3.40394763,
+      "axis_deg": 13.90616201,
+      "delta45_deg": 31.09383799,
+      "offset_m": 68.1267337,
+      "floor_from_centroid_deg": 296.27881901,
+      "ne_span_m": 995.60634791,
+      "cross_span_m": 678.82250994,
+      "perimeter_neighbor_counts": {
+        "28685": 6,
+        "201386": 238
+      },
+      "touches_limit": false,
+      "deficit_m3": 6940704.33203125,
+      "high_u_fraction": 0.0,
+      "u_m": [
+        1.63,
+        2.71000004,
+        3.71000004
+      ],
+      "campaign_counts": {
+        "28685": 4,
+        "201386": 858
+      }
+    },
+    "spill_half": {
+      "n": 189,
+      "diameter_m": 248.2023814,
+      "aspect": 2.90391325,
+      "axis_deg": 23.92984637,
+      "delta45_deg": 21.07015363,
+      "offset_m": 76.13255882,
+      "floor_from_centroid_deg": 197.00436319,
+      "ne_span_m": 395.97979746,
+      "cross_span_m": 203.64675298,
+      "deficit_m3": 918197.74838862
+    },
+    "wall_slope_deg": [
+      5.16816551,
+      32.19638027,
+      50.6233373
+    ],
+    "wall_slope_by_quadrant_p90": [
+      31.99764377,
+      7.94064674,
+      21.6617857,
+      33.79662717
+    ],
+    "high": {
+      "above_bg_m": 11.22000122,
+      "range_m": 417.61226036,
+      "bearing_deg": 306.43085812,
+      "area_plus10_m2": 4416,
+      "area_plus5_m2": 248640,
+      "area_plane_plus10_m2": 0,
+      "above_plane_m": 7.27803099,
+      "plane_drop_m": 47.0058302,
+      "plane_deg": 1.07951702
+    },
+    "compact_high_m": 6.77000427,
+    "isolated_peak_m": 0.55999756,
+    "peak_offset_e_n_z_m": [
+      64.0,
+      -688.0,
+      -213.38000488
+    ]
+  },
+  "candidates": [
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.773856,
+      "lon": -80.419792,
+      "pixel_m": 8.0,
+      "row": 1751,
+      "col": 3542,
+      "point_z_m": -262.82000732,
+      "point_id": 201386,
+      "point_u_m": 2.80999994,
+      "id": "C1",
+      "distances_km": {
+        "A3": 12.31132204,
+        "A4": 5.14797087,
+        "KW": 151.42558721,
+        "MS": 75.56349049,
+        "JS": 83.50529082,
+        "18a": 6.79346792,
+        "18b": 5.74220087,
+        "19a": 2.95043876,
+        "19b": 2.26877804,
+        "20a": 12.14357416,
+        "20b": 12.0384723,
+        "26a": 153.47575873,
+        "26b": 153.93065545
+      },
+      "hapc": true,
+      "input_diameter_m": 356.2,
+      "input_drop_m": 66.11,
+      "bottom_m": -262.82000732,
+      "bg_m": -194.67999268,
+      "drop_m": 68.14001465,
+      "bg_p10_p90_m": [
+        -205.11000061,
+        -190.16999817
+      ],
+      "bg_mb_frac": 0.83738698,
+      "alt_bg_m": [
+        -197.69999695,
+        -194.5
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "0": 7,
+            "29956": 280,
+            "138028": 3,
+            "201386": 95
+          },
+          "z_m": [
+            -262.82000732,
+            -248.94000244,
+            -197.11000061
+          ],
+          "u_m": [
+            5.86999989,
+            6.21999979,
+            23.12999916
+          ],
+          "u_anchor_m": [
+            2.92000008,
+            4.47999992,
+            4.92000008
+          ],
+          "u_by_id": {
+            "0": [
+              21.26000023,
+              23.06699944,
+              23.12999916
+            ],
+            "29956": [
+              5.9749999,
+              6.21050003,
+              6.23999977
+            ],
+            "138028": [
+              13.22999954,
+              13.22999954,
+              13.22999954
+            ],
+            "201386": [
+              2.92000008,
+              4.47999992,
+              4.92000008
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 1544,
+            "201386": 504
+          },
+          "z_m": [
+            -257.14001465,
+            -208.27500153,
+            -195.58000183
+          ],
+          "u_m": [
+            4.98999977,
+            5.98000002,
+            6.13000011
+          ],
+          "u_anchor_m": [
+            2.11999989,
+            4.16700008,
+            4.98000002
+          ],
+          "u_by_id": {
+            "29956": [
+              5.13999987,
+              6.01000023,
+              6.13000011
+            ],
+            "201386": [
+              2.11999989,
+              4.16700008,
+              4.98000002
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 2824,
+            "201386": 964
+          },
+          "z_m": [
+            -253.53999329,
+            -198.67999268,
+            -194.17999268
+          ],
+          "u_m": [
+            4.92000008,
+            5.73999977,
+            6.05000019
+          ],
+          "u_anchor_m": [
+            1.27999997,
+            2.96000004,
+            5.3499999
+          ],
+          "u_by_id": {
+            "29956": [
+              4.96999979,
+              5.78999996,
+              6.05000019
+            ],
+            "201386": [
+              1.27999997,
+              2.96000004,
+              5.3499999
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "29956": 13905,
+            "201386": 4618
+          },
+          "z_m": [
+            -238.83000183,
+            -194.67999268,
+            -186.6000061
+          ],
+          "u_m": [
+            4.86999989,
+            5.11000013,
+            5.76999998
+          ],
+          "u_anchor_m": [
+            1.36000001,
+            2.1500001,
+            3.28999996
+          ],
+          "u_by_id": {
+            "29956": [
+              4.88999987,
+              5.13000011,
+              5.76999998
+            ],
+            "201386": [
+              1.36000001,
+              2.1500001,
+              3.28999996
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 68.12001038,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 964,
+          "floor_n": 95,
+          "rim_median_minus_floor_min_m": 64.25500488
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 6144,
+          "abs_step_m": [
+            0.19999695,
+            5.86849594,
+            33.22000122
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 65.96969001
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 16,
+          "abs_step_m": [
+            6.59499359,
+            29.88000488,
+            30.54000854
+          ],
+          "nearest_m": 46.64761516,
+          "max_step_at_m": 50.59644256
+        },
+        "same_id": {
+          "n": 6120,
+          "abs_step_m": [
+            0.11000061,
+            4.25,
+            21.75999451
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 56.56854249
+        }
+      },
+      "nearest_other_m": 53.66563146,
+      "nearest_other_campaign_m": 1002.01397196,
+      "phase_fraction_500": 0.99934832,
+      "spill_m": {
+        "500": 19.63009832,
+        "750": 19.63003635,
+        "975": 19.63017745
+      },
+      "all_grid_spill975_m": 55.23025253,
+      "spill_excluding_gaps_m": 58.52050781,
+      "inner_anchor_gaps": 2,
+      "native_to_bg_ratio": 0.2880859,
+      "ne_sw_medians_m": [
+        -244.55999756,
+        -197.22999573,
+        -200.28999329,
+        -197.61999512
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 396,
+          "diameter_m": 359.27139058,
+          "aspect": 1.63936899,
+          "axis_deg": 33.6812034,
+          "delta45_deg": 11.3187966,
+          "offset_m": 144.9307854,
+          "floor_from_centroid_deg": 214.7577873,
+          "ne_span_m": 520.43059095,
+          "cross_span_m": 305.47012947,
+          "touches_limit": true
+        },
+        {
+          "n": 421,
+          "diameter_m": 370.43847691,
+          "aspect": 1.57594002,
+          "axis_deg": 35.12285653,
+          "delta45_deg": 9.87714347,
+          "offset_m": 149.69754791,
+          "floor_from_centroid_deg": 215.94181746,
+          "ne_span_m": 520.43059095,
+          "cross_span_m": 328.09754647,
+          "touches_limit": true
+        }
+      ],
+      "upsample_signed_median_m": 0.01500702,
+      "upsample_abs_errors_m": [
+        0.08499146,
+        4.3154953,
+        16.61000824
+      ],
+      "upsample_pairs": 6200,
+      "half": {
+        "n": 420,
+        "diameter_m": 369.99826466,
+        "aspect": 1.57618286,
+        "axis_deg": 34.85370421,
+        "delta45_deg": 10.14629579,
+        "offset_m": 150.09581822,
+        "floor_from_centroid_deg": 216.03806489,
+        "ne_span_m": 520.43059095,
+        "cross_span_m": 328.09754647,
+        "perimeter_neighbor_counts": {
+          "0": 2,
+          "201386": 118
+        },
+        "touches_limit": true,
+        "deficit_m3": 5160612.671875,
+        "high_u_fraction": 0.00238095,
+        "u_m": [
+          2.44500005,
+          4.21100004,
+          5.01999998
+        ],
+        "campaign_counts": {
+          "201386": 420
+        }
+      },
+      "spill_half": {
+        "n": 57,
+        "diameter_m": 136.30521427,
+        "aspect": 1.85929896,
+        "axis_deg": 59.69142135,
+        "delta45_deg": 14.69142135,
+        "offset_m": 43.78227561,
+        "floor_from_centroid_deg": 220.84035771,
+        "ne_span_m": 169.70562748,
+        "cross_span_m": 101.82337649,
+        "deficit_m3": 206589.39699161
+      },
+      "wall_slope_deg": [
+        11.9083975,
+        38.41206563,
+        54.35080082
+      ],
+      "wall_slope_by_quadrant_p90": [
+        33.89121795,
+        28.56893525,
+        41.0703119,
+        37.21767534
+      ],
+      "high": {
+        "above_bg_m": 1.63999939,
+        "range_m": 497.35299336,
+        "bearing_deg": 295.74070836,
+        "area_plus10_m2": 0,
+        "area_plus5_m2": 0,
+        "area_plane_plus10_m2": 0,
+        "above_plane_m": 0.63984155,
+        "plane_drop_m": 65.89996335,
+        "plane_deg": 0.49413569
+      },
+      "compact_high_m": 11.17999268,
+      "isolated_peak_m": 0.41999817,
+      "peak_offset_e_n_z_m": [
+        224.0,
+        -32.0,
+        -199.77999878
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Strong multibeam low with no substantial adjacent high. NE alignment and a small floor gap weaken the collapse claim.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. Small GMRT and generalization patch."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.736945,
+      "lon": -80.440848,
+      "pixel_m": 8.0,
+      "row": 2263,
+      "col": 3278,
+      "point_z_m": -242.27000427,
+      "point_id": 201386,
+      "point_u_m": 2.11999989,
+      "id": "C2",
+      "distances_km": {
+        "A3": 8.41007401,
+        "A4": 2.12555138,
+        "KW": 148.2194111,
+        "MS": 71.08163572,
+        "JS": 79.22017174,
+        "18a": 2.92127391,
+        "18b": 2.19268136,
+        "19a": 2.29438462,
+        "19b": 2.86353959,
+        "20a": 8.39054709,
+        "20b": 8.40638111,
+        "26a": 150.24287184,
+        "26b": 150.67391231
+      },
+      "hapc": true,
+      "input_diameter_m": 346.8,
+      "input_drop_m": 57.17,
+      "bottom_m": -242.27000427,
+      "bg_m": -185.74500275,
+      "drop_m": 56.52500153,
+      "bg_p10_p90_m": [
+        -195.88999939,
+        -178.88999939
+      ],
+      "bg_mb_frac": 1.0,
+      "alt_bg_m": [
+        -183.44000244,
+        -188.36999512
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "0": 1,
+            "29956": 276,
+            "201386": 96
+          },
+          "z_m": [
+            -242.27000427,
+            -233.03999329,
+            -185.1000061
+          ],
+          "u_m": [
+            5.53999996,
+            5.80000019,
+            22.67000008
+          ],
+          "u_anchor_m": [
+            2.33499992,
+            3.3499999,
+            3.79999995
+          ],
+          "u_by_id": {
+            "0": [
+              22.67000008,
+              22.67000008,
+              22.67000008
+            ],
+            "29956": [
+              5.6500001,
+              5.80999994,
+              5.82999992
+            ],
+            "201386": [
+              2.33499992,
+              3.3499999,
+              3.79999995
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "0": 9,
+            "29956": 1454,
+            "201386": 477
+          },
+          "z_m": [
+            -234.91999817,
+            -209.61500549,
+            -181.78999329
+          ],
+          "u_m": [
+            4.67999983,
+            5.57000017,
+            22.37999916
+          ],
+          "u_anchor_m": [
+            2.0,
+            3.25,
+            5.0999999
+          ],
+          "u_by_id": {
+            "0": [
+              20.93000031,
+              22.1239994,
+              22.37999916
+            ],
+            "29956": [
+              5.17999983,
+              5.57000017,
+              5.69000006
+            ],
+            "201386": [
+              2.0,
+              3.25,
+              5.0999999
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 2692,
+            "201386": 904
+          },
+          "z_m": [
+            -229.6000061,
+            -184.59999847,
+            -181.05000305
+          ],
+          "u_m": [
+            4.65999985,
+            5.30000019,
+            5.59000015
+          ],
+          "u_anchor_m": [
+            1.47000003,
+            2.42000008,
+            3.07999992
+          ],
+          "u_by_id": {
+            "29956": [
+              4.69000006,
+              5.34000015,
+              5.59000015
+            ],
+            "201386": [
+              1.47000003,
+              2.42000008,
+              3.07999992
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "29956": 16600,
+            "201386": 5520
+          },
+          "z_m": [
+            -215.74000549,
+            -185.74500275,
+            -176.3999939
+          ],
+          "u_m": [
+            4.63000011,
+            4.92999983,
+            5.30000019
+          ],
+          "u_anchor_m": [
+            1.32000005,
+            2.18000007,
+            4.38999987
+          ],
+          "u_by_id": {
+            "29956": [
+              4.71000004,
+              4.94999981,
+              5.30000019
+            ],
+            "201386": [
+              1.32000005,
+              2.18000007,
+              4.38999987
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 56.41999817,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 904,
+          "floor_n": 96,
+          "rim_median_minus_floor_min_m": 57.75000763
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 5822,
+          "abs_step_m": [
+            0.38500214,
+            4.31949234,
+            28.63999939
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 186.59046064
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 16,
+          "abs_step_m": [
+            5.88000488,
+            11.80249786,
+            14.20999146
+          ],
+          "nearest_m": 72.44308111,
+          "max_step_at_m": 80.0
+        },
+        "same_id": {
+          "n": 5822,
+          "abs_step_m": [
+            0.09500122,
+            3.64949417,
+            28.26998901
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 81.58431222
+        }
+      },
+      "nearest_other_m": 80.39900497,
+      "nearest_other_campaign_m": 1577.52210761,
+      "phase_fraction_500": 0.99869664,
+      "spill_m": {
+        "500": 12.29008693,
+        "750": 12.29002694,
+        "975": 12.29005191
+      },
+      "all_grid_spill975_m": 48.01019595,
+      "spill_excluding_gaps_m": 47.93014526,
+      "inner_anchor_gaps": 4,
+      "native_to_bg_ratio": 0.21742683,
+      "ne_sw_medians_m": [
+        -216.00999451,
+        -183.04499817,
+        -216.00999451,
+        -184.88000488
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 396,
+          "diameter_m": 359.27139058,
+          "aspect": 2.12787737,
+          "axis_deg": 159.62549111,
+          "delta45_deg": 65.37450889,
+          "offset_m": 92.09937717,
+          "floor_from_centroid_deg": 216.00519724,
+          "ne_span_m": 339.41125497,
+          "cross_span_m": 497.80317396,
+          "touches_limit": true
+        },
+        {
+          "n": 344,
+          "diameter_m": 334.85305325,
+          "aspect": 2.15605507,
+          "axis_deg": 157.90909062,
+          "delta45_deg": 67.09090938,
+          "offset_m": 85.09411327,
+          "floor_from_centroid_deg": 215.79251819,
+          "ne_span_m": 305.47012947,
+          "cross_span_m": 452.54833996,
+          "touches_limit": true
+        }
+      ],
+      "upsample_signed_median_m": 0.04499817,
+      "upsample_abs_errors_m": [
+        0.09500122,
+        2.68499756,
+        14.32498932
+      ],
+      "upsample_pairs": 5874,
+      "half": {
+        "n": 376,
+        "diameter_m": 350.08134143,
+        "aspect": 2.10731904,
+        "axis_deg": 158.84545696,
+        "delta45_deg": 66.15454304,
+        "offset_m": 88.37601259,
+        "floor_from_centroid_deg": 215.05982315,
+        "ne_span_m": 328.09754647,
+        "cross_span_m": 486.48946546,
+        "perimeter_neighbor_counts": {
+          "0": 2,
+          "29956": 1,
+          "201386": 110
+        },
+        "touches_limit": true,
+        "deficit_m3": 3750445.8125,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          2.16000009,
+          3.16250008,
+          4.21999979
+        ],
+        "campaign_counts": {
+          "201386": 376
+        }
+      },
+      "spill_half": {
+        "n": 34,
+        "diameter_m": 105.27239428,
+        "aspect": 1.4942093,
+        "axis_deg": 104.72209528,
+        "delta45_deg": 59.72209528,
+        "offset_m": 19.29985567,
+        "floor_from_centroid_deg": 271.39718103,
+        "ne_span_m": 90.50966799,
+        "cross_span_m": 113.13708499,
+        "deficit_m3": 79421.85398003
+      },
+      "wall_slope_deg": [
+        10.24179106,
+        36.11645255,
+        52.68749741
+      ],
+      "wall_slope_by_quadrant_p90": [
+        30.89166879,
+        12.42374347,
+        38.01371593,
+        36.39656653
+      ],
+      "high": {
+        "above_bg_m": 5.61499786,
+        "range_m": 498.89477849,
+        "bearing_deg": 254.18080605,
+        "area_plus10_m2": 0,
+        "area_plus5_m2": 25664,
+        "area_plane_plus10_m2": 0,
+        "above_plane_m": 6.90472909,
+        "plane_drop_m": 56.9846422,
+        "plane_deg": 0.53725231
+      },
+      "compact_high_m": 15.58000183,
+      "isolated_peak_m": 0.20999146,
+      "peak_offset_e_n_z_m": [
+        112.0,
+        -240.0,
+        -183.32000732
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Deep asymmetric low extending into a curved trough. Local generalization affects the wall and the escarpment-scour analog matters.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. Small generalization patch."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.782429,
+      "lon": -80.432097,
+      "pixel_m": 8.0,
+      "row": 1633,
+      "col": 3386,
+      "point_z_m": -257.69000244,
+      "point_id": 201386,
+      "point_u_m": 2.17000008,
+      "id": "C3",
+      "distances_km": {
+        "A3": 11.97230871,
+        "A4": 4.99061688,
+        "KW": 150.5225383,
+        "MS": 75.48960491,
+        "JS": 83.21488791,
+        "18a": 6.69753592,
+        "18b": 5.65082954,
+        "19a": 4.05035454,
+        "19b": 3.47891126,
+        "20a": 11.73428473,
+        "20b": 11.57550084,
+        "26a": 152.58274762,
+        "26b": 153.04690408
+      },
+      "hapc": true,
+      "input_diameter_m": 486.4,
+      "input_drop_m": 58.94,
+      "bottom_m": -257.69000244,
+      "bg_m": -199.41000366,
+      "drop_m": 58.27999878,
+      "bg_p10_p90_m": [
+        -211.92999268,
+        -189.72999573
+      ],
+      "bg_mb_frac": 0.96894213,
+      "alt_bg_m": [
+        -201.07000732,
+        -197.63999939
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "29956": 548,
+            "201386": 177
+          },
+          "z_m": [
+            -257.69000244,
+            -246.67999268,
+            -190.61000061
+          ],
+          "u_m": [
+            5.71000004,
+            6.0999999,
+            6.13999987
+          ],
+          "u_anchor_m": [
+            2.33999991,
+            3.29399996,
+            3.98000002
+          ],
+          "u_by_id": {
+            "29956": [
+              5.92000008,
+              6.11000013,
+              6.13999987
+            ],
+            "201386": [
+              2.33999991,
+              3.29399996,
+              3.98000002
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 2836,
+            "201386": 952
+          },
+          "z_m": [
+            -256.51000977,
+            -227.19499969,
+            -179.72000122
+          ],
+          "u_m": [
+            4.9000001,
+            5.98999977,
+            6.11999989
+          ],
+          "u_anchor_m": [
+            2.01999998,
+            3.18000007,
+            5.92000008
+          ],
+          "u_by_id": {
+            "29956": [
+              5.51999998,
+              6.01000023,
+              6.11999989
+            ],
+            "201386": [
+              2.01999998,
+              3.18000007,
+              5.92000008
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 5308,
+            "201386": 1764
+          },
+          "z_m": [
+            -244.75,
+            -202.375,
+            -187.77999878
+          ],
+          "u_m": [
+            4.94000006,
+            5.55999994,
+            5.88999987
+          ],
+          "u_anchor_m": [
+            1.60000002,
+            2.36999989,
+            3.13000011
+          ],
+          "u_by_id": {
+            "29956": [
+              5.03999996,
+              5.59649999,
+              5.88999987
+            ],
+            "201386": [
+              1.60000002,
+              2.36999989,
+              3.13000011
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "29956": 16085,
+            "201386": 5348
+          },
+          "z_m": [
+            -220.19000244,
+            -199.41000366,
+            -182.94999695
+          ],
+          "u_m": [
+            4.94999981,
+            5.28000021,
+            5.38000011
+          ],
+          "u_anchor_m": [
+            1.36000001,
+            2.20000005,
+            3.75
+          ],
+          "u_by_id": {
+            "29956": [
+              4.98000002,
+              5.30000019,
+              5.38000011
+            ],
+            "201386": [
+              1.36000001,
+              2.20000005,
+              3.75
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 58.24500275,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 1764,
+          "floor_n": 177,
+          "rim_median_minus_floor_min_m": 55.19999695
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 11464,
+          "abs_step_m": [
+            0.55000305,
+            4.46849976,
+            34.72000122
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 232.55106966
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 11464,
+          "abs_step_m": [
+            0.27999878,
+            3.60848618,
+            17.19000244
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 243.83601047
+        }
+      },
+      "nearest_other_m": 733.64841716,
+      "nearest_other_campaign_m": null,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 31.36003513,
+        "750": 40.69017798,
+        "975": 40.69029891
+      },
+      "all_grid_spill975_m": 48.73019085,
+      "spill_excluding_gaps_m": 58.60061646,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.69818634,
+      "ne_sw_medians_m": [
+        -241.02000427,
+        -187.47000122,
+        -249.38000488,
+        -211.46000671
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 699,
+          "diameter_m": 477.32439398,
+          "aspect": 1.99930342,
+          "axis_deg": 140.10495289,
+          "delta45_deg": 84.89504711,
+          "offset_m": 112.16907851,
+          "floor_from_centroid_deg": 232.10348159,
+          "ne_span_m": 362.03867197,
+          "cross_span_m": 690.13621844,
+          "touches_limit": false
+        },
+        {
+          "n": 768,
+          "diameter_m": 500.32897219,
+          "aspect": 1.92959899,
+          "axis_deg": 140.37492246,
+          "delta45_deg": 84.62507754,
+          "offset_m": 120.61542312,
+          "floor_from_centroid_deg": 231.50093048,
+          "ne_span_m": 395.97979746,
+          "cross_span_m": 724.07734394,
+          "touches_limit": false
+        }
+      ],
+      "upsample_signed_median_m": 0.09000397,
+      "upsample_abs_errors_m": [
+        0.22999573,
+        3.23424988,
+        18.82500458
+      ],
+      "upsample_pairs": 11584,
+      "half": {
+        "n": 727,
+        "diameter_m": 486.7906718,
+        "aspect": 1.97990251,
+        "axis_deg": 140.42899483,
+        "delta45_deg": 84.57100517,
+        "offset_m": 116.22598675,
+        "floor_from_centroid_deg": 231.39610658,
+        "ne_span_m": 373.35238047,
+        "cross_span_m": 701.44992694,
+        "perimeter_neighbor_counts": {
+          "201386": 168
+        },
+        "touches_limit": false,
+        "deficit_m3": 7902537.58984375,
+        "high_u_fraction": 0.00550206,
+        "u_m": [
+          2.11999989,
+          3.17400007,
+          5.92000008
+        ],
+        "campaign_counts": {
+          "201386": 727
+        }
+      },
+      "spill_half": {
+        "n": 479,
+        "diameter_m": 395.13254224,
+        "aspect": 2.26793088,
+        "axis_deg": 143.76934061,
+        "delta45_deg": 81.23065939,
+        "offset_m": 94.26475839,
+        "floor_from_centroid_deg": 236.49012499,
+        "ne_span_m": 305.47012947,
+        "cross_span_m": 610.94025895,
+        "deficit_m3": 3629660.71764839
+      },
+      "wall_slope_deg": [
+        10.30069324,
+        38.15382053,
+        54.38715756
+      ],
+      "wall_slope_by_quadrant_p90": [
+        29.30461075,
+        14.02849148,
+        41.34412801,
+        40.84711073
+      ],
+      "high": {
+        "above_bg_m": 18.24000549,
+        "range_m": 150.30635382,
+        "bearing_deg": 205.20112365,
+        "area_plus10_m2": 65344,
+        "area_plus5_m2": 139392,
+        "area_plane_plus10_m2": 55680,
+        "above_plane_m": 16.92492276,
+        "plane_drop_m": 59.8603473,
+        "plane_deg": 0.18455393
+      },
+      "compact_high_m": 25.27999878,
+      "isolated_peak_m": 8.27999878,
+      "peak_offset_e_n_z_m": [
+        112.0,
+        -272.0,
+        -185.58999634
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Steep and deep like Marathon, but tightly coupled to a southwest high. Either process could dominate.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": true,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. No source boundary in nominal footprint other than upsampling."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.744468,
+      "lon": -80.443346,
+      "pixel_m": 8.0,
+      "row": 2159,
+      "col": 3246,
+      "point_z_m": -215.74000549,
+      "point_id": 201386,
+      "point_u_m": 1.32000005,
+      "id": "C4",
+      "distances_km": {
+        "A3": 8.54262374,
+        "A4": 1.66961353,
+        "KW": 148.20749917,
+        "MS": 71.54236415,
+        "JS": 79.56963025,
+        "18a": 2.94534786,
+        "18b": 1.99734338,
+        "19a": 2.26398533,
+        "19b": 2.65315131,
+        "20a": 8.46267919,
+        "20b": 8.43268875,
+        "26a": 150.23817976,
+        "26b": 150.67565195
+      },
+      "hapc": true,
+      "input_diameter_m": 293.3,
+      "input_drop_m": 31.93,
+      "bottom_m": -215.74000549,
+      "bg_m": -184.30999756,
+      "drop_m": 31.43000793,
+      "bg_p10_p90_m": [
+        -192.91000366,
+        -179.15900269
+      ],
+      "bg_mb_frac": 0.99954792,
+      "alt_bg_m": [
+        -183.82000732,
+        -186.72000122
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "29956": 192,
+            "201386": 69
+          },
+          "z_m": [
+            -215.74000549,
+            -210.25,
+            -184.03999329
+          ],
+          "u_m": [
+            5.1500001,
+            5.28999996,
+            5.30000019
+          ],
+          "u_anchor_m": [
+            1.79999995,
+            2.6420001,
+            2.98000002
+          ],
+          "u_by_id": {
+            "29956": [
+              5.19000006,
+              5.28999996,
+              5.30000019
+            ],
+            "201386": [
+              1.79999995,
+              2.6420001,
+              2.98000002
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 1036,
+            "201386": 352
+          },
+          "z_m": [
+            -214.19000244,
+            -191.99500275,
+            -181.42999268
+          ],
+          "u_m": [
+            4.71000004,
+            5.17999983,
+            5.26999998
+          ],
+          "u_anchor_m": [
+            1.84500003,
+            2.92050008,
+            3.74000001
+          ],
+          "u_by_id": {
+            "29956": [
+              4.82999992,
+              5.19999981,
+              5.26999998
+            ],
+            "201386": [
+              1.84500003,
+              2.92050008,
+              3.74000001
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 1928,
+            "201386": 628
+          },
+          "z_m": [
+            -208.6000061,
+            -184.80000305,
+            -180.41999817
+          ],
+          "u_m": [
+            4.67000008,
+            5.03999996,
+            5.17000008
+          ],
+          "u_anchor_m": [
+            1.38,
+            2.4000001,
+            4.38999987
+          ],
+          "u_by_id": {
+            "29956": [
+              4.69000006,
+              5.05999994,
+              5.17000008
+            ],
+            "201386": [
+              1.38,
+              2.4000001,
+              4.38999987
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "28685": 1053,
+            "29956": 13564,
+            "201385": 3030,
+            "201386": 4463
+          },
+          "z_m": [
+            -242.27000427,
+            -184.30999756,
+            -176.49000549
+          ],
+          "u_m": [
+            4.63999987,
+            5.01999998,
+            5.82999992
+          ],
+          "u_anchor_m": [
+            1.32000005,
+            2.22000003,
+            3.66000009
+          ],
+          "u_by_id": {
+            "28685": [
+              1.55999994,
+              2.26399999,
+              2.70000005
+            ],
+            "29956": [
+              4.69999981,
+              5.30999994,
+              5.82999992
+            ],
+            "201385": [
+              4.65999985,
+              4.80999994,
+              4.88000011
+            ],
+            "201386": [
+              1.26999998,
+              2.19000006,
+              3.66000009
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 31.3400116,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 628,
+          "floor_n": 69,
+          "rim_median_minus_floor_min_m": 30.88500214
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 4136,
+          "abs_step_m": [
+            0.42999268,
+            3.8350029,
+            19.16999817
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 45.254834
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 4128,
+          "abs_step_m": [
+            0.18000793,
+            2.70000687,
+            10.66000366
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 281.36808632
+        }
+      },
+      "nearest_other_m": 839.39025489,
+      "nearest_other_campaign_m": 615.74020496,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 27.77002388,
+        "750": 28.95005293,
+        "975": 28.95005293
+      },
+      "all_grid_spill975_m": 28.98004596,
+      "spill_excluding_gaps_m": 28.95050049,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.92109595,
+      "ne_sw_medians_m": [
+        -200.55999756,
+        -182.57000732,
+        -184.92999268,
+        -185.83999634
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 277,
+          "diameter_m": 300.47955437,
+          "aspect": 1.15820594,
+          "axis_deg": 93.50548474,
+          "delta45_deg": 48.50548474,
+          "offset_m": 99.09910344,
+          "floor_from_centroid_deg": 230.77168606,
+          "ne_span_m": 407.29350596,
+          "cross_span_m": 362.03867197,
+          "touches_limit": false
+        },
+        {
+          "n": 241,
+          "diameter_m": 280.27448502,
+          "aspect": 1.09125852,
+          "axis_deg": 93.43767599,
+          "delta45_deg": 48.43767599,
+          "offset_m": 92.68470665,
+          "floor_from_centroid_deg": 229.21174131,
+          "ne_span_m": 384.66608897,
+          "cross_span_m": 350.72496347,
+          "touches_limit": false
+        }
+      ],
+      "upsample_signed_median_m": 0.07500839,
+      "upsample_abs_errors_m": [
+        0.17500305,
+        3.12500038,
+        9.61499786
+      ],
+      "upsample_pairs": 4200,
+      "half": {
+        "n": 274,
+        "diameter_m": 298.84797912,
+        "aspect": 1.15113141,
+        "axis_deg": 92.93726153,
+        "delta45_deg": 47.93726153,
+        "offset_m": 99.3495946,
+        "floor_from_centroid_deg": 231.2034479,
+        "ne_span_m": 407.29350596,
+        "cross_span_m": 362.03867197,
+        "perimeter_neighbor_counts": {
+          "201386": 110
+        },
+        "touches_limit": false,
+        "deficit_m3": 1528437.9453125,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          1.90999997,
+          2.76049999,
+          3.25999999
+        ],
+        "campaign_counts": {
+          "201386": 274
+        }
+      },
+      "spill_half": {
+        "n": 241,
+        "diameter_m": 280.27448502,
+        "aspect": 1.09125852,
+        "axis_deg": 93.43767599,
+        "delta45_deg": 48.43767599,
+        "offset_m": 92.68470665,
+        "floor_from_centroid_deg": 229.21174131,
+        "ne_span_m": 384.66608897,
+        "cross_span_m": 350.72496347,
+        "deficit_m3": 1237885.81334305
+      },
+      "wall_slope_deg": [
+        6.83834755,
+        29.12223185,
+        40.90830402
+      ],
+      "wall_slope_by_quadrant_p90": [
+        15.22712163,
+        21.55245946,
+        30.66432445,
+        28.12857203
+      ],
+      "high": {
+        "above_bg_m": 6.28999329,
+        "range_m": 496.58030569,
+        "bearing_deg": 272.7702158,
+        "area_plus10_m2": 0,
+        "area_plus5_m2": 16000,
+        "area_plane_plus10_m2": 0,
+        "above_plane_m": 2.8461361,
+        "plane_drop_m": 32.59449493,
+        "plane_deg": 0.33743633
+      },
+      "compact_high_m": 7.98001099,
+      "isolated_peak_m": 0.45999146,
+      "peak_offset_e_n_z_m": [
+        96.0,
+        -96.0,
+        -182.33000183
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Compact and mostly closed without a large high. Strongly offset floor and uneven walls leave origin unresolved.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. No source boundary in nominal footprint other than upsampling."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.773773,
+      "lon": -80.435777,
+      "pixel_m": 8.0,
+      "row": 1753,
+      "col": 3340,
+      "point_z_m": -222.80999756,
+      "point_id": 201386,
+      "point_u_m": 1.27999997,
+      "id": "C5",
+      "distances_km": {
+        "A3": 11.04875321,
+        "A4": 3.99513767,
+        "KW": 149.87909352,
+        "MS": 74.51348244,
+        "JS": 82.29404592,
+        "18a": 5.69993829,
+        "18b": 4.64775754,
+        "19a": 3.28835002,
+        "19b": 2.82446349,
+        "20a": 10.83355323,
+        "20b": 10.6939326,
+        "26a": 151.93302598,
+        "26b": 152.39144602
+      },
+      "hapc": true,
+      "input_diameter_m": 347.4,
+      "input_drop_m": 28.98,
+      "bottom_m": -222.80999756,
+      "bg_m": -193.97000122,
+      "drop_m": 28.83999634,
+      "bg_p10_p90_m": [
+        -202.49000549,
+        -187.66999817
+      ],
+      "bg_mb_frac": 1.0,
+      "alt_bg_m": [
+        -198.27500153,
+        -193.52000427
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "29956": 276,
+            "201386": 97
+          },
+          "z_m": [
+            -222.80999756,
+            -218.57000732,
+            -189.11000061
+          ],
+          "u_m": [
+            5.26999998,
+            5.42999983,
+            5.44000006
+          ],
+          "u_anchor_m": [
+            1.66999996,
+            2.51599998,
+            2.96000004
+          ],
+          "u_by_id": {
+            "29956": [
+              5.36000013,
+              5.42999983,
+              5.44000006
+            ],
+            "201386": [
+              1.66999996,
+              2.51599998,
+              2.96000004
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 1460,
+            "201386": 480
+          },
+          "z_m": [
+            -219.75,
+            -208.09500122,
+            -188.08999634
+          ],
+          "u_m": [
+            4.88999987,
+            5.32000017,
+            5.38999987
+          ],
+          "u_anchor_m": [
+            1.30999994,
+            2.47050003,
+            3.53999996
+          ],
+          "u_by_id": {
+            "29956": [
+              5.1500001,
+              5.32050016,
+              5.38999987
+            ],
+            "201386": [
+              1.30999994,
+              2.47050003,
+              3.53999996
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 2732,
+            "201386": 904
+          },
+          "z_m": [
+            -212.52999878,
+            -201.04499817,
+            -188.63999939
+          ],
+          "u_m": [
+            4.9000001,
+            5.15999985,
+            5.23999977
+          ],
+          "u_anchor_m": [
+            1.27999997,
+            2.26849998,
+            4.94999981
+          ],
+          "u_by_id": {
+            "29956": [
+              5.01999998,
+              5.15999985,
+              5.23999977
+            ],
+            "201386": [
+              1.27999997,
+              2.26849998,
+              4.94999981
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "29956": 16600,
+            "201386": 5520
+          },
+          "z_m": [
+            -237.75,
+            -193.97000122,
+            -179.72000122
+          ],
+          "u_m": [
+            4.84000015,
+            5.07999992,
+            5.67000008
+          ],
+          "u_anchor_m": [
+            1.25,
+            2.23000002,
+            5.1500001
+          ],
+          "u_by_id": {
+            "29956": [
+              4.86999989,
+              5.07999992,
+              5.67000008
+            ],
+            "201386": [
+              1.25,
+              2.23000002,
+              5.1500001
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 28.69999695,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 904,
+          "floor_n": 97,
+          "rim_median_minus_floor_min_m": 21.59999084
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 5860,
+          "abs_step_m": [
+            0.3500061,
+            2.38000488,
+            16.36000061
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 71.55417528
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 5864,
+          "abs_step_m": [
+            0.17999268,
+            1.80999756,
+            7.53999329
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 225.42404486
+        }
+      },
+      "nearest_other_m": 1618.49312634,
+      "nearest_other_campaign_m": 1577.52210761,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 18.31001157,
+        "750": 19.15009769,
+        "975": 19.15005018
+      },
+      "all_grid_spill975_m": 19.20002026,
+      "spill_excluding_gaps_m": 19.15005018,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.66401015,
+      "ne_sw_medians_m": [
+        -209.52999878,
+        -193.16999817,
+        -193.69999695,
+        -207.86000061
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 282,
+          "diameter_m": 303.17933507,
+          "aspect": 1.71896007,
+          "axis_deg": 122.14307924,
+          "delta45_deg": 77.14307924,
+          "offset_m": 66.28859144,
+          "floor_from_centroid_deg": 218.60619639,
+          "ne_span_m": 271.52900398,
+          "cross_span_m": 395.97979746,
+          "touches_limit": false
+        },
+        {
+          "n": 388,
+          "diameter_m": 355.62387082,
+          "aspect": 1.73682922,
+          "axis_deg": 109.61086185,
+          "delta45_deg": 64.61086185,
+          "offset_m": 89.90598649,
+          "floor_from_centroid_deg": 228.94262918,
+          "ne_span_m": 373.35238047,
+          "cross_span_m": 452.54833996,
+          "touches_limit": false
+        }
+      ],
+      "upsample_signed_median_m": 0.07499695,
+      "upsample_abs_errors_m": [
+        0.15000153,
+        1.85225487,
+        8.18000031
+      ],
+      "upsample_pairs": 5952,
+      "half": {
+        "n": 382,
+        "diameter_m": 352.86348856,
+        "aspect": 1.73534624,
+        "axis_deg": 110.3020241,
+        "delta45_deg": 65.3020241,
+        "offset_m": 88.24065317,
+        "floor_from_centroid_deg": 228.75267282,
+        "ne_span_m": 362.03867197,
+        "cross_span_m": 452.54833996,
+        "perimeter_neighbor_counts": {
+          "201386": 122
+        },
+        "touches_limit": false,
+        "deficit_m3": 1929461.64453125,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          1.32000005,
+          2.43000007,
+          3.1400001
+        ],
+        "campaign_counts": {
+          "201386": 382
+        }
+      },
+      "spill_half": {
+        "n": 167,
+        "diameter_m": 233.3099591,
+        "aspect": 1.9949124,
+        "axis_deg": 110.22017901,
+        "delta45_deg": 65.22017901,
+        "offset_m": 48.66320844,
+        "floor_from_centroid_deg": 240.2551187,
+        "ne_span_m": 203.64675298,
+        "cross_span_m": 305.47012947,
+        "deficit_m3": 584342.7302838
+      },
+      "wall_slope_deg": [
+        4.69940152,
+        21.02816399,
+        37.70383395
+      ],
+      "wall_slope_by_quadrant_p90": [
+        11.60252368,
+        9.22347378,
+        27.69771998,
+        16.93736795
+      ],
+      "high": {
+        "above_bg_m": 7.43000793,
+        "range_m": 498.31716808,
+        "bearing_deg": 185.52754015,
+        "area_plus10_m2": 0,
+        "area_plus5_m2": 24576,
+        "area_plane_plus10_m2": 0,
+        "above_plane_m": 6.73251921,
+        "plane_drop_m": 27.19876651,
+        "plane_deg": 0.39963308
+      },
+      "compact_high_m": 9.53999329,
+      "isolated_peak_m": 4.42999268,
+      "peak_offset_e_n_z_m": [
+        -112.0,
+        192.0,
+        -193.02000427
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Moderate closure, strongly unequal walls, low extending laterally and a compact positive return. No diagnostic collapse evidence.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": true,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. No source boundary in nominal footprint other than upsampling."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.73828,
+      "lon": -80.491156,
+      "pixel_m": 8.0,
+      "row": 2247,
+      "col": 2642,
+      "point_z_m": -215.94000244,
+      "point_id": 28685,
+      "point_u_m": 1.34000003,
+      "id": "C6",
+      "distances_km": {
+        "A3": 4.31839834,
+        "A4": 3.25913485,
+        "KW": 143.37430466,
+        "MS": 67.93459471,
+        "JS": 75.50813423,
+        "18a": 2.30544189,
+        "18b": 2.91873582,
+        "19a": 7.14878034,
+        "19b": 7.4880956,
+        "20a": 4.02619091,
+        "20b": 3.85559931,
+        "26a": 145.41107077,
+        "26b": 145.85428612
+      },
+      "hapc": true,
+      "input_diameter_m": 489.6,
+      "input_drop_m": 33.91,
+      "bottom_m": -215.94000244,
+      "bg_m": -184.69999695,
+      "drop_m": 31.24000549,
+      "bg_p10_p90_m": [
+        -201.69000244,
+        -167.71000671
+      ],
+      "bg_mb_frac": 0.96482821,
+      "alt_bg_m": [
+        -188.33000183,
+        -182.72999573
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "28685": 185,
+            "201385": 564
+          },
+          "z_m": [
+            -215.94000244,
+            -212.6000061,
+            -199.55999756
+          ],
+          "u_m": [
+            5.21999979,
+            5.30000019,
+            5.30999994
+          ],
+          "u_anchor_m": [
+            1.39999998,
+            2.04599996,
+            2.4000001
+          ],
+          "u_by_id": {
+            "28685": [
+              1.39999998,
+              2.04599996,
+              2.4000001
+            ],
+            "201385": [
+              5.23999977,
+              5.30000019,
+              5.30999994
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "28685": 830,
+            "29956": 465,
+            "201385": 2415,
+            "201386": 138
+          },
+          "z_m": [
+            -213.50999451,
+            -198.41999817,
+            -169.02000427
+          ],
+          "u_m": [
+            4.63000011,
+            5.19999981,
+            5.26000023
+          ],
+          "u_anchor_m": [
+            1.37,
+            2.52949997,
+            3.54999995
+          ],
+          "u_by_id": {
+            "28685": [
+              1.40999997,
+              2.61650002,
+              3.54999995
+            ],
+            "29956": [
+              4.53999996,
+              4.98000002,
+              5.05999994
+            ],
+            "201385": [
+              5.01999998,
+              5.21000004,
+              5.26000023
+            ],
+            "201386": [
+              1.255,
+              2.16000009,
+              2.44000006
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "28685": 1187,
+            "29956": 1857,
+            "201385": 3519,
+            "201386": 609
+          },
+          "z_m": [
+            -205.78999329,
+            -191.07500458,
+            -167.32000732
+          ],
+          "u_m": [
+            4.51999998,
+            5.03999996,
+            5.11000013
+          ],
+          "u_anchor_m": [
+            1.28999996,
+            2.20000005,
+            2.70000005
+          ],
+          "u_by_id": {
+            "28685": [
+              1.24000001,
+              2.18000007,
+              2.69000006
+            ],
+            "29956": [
+              4.88999987,
+              5.07999992,
+              5.0999999
+            ],
+            "201385": [
+              4.61000013,
+              4.98999977,
+              5.11000013
+            ],
+            "201386": [
+              1.44000006,
+              2.22600002,
+              2.70000005
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "28685": 1913,
+            "29956": 10373,
+            "201385": 5637,
+            "201386": 3419
+          },
+          "z_m": [
+            -210.83999634,
+            -184.69999695,
+            -165.52999878
+          ],
+          "u_m": [
+            4.46999979,
+            5.03999996,
+            5.19999981
+          ],
+          "u_anchor_m": [
+            1.35000002,
+            2.44000006,
+            4.61000013
+          ],
+          "u_by_id": {
+            "28685": [
+              1.28999996,
+              2.26999998,
+              3.1500001
+            ],
+            "29956": [
+              4.78999996,
+              5.05999994,
+              5.19999981
+            ],
+            "201385": [
+              4.67000008,
+              4.92999983,
+              5.0
+            ],
+            "201386": [
+              1.38,
+              2.61099989,
+              4.61000013
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 31.27999878,
+      "campaign_only": {
+        "W00406": {
+          "rim_n": 1187,
+          "floor_n": 185,
+          "rim_median_minus_floor_min_m": 35.61000061
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 11729,
+          "abs_step_m": [
+            0.33999634,
+            2.62999878,
+            11.8500061
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 163.16862443
+        },
+        "campaign": {
+          "n": 215,
+          "abs_step_m": [
+            0.88999939,
+            5.49100189,
+            9.62998962
+          ],
+          "nearest_m": 184.17383093,
+          "max_step_at_m": 202.38577025
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 11563,
+          "abs_step_m": [
+            0.18998718,
+            2.26899109,
+            6.77000427
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 169.70562748
+        }
+      },
+      "nearest_other_m": 646.46732323,
+      "nearest_other_campaign_m": 192.16659439,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 18.30000945,
+        "750": 18.30012512,
+        "975": 18.30001739
+      },
+      "all_grid_spill975_m": 18.37006973,
+      "spill_excluding_gaps_m": 18.30062866,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.58578791,
+      "ne_sw_medians_m": [
+        -206.63000488,
+        -176.91999817,
+        -204.74000549,
+        -201.19999695
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 571,
+          "diameter_m": 431.41286918,
+          "aspect": 1.35674384,
+          "axis_deg": 148.07181327,
+          "delta45_deg": 76.92818673,
+          "offset_m": 93.11745704,
+          "floor_from_centroid_deg": 219.01524325,
+          "ne_span_m": 373.35238047,
+          "cross_span_m": 497.80317396,
+          "touches_limit": false
+        },
+        {
+          "n": 732,
+          "diameter_m": 488.46177411,
+          "aspect": 1.27231069,
+          "axis_deg": 150.38435886,
+          "delta45_deg": 74.61564114,
+          "offset_m": 114.54329845,
+          "floor_from_centroid_deg": 220.29414202,
+          "ne_span_m": 452.54833996,
+          "cross_span_m": 554.37171645,
+          "touches_limit": false
+        }
+      ],
+      "upsample_signed_median_m": 0.01999664,
+      "upsample_abs_errors_m": [
+        0.13498688,
+        1.39500427,
+        5.92500305
+      ],
+      "upsample_pairs": 11540,
+      "campaign_step_residual": {
+        "n": 68,
+        "signed_median_m": 0.15248489,
+        "abs_m": [
+          0.71500397,
+          3.69275055,
+          7.71998596
+        ]
+      },
+      "half": {
+        "n": 672,
+        "diameter_m": 468.01489865,
+        "aspect": 1.3182118,
+        "axis_deg": 151.10207078,
+        "delta45_deg": 73.89792922,
+        "offset_m": 105.26660086,
+        "floor_from_centroid_deg": 219.24472789,
+        "ne_span_m": 418.60721446,
+        "cross_span_m": 520.43059095,
+        "perimeter_neighbor_counts": {
+          "28685": 138
+        },
+        "touches_limit": false,
+        "deficit_m3": 3905444.3671875,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          1.30999994,
+          2.17450007,
+          3.05999994
+        ],
+        "campaign_counts": {
+          "28685": 672
+        }
+      },
+      "spill_half": {
+        "n": 348,
+        "diameter_m": 336.79424663,
+        "aspect": 1.69267993,
+        "axis_deg": 144.4828865,
+        "delta45_deg": 80.5171135,
+        "offset_m": 66.04427666,
+        "floor_from_centroid_deg": 220.08645554,
+        "ne_span_m": 260.21529548,
+        "cross_span_m": 429.92092296,
+        "deficit_m3": 1195785.00821716
+      },
+      "wall_slope_deg": [
+        5.09010586,
+        25.328456,
+        35.00594913
+      ],
+      "wall_slope_by_quadrant_p90": [
+        22.14623735,
+        7.64580463,
+        21.97577593,
+        27.44227308
+      ],
+      "high": {
+        "above_bg_m": 16.94000244,
+        "range_m": 497.61028928,
+        "bearing_deg": 323.49855888,
+        "area_plus10_m2": 214848,
+        "area_plus5_m2": 290432,
+        "area_plane_plus10_m2": 74752,
+        "above_plane_m": 16.14005518,
+        "plane_drop_m": 31.70773229,
+        "plane_deg": 1.33464946
+      },
+      "compact_high_m": 8.49000549,
+      "isolated_peak_m": 1.13999939,
+      "peak_offset_e_n_z_m": [
+        336.0,
+        -144.0,
+        -189.83000183
+      ],
+      "verdict": "CURRENT_SCOUR_MOAT_KILLED",
+      "reason": "Broad elevated northwest flank and limited closure. The low persists in W00406 alone. Prefer flank scour. Using detrended area moves C6 to ambiguous.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. Cross-survey seam in flank."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.712525,
+      "lon": -80.481137,
+      "pixel_m": 8.0,
+      "row": 2603,
+      "col": 2770,
+      "point_z_m": -217.57000732,
+      "point_id": 201386,
+      "point_u_m": 1.48000002,
+      "id": "C7",
+      "distances_km": {
+        "A3": 3.7214554,
+        "A4": 4.20933187,
+        "KW": 143.56510835,
+        "MS": 66.36731339,
+        "JS": 74.36351699,
+        "18a": 2.50716663,
+        "18b": 3.54514789,
+        "19a": 7.18315015,
+        "19b": 7.74589584,
+        "20a": 3.87281077,
+        "20b": 4.04260685,
+        "26a": 145.57588216,
+        "26b": 145.99601578
+      },
+      "hapc": true,
+      "input_diameter_m": 323.0,
+      "input_drop_m": 22.22,
+      "bottom_m": -217.57000732,
+      "bg_m": -195.63999939,
+      "drop_m": 21.93000793,
+      "bg_p10_p90_m": [
+        -204.81399841,
+        -187.08999634
+      ],
+      "bg_mb_frac": 0.94254069,
+      "alt_bg_m": [
+        -195.25,
+        -196.41000366
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "29956": 244,
+            "201386": 81
+          },
+          "z_m": [
+            -217.57000732,
+            -213.61999512,
+            -199.00999451
+          ],
+          "u_m": [
+            5.21999979,
+            5.34000015,
+            5.34000015
+          ],
+          "u_anchor_m": [
+            2.27999997,
+            2.75,
+            3.06999993
+          ],
+          "u_by_id": {
+            "29956": [
+              5.26000023,
+              5.34000015,
+              5.34000015
+            ],
+            "201386": [
+              2.27999997,
+              2.75,
+              3.06999993
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 1260,
+            "201386": 416
+          },
+          "z_m": [
+            -216.36000061,
+            -205.68000031,
+            -177.8500061
+          ],
+          "u_m": [
+            5.05999994,
+            5.28000021,
+            5.32000017
+          ],
+          "u_anchor_m": [
+            2.25,
+            2.66250008,
+            3.45000005
+          ],
+          "u_by_id": {
+            "29956": [
+              5.11000013,
+              5.28999996,
+              5.32000017
+            ],
+            "201386": [
+              2.25,
+              2.66250008,
+              3.45000005
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 2352,
+            "201386": 784
+          },
+          "z_m": [
+            -211.82000732,
+            -200.02500153,
+            -178.19999695
+          ],
+          "u_m": [
+            4.88000011,
+            5.13000011,
+            5.23000002
+          ],
+          "u_anchor_m": [
+            1.505,
+            2.68000007,
+            3.9000001
+          ],
+          "u_by_id": {
+            "29956": [
+              4.98999977,
+              5.13999987,
+              5.23000002
+            ],
+            "201386": [
+              1.505,
+              2.68000007,
+              3.9000001
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "29956": 15620,
+            "201386": 5229
+          },
+          "z_m": [
+            -223.88000488,
+            -195.63999939,
+            -181.58999634
+          ],
+          "u_m": [
+            4.8499999,
+            5.11999989,
+            5.46999979
+          ],
+          "u_anchor_m": [
+            1.41999996,
+            2.48600001,
+            3.93000007
+          ],
+          "u_by_id": {
+            "29956": [
+              4.90999985,
+              5.13999987,
+              5.46999979
+            ],
+            "201386": [
+              1.41999996,
+              2.48600001,
+              3.93000007
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 21.88000488,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 784,
+          "floor_n": 81,
+          "rim_median_minus_floor_min_m": 17.42001343
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 5056,
+          "abs_step_m": [
+            0.52000427,
+            2.57500458,
+            10.08000183
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 81.58431222
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 5056,
+          "abs_step_m": [
+            0.28000641,
+            2.10250092,
+            4.6000061
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 60.92618485
+        }
+      },
+      "nearest_other_m": 779.62042046,
+      "nearest_other_campaign_m": null,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 18.29010417,
+        "750": 18.29010417,
+        "975": 18.29010417
+      },
+      "all_grid_spill975_m": 18.29010417,
+      "spill_excluding_gaps_m": 18.29071045,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.83402178,
+      "ne_sw_medians_m": [
+        -205.24000549,
+        -181.6000061,
+        -209.41999817,
+        -205.11000061
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 328,
+          "diameter_m": 326.97305408,
+          "aspect": 1.58658645,
+          "axis_deg": 128.41687512,
+          "delta45_deg": 83.41687512,
+          "offset_m": 86.95809845,
+          "floor_from_centroid_deg": 273.11921289,
+          "ne_span_m": 282.84271247,
+          "cross_span_m": 429.92092296,
+          "touches_limit": false
+        },
+        {
+          "n": 307,
+          "diameter_m": 316.33280307,
+          "aspect": 1.62031081,
+          "axis_deg": 128.36277562,
+          "delta45_deg": 83.36277562,
+          "offset_m": 84.36690451,
+          "floor_from_centroid_deg": 273.36438224,
+          "ne_span_m": 260.21529548,
+          "cross_span_m": 407.29350596,
+          "touches_limit": false
+        }
+      ],
+      "upsample_signed_median_m": 0.08000183,
+      "upsample_abs_errors_m": [
+        0.22499847,
+        2.10499001,
+        5.04000092
+      ],
+      "upsample_pairs": 5136,
+      "half": {
+        "n": 323,
+        "diameter_m": 324.47131071,
+        "aspect": 1.61453369,
+        "axis_deg": 129.12996049,
+        "delta45_deg": 84.12996049,
+        "offset_m": 85.02360344,
+        "floor_from_centroid_deg": 273.03910458,
+        "ne_span_m": 282.84271247,
+        "cross_span_m": 429.92092296,
+        "perimeter_neighbor_counts": {
+          "201386": 96
+        },
+        "touches_limit": false,
+        "deficit_m3": 1279792.67578125,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          2.32999992,
+          2.66000009,
+          3.06999993
+        ],
+        "campaign_counts": {
+          "201386": 323
+        }
+      },
+      "spill_half": {
+        "n": 243,
+        "diameter_m": 281.43504686,
+        "aspect": 1.50210691,
+        "axis_deg": 126.67148317,
+        "delta45_deg": 81.67148317,
+        "offset_m": 89.52040263,
+        "floor_from_centroid_deg": 279.22676652,
+        "ne_span_m": 248.90158698,
+        "cross_span_m": 362.03867197,
+        "deficit_m3": 811054.9720377
+      },
+      "wall_slope_deg": [
+        4.85620623,
+        19.44036591,
+        27.85838556
+      ],
+      "wall_slope_by_quadrant_p90": [
+        5.57947268,
+        7.0815998,
+        21.54639686,
+        18.09406164
+      ],
+      "high": {
+        "above_bg_m": 17.52999878,
+        "range_m": 182.42806802,
+        "bearing_deg": 217.87498365,
+        "area_plus10_m2": 44992,
+        "area_plus5_m2": 158912,
+        "area_plane_plus10_m2": 98880,
+        "above_plane_m": 19.00194005,
+        "plane_drop_m": 21.55069256,
+        "plane_deg": 0.5157626
+      },
+      "compact_high_m": 6.98001099,
+      "isolated_peak_m": 1.11000061,
+      "peak_offset_e_n_z_m": [
+        -96.0,
+        -144.0,
+        -178.11000061
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Southwest high and transverse depression favor scour, but substantial closure leaves a mixed origin viable.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. No source boundary in nominal footprint other than upsampling."
+    },
+    {
+      "tile": "BF2HB2K7",
+      "lat": 24.726754,
+      "lon": -80.501328,
+      "pixel_m": 8.0,
+      "row": 2407,
+      "col": 2514,
+      "point_z_m": -206.05999756,
+      "point_id": 201386,
+      "point_u_m": 1.21000004,
+      "id": "C8",
+      "distances_km": {
+        "A3": 2.6787825,
+        "A4": 4.66704188,
+        "KW": 142.02714834,
+        "MS": 66.29490087,
+        "JS": 73.88579864,
+        "18a": 3.30087455,
+        "18b": 4.19093743,
+        "19a": 8.42059041,
+        "19b": 8.83514993,
+        "20a": 2.40339537,
+        "20b": 2.28070054,
+        "26a": 144.05597538,
+        "26b": 144.49216448
+      },
+      "hapc": true,
+      "input_diameter_m": 712.5,
+      "input_drop_m": 24.58,
+      "bottom_m": -206.05999756,
+      "bg_m": -183.03999329,
+      "drop_m": 23.02000427,
+      "bg_p10_p90_m": [
+        -197.25,
+        -171.17999268
+      ],
+      "bg_mb_frac": 1.0,
+      "alt_bg_m": [
+        -175.30999756,
+        -185.52999878
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "29956": 1180,
+            "201386": 385
+          },
+          "z_m": [
+            -206.05999756,
+            -197.58999634,
+            -166.1499939
+          ],
+          "u_m": [
+            4.86000013,
+            5.07999992,
+            5.11000013
+          ],
+          "u_anchor_m": [
+            1.29999995,
+            2.08799992,
+            2.54999995
+          ],
+          "u_by_id": {
+            "29956": [
+              4.94000006,
+              5.09000015,
+              5.11000013
+            ],
+            "201386": [
+              1.29999995,
+              2.08799992,
+              2.54999995
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 6124,
+            "201386": 2048
+          },
+          "z_m": [
+            -205.3999939,
+            -177.91999817,
+            -162.08000183
+          ],
+          "u_m": [
+            4.40999985,
+            4.94999981,
+            5.0999999
+          ],
+          "u_anchor_m": [
+            1.42999995,
+            2.32649993,
+            3.72000003
+          ],
+          "u_by_id": {
+            "29956": [
+              4.55999994,
+              4.98000002,
+              5.0999999
+            ],
+            "201386": [
+              1.42999995,
+              2.32649993,
+              3.72000003
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 11400,
+            "201386": 3788
+          },
+          "z_m": [
+            -200.58000183,
+            -177.46000671,
+            -162.5
+          ],
+          "u_m": [
+            4.44999981,
+            4.88999987,
+            5.0
+          ],
+          "u_anchor_m": [
+            1.28999996,
+            2.30999994,
+            3.66000009
+          ],
+          "u_by_id": {
+            "29956": [
+              4.53999996,
+              4.9000001,
+              5.0
+            ],
+            "201386": [
+              1.28999996,
+              2.30999994,
+              3.66000009
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "28685": 279,
+            "29956": 15854,
+            "201385": 746,
+            "201386": 5241
+          },
+          "z_m": [
+            -205.02000427,
+            -183.03999329,
+            -166.55999756
+          ],
+          "u_m": [
+            4.53999996,
+            4.96000004,
+            5.09000015
+          ],
+          "u_anchor_m": [
+            1.21000004,
+            2.29999995,
+            4.51999998
+          ],
+          "u_by_id": {
+            "28685": [
+              1.91999996,
+              2.21000004,
+              2.81999993
+            ],
+            "29956": [
+              4.67000008,
+              4.98000002,
+              5.09000015
+            ],
+            "201385": [
+              4.4000001,
+              4.57499993,
+              4.61999989
+            ],
+            "201386": [
+              1.21000004,
+              2.29999995,
+              4.51999998
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 22.97000122,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 3788,
+          "floor_n": 385,
+          "rim_median_minus_floor_min_m": 28.52500153
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 24740,
+          "abs_step_m": [
+            0.30999756,
+            1.72000122,
+            12.42999268
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 222.27910383
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 24752,
+          "abs_step_m": [
+            0.11000061,
+            1.71000671,
+            7.49000549
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 218.50400454
+        }
+      },
+      "nearest_other_m": null,
+      "nearest_other_campaign_m": 789.36936855,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 7.51007282,
+        "750": 7.83001091,
+        "975": 7.83001091
+      },
+      "all_grid_spill975_m": 7.88000648,
+      "spill_excluding_gaps_m": 7.83001091,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.34013942,
+      "ne_sw_medians_m": [
+        -194.00999451,
+        -176.02000427,
+        -194.91999817,
+        -169.27999878
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 3904,
+          "diameter_m": 1128.05414709,
+          "aspect": 1.59387938,
+          "axis_deg": 40.06697579,
+          "delta45_deg": 4.93302421,
+          "offset_m": 498.62584379,
+          "floor_from_centroid_deg": 311.61676168,
+          "ne_span_m": 1753.62481734,
+          "cross_span_m": 1199.25310089,
+          "touches_limit": true
+        },
+        {
+          "n": 1399,
+          "diameter_m": 675.28001859,
+          "aspect": 1.69057293,
+          "axis_deg": 163.60181424,
+          "delta45_deg": 61.39818576,
+          "offset_m": 549.25509211,
+          "floor_from_centroid_deg": 347.42253709,
+          "ne_span_m": 1029.54747341,
+          "cross_span_m": 1176.62568389,
+          "touches_limit": true
+        }
+      ],
+      "upsample_signed_median_m": 0.03500366,
+      "upsample_abs_errors_m": [
+        0.09999847,
+        0.90999603,
+        6.03500366
+      ],
+      "upsample_pairs": 24932,
+      "half": {
+        "n": 1869,
+        "diameter_m": 780.51219435,
+        "aspect": 1.26918902,
+        "axis_deg": 158.14605477,
+        "delta45_deg": 66.85394523,
+        "offset_m": 552.96880939,
+        "floor_from_centroid_deg": 340.48758764,
+        "ne_span_m": 1086.1160159,
+        "cross_span_m": 1187.93939239,
+        "perimeter_neighbor_counts": {
+          "201386": 402
+        },
+        "touches_limit": true,
+        "deficit_m3": 7177462.36328125,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          1.21000004,
+          2.25,
+          3.47000003
+        ],
+        "campaign_counts": {
+          "201386": 1869
+        }
+      },
+      "spill_half": {
+        "n": 116,
+        "diameter_m": 194.44824895,
+        "aspect": 4.54003497,
+        "axis_deg": 5.62031682,
+        "delta45_deg": 39.37968318,
+        "offset_m": 58.46356224,
+        "floor_from_centroid_deg": 356.34777722,
+        "ne_span_m": 316.78383797,
+        "cross_span_m": 248.90158698,
+        "deficit_m3": 171740.55873984
+      },
+      "wall_slope_deg": [
+        2.54225033,
+        19.7418646,
+        34.35484138
+      ],
+      "wall_slope_by_quadrant_p90": [
+        23.47089672,
+        5.42794378,
+        13.02443904,
+        26.76837937
+      ],
+      "high": {
+        "above_bg_m": 20.27999878,
+        "range_m": 417.91865237,
+        "bearing_deg": 264.50767544,
+        "area_plus10_m2": 296832,
+        "area_plus5_m2": 377024,
+        "area_plane_plus10_m2": 289728,
+        "above_plane_m": 22.12336602,
+        "plane_drop_m": 21.31227905,
+        "plane_deg": 0.96346972
+      },
+      "compact_high_m": 7.78999329,
+      "isolated_peak_m": 2.58999634,
+      "peak_offset_e_n_z_m": [
+        816.0,
+        -480.0,
+        -187.83999634
+      ],
+      "verdict": "CURRENT_SCOUR_MOAT_KILLED",
+      "reason": "Open southward trough alongside a high ridge. The large nominal footprint is not an individual closed sink.",
+      "detrended_area_verdict": "CURRENT_SCOUR_MOAT_KILLED",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. No source boundary in nominal footprint other than upsampling."
+    },
+    {
+      "tile": "BF2H62K6",
+      "lat": 24.357248,
+      "lon": -81.831149,
+      "pixel_m": 8.0,
+      "row": 1293,
+      "col": 882,
+      "point_z_m": -207.50999451,
+      "point_id": 201386,
+      "point_u_m": 1.24000001,
+      "id": "C9",
+      "distances_km": {
+        "A3": 138.64975516,
+        "A4": 145.42485491,
+        "KW": 1.62241368,
+        "MS": 94.73555603,
+        "JS": 81.19624176,
+        "18a": 144.10227558,
+        "18b": 145.00209945,
+        "19a": 149.23670063,
+        "19b": 149.64170974,
+        "20a": 138.62159052,
+        "20b": 138.59907558,
+        "26a": 3.2417903,
+        "26b": 3.87803748
+      },
+      "hapc": false,
+      "input_diameter_m": 275.6,
+      "input_drop_m": 15.0,
+      "bottom_m": -207.50999451,
+      "bg_m": -192.71000671,
+      "drop_m": 14.79998779,
+      "bg_p10_p90_m": [
+        -202.3500061,
+        -187.58999634
+      ],
+      "bg_mb_frac": 1.0,
+      "alt_bg_m": [
+        -192.6000061,
+        -193.52000427
+      ],
+      "zones": {
+        "floor": {
+          "ids": {
+            "29956": 180,
+            "201386": 61
+          },
+          "z_m": [
+            -207.50999451,
+            -206.27999878,
+            -201.86999512
+          ],
+          "u_m": [
+            5.11000013,
+            5.13999987,
+            5.13999987
+          ],
+          "u_anchor_m": [
+            1.25999999,
+            1.48000002,
+            1.75999999
+          ],
+          "u_by_id": {
+            "29956": [
+              5.11999989,
+              5.13999987,
+              5.13999987
+            ],
+            "201386": [
+              1.25999999,
+              1.48000002,
+              1.75999999
+            ]
+          }
+        },
+        "wall": {
+          "ids": {
+            "29956": 920,
+            "201386": 296
+          },
+          "z_m": [
+            -206.63000488,
+            -200.07000732,
+            -187.0
+          ],
+          "u_m": [
+            4.96999979,
+            5.09000015,
+            5.13000011
+          ],
+          "u_anchor_m": [
+            1.32000005,
+            2.44250005,
+            2.78999996
+          ],
+          "u_by_id": {
+            "29956": [
+              4.98999977,
+              5.0999999,
+              5.13000011
+            ],
+            "201386": [
+              1.32000005,
+              2.44250005,
+              2.78999996
+            ]
+          }
+        },
+        "rim": {
+          "ids": {
+            "29956": 1688,
+            "201386": 584
+          },
+          "z_m": [
+            -202.61999512,
+            -193.27999878,
+            -185.30000305
+          ],
+          "u_m": [
+            4.80999994,
+            4.98999977,
+            5.05999994
+          ],
+          "u_anchor_m": [
+            1.36500001,
+            2.40850009,
+            3.99000001
+          ],
+          "u_by_id": {
+            "29956": [
+              4.86000013,
+              4.98999977,
+              5.05999994
+            ],
+            "201386": [
+              1.36500001,
+              2.40850009,
+              3.99000001
+            ]
+          }
+        },
+        "outer": {
+          "ids": {
+            "29956": 16600,
+            "201386": 5520
+          },
+          "z_m": [
+            -208.27999878,
+            -192.71000671,
+            -182.11000061
+          ],
+          "u_m": [
+            4.80999994,
+            5.05999994,
+            5.15999985
+          ],
+          "u_anchor_m": [
+            1.24000001,
+            2.19000006,
+            4.07999992
+          ],
+          "u_by_id": {
+            "29956": [
+              4.8499999,
+              5.07999992,
+              5.15999985
+            ],
+            "201386": [
+              1.24000001,
+              2.19000006,
+              4.07999992
+            ]
+          }
+        }
+      },
+      "anchor_drop_m": 14.76499176,
+      "campaign_only": {
+        "W00424": {
+          "rim_n": 584,
+          "floor_n": 61,
+          "rim_median_minus_floor_min_m": 14.03499603
+        }
+      },
+      "edges": {
+        "id": {
+          "n": 3664,
+          "abs_step_m": [
+            0.37998962,
+            2.00699387,
+            7.82000732
+          ],
+          "nearest_m": 0.0,
+          "max_step_at_m": 214.66252584
+        },
+        "campaign": {
+          "n": 0
+        },
+        "external": {
+          "n": 0
+        },
+        "same_id": {
+          "n": 3656,
+          "abs_step_m": [
+            0.22000122,
+            1.55000305,
+            3.74000549
+          ],
+          "nearest_m": 8.0,
+          "max_step_at_m": 211.35751702
+        }
+      },
+      "nearest_other_m": null,
+      "nearest_other_campaign_m": null,
+      "phase_fraction_500": 1.0,
+      "spill_m": {
+        "500": 13.12999346,
+        "750": 13.63000977,
+        "975": 13.67005815
+      },
+      "all_grid_spill975_m": 13.75006174,
+      "spill_excluding_gaps_m": 13.67005815,
+      "inner_anchor_gaps": 0,
+      "native_to_bg_ratio": 0.92365334,
+      "ne_sw_medians_m": [
+        -198.6499939,
+        -190.27999878,
+        -199.22000122,
+        -194.50999451
+      ],
+      "axis_sensitivity": [
+        {
+          "n": 244,
+          "diameter_m": 282.01353677,
+          "aspect": 1.458362,
+          "axis_deg": 76.69461599,
+          "delta45_deg": 31.69461599,
+          "offset_m": 41.35340053,
+          "floor_from_centroid_deg": 245.75154187,
+          "ne_span_m": 305.47012947,
+          "cross_span_m": 271.52900398,
+          "touches_limit": false
+        },
+        {
+          "n": 224,
+          "diameter_m": 270.20852772,
+          "aspect": 1.47485539,
+          "axis_deg": 75.68895316,
+          "delta45_deg": 30.68895316,
+          "offset_m": 40.21701336,
+          "floor_from_centroid_deg": 248.53873297,
+          "ne_span_m": 305.47012947,
+          "cross_span_m": 260.21529548,
+          "touches_limit": false
+        }
+      ],
+      "upsample_signed_median_m": 0.05500031,
+      "upsample_abs_errors_m": [
+        0.16250229,
+        1.70925713,
+        3.91000366
+      ],
+      "upsample_pairs": 3724,
+      "half": {
+        "n": 241,
+        "diameter_m": 280.27448502,
+        "aspect": 1.4578953,
+        "axis_deg": 75.10538085,
+        "delta45_deg": 30.10538085,
+        "offset_m": 41.53120304,
+        "floor_from_centroid_deg": 246.34439995,
+        "ne_span_m": 305.47012947,
+        "cross_span_m": 271.52900398,
+        "perimeter_neighbor_counts": {
+          "201386": 82
+        },
+        "touches_limit": false,
+        "deficit_m3": 658810.4765625,
+        "high_u_fraction": 0.0,
+        "u_m": [
+          1.23000002,
+          1.88999999,
+          2.75
+        ],
+        "campaign_counts": {
+          "201386": 241
+        }
+      },
+      "spill_half": {
+        "n": 216,
+        "diameter_m": 265.33950679,
+        "aspect": 1.51006192,
+        "axis_deg": 74.85106719,
+        "delta45_deg": 29.85106719,
+        "offset_m": 40.78280657,
+        "floor_from_centroid_deg": 251.13723309,
+        "ne_span_m": 305.47012947,
+        "cross_span_m": 260.21529548,
+        "deficit_m3": 547198.41065335
+      },
+      "wall_slope_deg": [
+        4.1110646,
+        11.24555299,
+        18.02767475
+      ],
+      "wall_slope_by_quadrant_p90": [
+        9.18096923,
+        4.91872228,
+        11.79452186,
+        11.78309552
+      ],
+      "high": {
+        "above_bg_m": 7.29000854,
+        "range_m": 226.41554717,
+        "bearing_deg": 237.99461679,
+        "area_plus10_m2": 0,
+        "area_plus5_m2": 61056,
+        "area_plane_plus10_m2": 0,
+        "above_plane_m": 9.02558402,
+        "plane_drop_m": 14.05081081,
+        "plane_deg": 0.40074465
+      },
+      "compact_high_m": 4.25,
+      "isolated_peak_m": 0.53999329,
+      "peak_offset_e_n_z_m": [
+        -112.0,
+        176.0,
+        -193.44000244
+      ],
+      "verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "reason": "Closed but shallow low next to a modest southwest rise. Weak slopes and modest relief are non-diagnostic.",
+      "detrended_area_verdict": "REAL_KARST_OR_SCOUR_AMBIGUOUS",
+      "anthropogenic_peak_flag": false,
+      "prior_art": "No individual match established among checked sites. Novelty unverified.",
+      "anthropogenic": "Borrow and platform unlikely. Wreck scour unconfirmed and not excluded.",
+      "artifact": "Multibeam-supported low. No source boundary in nominal footprint other than upsampling."
+    }
+  ],
+  "marathon": {
+    "tile": "BF2H92K5",
+    "lat": 24.2555,
+    "lon": -80.9045,
+    "pixel_m": 8.0,
+    "row": 623,
+    "col": 1216,
+    "point_z_m": -525.23999023,
+    "point_id": 29956,
+    "point_u_m": 11.5,
+    "id": "MS",
+    "distances_km": {
+      "A3": 63.61407516,
+      "A4": 70.51929139,
+      "KW": 96.27888457,
+      "MS": 0.00219991,
+      "JS": 13.54591053,
+      "18a": 68.82106154,
+      "18b": 69.87814466,
+      "19a": 73.25680614,
+      "19b": 73.90907061,
+      "20a": 63.93891112,
+      "20b": 64.18226771,
+      "26a": 97.65231566,
+      "26b": 97.62208575
+    },
+    "hapc": true,
+    "recenter_east_m": -80.0,
+    "recenter_north_m": 40.0,
+    "bottom_m": -526.90002441,
+    "bg_m": -465.86999512,
+    "drop_m": 61.0300293,
+    "bg_p10_p90_m": [
+      -481.92999268,
+      -456.42001343
+    ],
+    "bg_mb_frac": 1.0,
+    "alt_bg_m": [
+      -466.07998657,
+      -468.07000732
+    ],
+    "zones": {
+      "floor": {
+        "ids": {
+          "29956": 1116,
+          "201386": 373
+        },
+        "z_m": [
+          -526.90002441,
+          -515.02001953,
+          -470.66000366
+        ],
+        "u_m": [
+          11.10000038,
+          11.5,
+          11.52000046
+        ],
+        "u_anchor_m": [
+          3.08999991,
+          5.41399994,
+          6.32999992
+        ],
+        "u_by_id": {
+          "29956": [
+            11.28999996,
+            11.51000023,
+            11.52000046
+          ],
+          "201386": [
+            3.08999991,
+            5.41399994,
+            6.32999992
+          ]
+        }
+      },
+      "wall": {
+        "ids": {
+          "29956": 5924,
+          "201386": 1988
+        },
+        "z_m": [
+          -526.67999268,
+          -470.10998535,
+          -458.54998779
+        ],
+        "u_m": [
+          10.34000015,
+          10.94999981,
+          11.52999973
+        ],
+        "u_anchor_m": [
+          2.56999993,
+          4.13649995,
+          6.88999987
+        ],
+        "u_by_id": {
+          "29956": [
+            10.39999962,
+            11.05000019,
+            11.52999973
+          ],
+          "201386": [
+            2.56999993,
+            4.13649995,
+            6.88999987
+          ]
+        }
+      },
+      "rim": {
+        "ids": {
+          "29956": 11020,
+          "201386": 3644
+        },
+        "z_m": [
+          -529.80999756,
+          -465.98999023,
+          -454.33999634
+        ],
+        "u_m": [
+          10.25,
+          10.72000027,
+          11.59000015
+        ],
+        "u_anchor_m": [
+          2.58999991,
+          3.77849997,
+          6.07999992
+        ],
+        "u_by_id": {
+          "29956": [
+            10.31000042,
+            10.77999973,
+            11.59000015
+          ],
+          "201386": [
+            2.58999991,
+            3.77849997,
+            6.07999992
+          ]
+        }
+      },
+      "outer": {
+        "ids": {
+          "29956": 16600,
+          "201386": 5520
+        },
+        "z_m": [
+          -518.65002441,
+          -465.86999512,
+          -450.01998901
+        ],
+        "u_m": [
+          10.22999954,
+          10.68000031,
+          11.35000038
+        ],
+        "u_anchor_m": [
+          2.5999999,
+          3.20000005,
+          6.23000002
+        ],
+        "u_by_id": {
+          "29956": [
+            10.31000042,
+            10.69999981,
+            11.35000038
+          ],
+          "201386": [
+            2.5999999,
+            3.20000005,
+            6.23000002
+          ]
+        }
+      }
+    },
+    "anchor_drop_m": 60.99002075,
+    "campaign_only": {
+      "W00424": {
+        "rim_n": 3644,
+        "floor_n": 373,
+        "rim_median_minus_floor_min_m": 60.86502075
+      }
+    },
+    "edges": {
+      "id": {
+        "n": 23868,
+        "abs_step_m": [
+          0.28997803,
+          2.72002106,
+          42.99002075
+        ],
+        "nearest_m": 0.0,
+        "max_step_at_m": 181.01933598
+      },
+      "campaign": {
+        "n": 0
+      },
+      "external": {
+        "n": 0
+      },
+      "same_id": {
+        "n": 23912,
+        "abs_step_m": [
+          0.1499939,
+          2.22449188,
+          20.77999878
+        ],
+        "nearest_m": 8.0,
+        "max_step_at_m": 175.4536976
+      }
+    },
+    "nearest_other_m": null,
+    "nearest_other_campaign_m": null,
+    "phase_fraction_500": 1.0,
+    "spill_m": {
+      "500": 35.97006753,
+      "750": 41.17018936,
+      "975": 41.1701449
+    },
+    "all_grid_spill975_m": 41.27017871,
+    "spill_excluding_gaps_m": 41.1701449,
+    "inner_anchor_gaps": 0,
+    "native_to_bg_ratio": 0.67458832,
+    "ne_sw_medians_m": [
+      -499.52999878,
+      -471.42999268,
+      -505.83999634,
+      -475.58999634
+    ],
+    "axis_sensitivity": [
+      {
+        "n": 412,
+        "diameter_m": 366.45752996,
+        "aspect": 1.59385184,
+        "axis_deg": 98.54144155,
+        "delta45_deg": 53.54144155,
+        "offset_m": 85.77818857,
+        "floor_from_centroid_deg": 262.32479119,
+        "ne_span_m": 373.35238047,
+        "cross_span_m": 407.29350596,
+        "touches_limit": false
+      },
+      {
+        "n": 400,
+        "diameter_m": 361.08133347,
+        "aspect": 1.57292329,
+        "axis_deg": 99.14246966,
+        "delta45_deg": 54.14246966,
+        "offset_m": 82.58396939,
+        "floor_from_centroid_deg": 262.51355517,
+        "ne_span_m": 362.03867197,
+        "cross_span_m": 407.29350596,
+        "touches_limit": false
+      }
+    ],
+    "upsample_signed_median_m": 0.03999329,
+    "upsample_abs_errors_m": [
+      0.12498474,
+      1.52323303,
+      21.64500427
+    ],
+    "upsample_pairs": 24088,
+    "half": {
+      "n": 413,
+      "diameter_m": 366.90199044,
+      "aspect": 1.59979168,
+      "axis_deg": 98.4480662,
+      "delta45_deg": 53.4480662,
+      "offset_m": 85.26855391,
+      "floor_from_centroid_deg": 262.27117875,
+      "ne_span_m": 373.35238047,
+      "cross_span_m": 407.29350596,
+      "perimeter_neighbor_counts": {
+        "201386": 111
+      },
+      "touches_limit": false,
+      "deficit_m3": 5121803.09375,
+      "high_u_fraction": 0.09443099,
+      "u_m": [
+        3.00999999,
+        5.30999994,
+        6.88999987
+      ],
+      "campaign_counts": {
+        "201386": 413
+      }
+    },
+    "spill_half": {
+      "n": 314,
+      "diameter_m": 319.91887654,
+      "aspect": 1.41103353,
+      "axis_deg": 108.45013263,
+      "delta45_deg": 63.45013263,
+      "offset_m": 67.94374727,
+      "floor_from_centroid_deg": 267.37792621,
+      "ne_span_m": 282.84271247,
+      "cross_span_m": 350.72496347,
+      "deficit_m3": 2623457.06007826
+    },
+    "wall_slope_deg": [
+      10.62137555,
+      40.50749487,
+      57.09085442
+    ],
+    "wall_slope_by_quadrant_p90": [
+      31.13169002,
+      24.33857196,
+      44.82872433,
+      30.14979747
+    ],
+    "high": {
+      "above_bg_m": 9.66998291,
+      "range_m": 498.89477849,
+      "bearing_deg": 344.18080605,
+      "area_plus10_m2": 0,
+      "area_plus5_m2": 51456,
+      "area_plane_plus10_m2": 0,
+      "above_plane_m": 5.717848,
+      "plane_drop_m": 60.69501924,
+      "plane_deg": 0.82987359
+    },
+    "compact_high_m": 12.58999634,
+    "isolated_peak_m": 0.22998047,
+    "peak_offset_e_n_z_m": [
+      224.0,
+      -208.0,
+      -471.73001099
+    ]
+  },
+  "calibration": [
+    {
+      "tile": "BF2GX2KG",
+      "lat": 27.0,
+      "lon": -83.3,
+      "pixel_m": 8.0,
+      "row": 28,
+      "col": 1323,
+      "point_z_m": -46.11999893,
+      "point_id": 47865,
+      "point_u_m": 1.91999996,
+      "name": "Amberjack Hole (WFS)",
+      "offset_km": 0.0,
+      "valid": 31602,
+      "total": 63001,
+      "square_min_med_max_m": [
+        -46.11999893,
+        -46.11999893,
+        -44.31999969
+      ],
+      "drop_m": 0.0,
+      "box200_counts": {
+        "47865": 1322
+      },
+      "box1000_counts": {
+        "47863": 5,
+        "47865": 31597
+      },
+      "surveys_box200": [
+        "H08013.interpolated"
+      ],
+      "radial": {
+        "50": {
+          "n": 67,
+          "total": 121,
+          "min_med_max_m": [
+            -46.11999893,
+            -46.11999893,
+            -46.11999893
+          ],
+          "counts": {
+            "47865": 67
+          },
+          "u_m": [
+            1.91999996,
+            1.91999996,
+            1.91999996
+          ]
+        },
+        "200": {
+          "n": 1002,
+          "total": 1961,
+          "min_med_max_m": [
+            -46.11999893,
+            -46.11999893,
+            -46.11999893
+          ],
+          "counts": {
+            "47865": 1002
+          },
+          "u_m": [
+            1.91999996,
+            1.91999996,
+            1.91999996
+          ]
+        },
+        "1000": {
+          "n": 24639,
+          "total": 49077,
+          "min_med_max_m": [
+            -46.11999893,
+            -46.11999893,
+            -44.84000015
+          ],
+          "counts": {
+            "47863": 3,
+            "47865": 24636
+          },
+          "u_m": [
+            1.91999996,
+            1.91999996,
+            1.91999996
+          ]
+        }
+      },
+      "matches": true,
+      "coordinate_source": "calibration_results.json"
+    },
+    {
+      "tile": "BF2GZ2KG",
+      "lat": 26.8012,
+      "lon": -83.082,
+      "pixel_m": 8.0,
+      "row": 2761,
+      "col": 251,
+      "point_z_m": -38.84000015,
+      "point_id": 47865,
+      "point_u_m": 1.76999998,
+      "name": "Green Banana (WFS)",
+      "offset_km": 0.0,
+      "valid": 63001,
+      "total": 63001,
+      "square_min_med_max_m": [
+        -38.84999847,
+        -38.84000015,
+        -37.93999863
+      ],
+      "drop_m": 0.00999832,
+      "box200_counts": {
+        "47865": 2601
+      },
+      "box1000_counts": {
+        "47863": 8,
+        "47865": 62993
+      },
+      "surveys_box200": [
+        "H08013.interpolated"
+      ],
+      "radial": {
+        "50": {
+          "n": 121,
+          "total": 121,
+          "min_med_max_m": [
+            -38.84000015,
+            -38.84000015,
+            -38.84000015
+          ],
+          "counts": {
+            "47865": 121
+          },
+          "u_m": [
+            1.76999998,
+            1.76999998,
+            1.76999998
+          ]
+        },
+        "200": {
+          "n": 1961,
+          "total": 1961,
+          "min_med_max_m": [
+            -38.84000015,
+            -38.84000015,
+            -38.84000015
+          ],
+          "counts": {
+            "47865": 1961
+          },
+          "u_m": [
+            1.76999998,
+            1.76999998,
+            1.76999998
+          ]
+        },
+        "1000": {
+          "n": 49077,
+          "total": 49077,
+          "min_med_max_m": [
+            -38.84999847,
+            -38.84000015,
+            -38.27000046
+          ],
+          "counts": {
+            "47863": 6,
+            "47865": 49071
+          },
+          "u_m": [
+            1.76999998,
+            1.76999998,
+            1.76999998
+          ]
+        }
+      },
+      "matches": true,
+      "coordinate_source": "calibration_results.json"
+    },
+    {
+      "tile": "BH4S457J",
+      "lat": 28.4293,
+      "lon": -82.7091,
+      "pixel_m": 4.0,
+      "row": 1972,
+      "col": 398,
+      "point_z_m": -1.88,
+      "point_id": 98062,
+      "point_u_m": 0.98000002,
+      "name": "Jewfish Sink (WFS)",
+      "offset_km": 0.0,
+      "valid": 185212,
+      "total": 251001,
+      "square_min_med_max_m": [
+        -2.96000004,
+        -1.49000001,
+        -0.63
+      ],
+      "drop_m": 1.47000003,
+      "box200_counts": {
+        "98062": 10201
+      },
+      "box1000_counts": {
+        "98062": 185212
+      },
+      "surveys_box200": [
+        "2020_ngs_topobathyDEM_michael_J1219754tR0_C5"
+      ],
+      "radial": {
+        "50": {
+          "n": 489,
+          "total": 489,
+          "min_med_max_m": [
+            -1.96000004,
+            -1.88,
+            -1.74000001
+          ],
+          "counts": {
+            "98062": 489
+          },
+          "u_m": [
+            0.98000002,
+            0.98000002,
+            0.98000002
+          ]
+        },
+        "200": {
+          "n": 7845,
+          "total": 7845,
+          "min_med_max_m": [
+            -2.16000009,
+            -1.86000001,
+            -1.38999999
+          ],
+          "counts": {
+            "98062": 7845
+          },
+          "u_m": [
+            0.98000002,
+            0.98000002,
+            0.99000001
+          ]
+        },
+        "1000": {
+          "n": 155404,
+          "total": 196321,
+          "min_med_max_m": [
+            -2.96000004,
+            -1.51999998,
+            -0.63
+          ],
+          "counts": {
+            "98062": 155404
+          },
+          "u_m": [
+            0.99000001,
+            0.99000001,
+            1.0
+          ]
+        }
+      },
+      "matches": true,
+      "coordinate_source": "calibration_results.json"
+    },
+    {
+      "tile": "BF2GX2KH",
+      "lat": 27.2874,
+      "lon": -83.1603,
+      "pixel_m": 8.0,
+      "row": 232,
+      "col": 3047,
+      "point_z_m": -33.33000183,
+      "point_id": 49511,
+      "point_u_m": 1.65999997,
+      "name": "Amberjack Hole (WFS)",
+      "offset_km": 34.72627478,
+      "valid": 63001,
+      "total": 63001,
+      "square_min_med_max_m": [
+        -33.91999817,
+        -33.41999817,
+        -32.63000107
+      ],
+      "drop_m": 0.5,
+      "box200_counts": {
+        "49511": 2601
+      },
+      "box1000_counts": {
+        "49487": 9,
+        "49511": 62992
+      },
+      "surveys_box200": [
+        "H07793.interpolated"
+      ],
+      "radial": {
+        "50": {
+          "n": 121,
+          "total": 121,
+          "min_med_max_m": [
+            -33.38000107,
+            -33.33000183,
+            -33.29000092
+          ],
+          "counts": {
+            "49511": 121
+          },
+          "u_m": [
+            1.65999997,
+            1.65999997,
+            1.65999997
+          ]
+        },
+        "200": {
+          "n": 1961,
+          "total": 1961,
+          "min_med_max_m": [
+            -33.54000092,
+            -33.34999847,
+            -33.16999817
+          ],
+          "counts": {
+            "49511": 1961
+          },
+          "u_m": [
+            1.65999997,
+            1.66999996,
+            1.66999996
+          ]
+        },
+        "1000": {
+          "n": 49077,
+          "total": 49077,
+          "min_med_max_m": [
+            -33.91999817,
+            -33.43999863,
+            -32.72999954
+          ],
+          "counts": {
+            "49487": 7,
+            "49511": 49070
+          },
+          "u_m": [
+            1.66999996,
+            1.66999996,
+            1.66999996
+          ]
+        }
+      },
+      "coordinate_source": "USGS"
+    },
+    {
+      "tile": "BC25Z26M",
+      "lat": 27.13712,
+      "lon": -83.43993,
+      "pixel_m": 16.0,
+      "row": 3284,
+      "col": 3594,
+      "point_z_m": -46.86000061,
+      "point_id": 47865,
+      "point_u_m": 1.92999995,
+      "name": "Green Banana (WFS)",
+      "offset_km": 51.46065337,
+      "valid": 15625,
+      "total": 15625,
+      "square_min_med_max_m": [
+        -47.91999817,
+        -46.68000031,
+        -45.90999985
+      ],
+      "drop_m": 1.23999786,
+      "box200_counts": {
+        "47865": 625
+      },
+      "box1000_counts": {
+        "47863": 6,
+        "47865": 15619
+      },
+      "surveys_box200": [
+        "H08013.interpolated"
+      ],
+      "radial": {
+        "50": {
+          "n": 29,
+          "total": 29,
+          "min_med_max_m": [
+            -47.00999832,
+            -46.86000061,
+            -46.70000076
+          ],
+          "counts": {
+            "47865": 29
+          },
+          "u_m": [
+            1.92999995,
+            1.94000006,
+            1.94000006
+          ]
+        },
+        "200": {
+          "n": 489,
+          "total": 489,
+          "min_med_max_m": [
+            -47.49000168,
+            -46.86000061,
+            -46.22000122
+          ],
+          "counts": {
+            "47865": 489
+          },
+          "u_m": [
+            1.92999995,
+            1.94000006,
+            1.95000005
+          ]
+        },
+        "1000": {
+          "n": 12281,
+          "total": 12281,
+          "min_med_max_m": [
+            -47.91999817,
+            -46.81000137,
+            -46.09999847
+          ],
+          "counts": {
+            "47863": 5,
+            "47865": 12276
+          },
+          "u_m": [
+            1.92999995,
+            1.95000005,
+            1.95000005
+          ]
+        }
+      },
+      "coordinate_source": "USGS"
+    },
+    {
+      "tile": "BH4S457J",
+      "lat": 28.429333,
+      "lon": -82.709145,
+      "pixel_m": 4.0,
+      "row": 1971,
+      "col": 397,
+      "point_z_m": -1.88999999,
+      "point_id": 98062,
+      "point_u_m": 0.98000002,
+      "name": "Jewfish Sink (WFS)",
+      "offset_km": 0.00572814,
+      "valid": 185706,
+      "total": 251001,
+      "square_min_med_max_m": [
+        -2.96000004,
+        -1.49000001,
+        -0.63
+      ],
+      "drop_m": 1.47000003,
+      "box200_counts": {
+        "98062": 10201
+      },
+      "box1000_counts": {
+        "98062": 185706
+      },
+      "surveys_box200": [
+        "2020_ngs_topobathyDEM_michael_J1219754tR0_C5"
+      ],
+      "radial": {
+        "50": {
+          "n": 489,
+          "total": 489,
+          "min_med_max_m": [
+            -1.96000004,
+            -1.88,
+            -1.74000001
+          ],
+          "counts": {
+            "98062": 489
+          },
+          "u_m": [
+            0.98000002,
+            0.98000002,
+            0.98000002
+          ]
+        },
+        "200": {
+          "n": 7845,
+          "total": 7845,
+          "min_med_max_m": [
+            -2.16000009,
+            -1.86000001,
+            -1.38999999
+          ],
+          "counts": {
+            "98062": 7845
+          },
+          "u_m": [
+            0.98000002,
+            0.98000002,
+            0.99000001
+          ]
+        },
+        "1000": {
+          "n": 155836,
+          "total": 196321,
+          "min_med_max_m": [
+            -2.96000004,
+            -1.51999998,
+            -0.63
+          ],
+          "counts": {
+            "98062": 155836
+          },
+          "u_m": [
+            0.99000001,
+            0.99000001,
+            1.0
+          ]
+        }
+      },
+      "coordinate_source": "CaveAtlas"
+    }
+  ],
+  "rat": {
+    "BF2GX2KG": {
+      "47860": {
+        "source_survey_id": "H07934",
+        "survey_date_start": "1951-01-01",
+        "survey_date_end": "1951-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "47863": {
+        "source_survey_id": "H08013",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "47864": {
+        "source_survey_id": "H07934.interpolated",
+        "survey_date_start": "1951-01-01",
+        "survey_date_end": "1951-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "47865": {
+        "source_survey_id": "H08013.interpolated",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      }
+    },
+    "BF2GZ2KG": {
+      "47860": {
+        "source_survey_id": "H07934",
+        "survey_date_start": "1951-01-01",
+        "survey_date_end": "1951-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "47863": {
+        "source_survey_id": "H08013",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "47864": {
+        "source_survey_id": "H07934.interpolated",
+        "survey_date_start": "1951-01-01",
+        "survey_date_end": "1951-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "47865": {
+        "source_survey_id": "H08013.interpolated",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      }
+    },
+    "BH4S457J": {
+      "0": {
+        "source_survey_id": "NBS Generalization",
+        "survey_date_start": "1807-02-10",
+        "survey_date_end": "1807-02-10",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "98068": {
+        "source_survey_id": "2020_ngs_topobathyDEM_michael_J1219754tR1_C5",
+        "survey_date_start": "2020-02-15",
+        "survey_date_end": "2020-05-19",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "103257": {
+        "source_survey_id": "F00884_4m_MLLW_Xof4.combined",
+        "survey_date_start": "2023-08-31",
+        "survey_date_end": "2023-09-03",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "1"
+      },
+      "49443": {
+        "source_survey_id": "H01760.interpolated",
+        "survey_date_start": "1886-01-01",
+        "survey_date_end": "1886-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "98062": {
+        "source_survey_id": "2020_ngs_topobathyDEM_michael_J1219754tR0_C5",
+        "survey_date_start": "2020-02-15",
+        "survey_date_end": "2020-05-19",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "103256": {
+        "source_survey_id": "F00884_MB_50cm_MLLW_4of4",
+        "survey_date_start": "2023-08-31",
+        "survey_date_end": "2023-09-03",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1"
+      }
+    },
+    "BF2GX2KH": {
+      "47860": {
+        "source_survey_id": "H07934",
+        "survey_date_start": "1951-01-01",
+        "survey_date_end": "1951-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "931193": {
+        "source_survey_id": "H13178_4m_MLLW_Xof2.combined",
+        "survey_date_start": "2019-03-02",
+        "survey_date_end": "2019-07-24",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "4"
+      },
+      "27008": {
+        "source_survey_id": "H13178_MB_2m_MLLW_2of2",
+        "survey_date_start": "2019-03-02",
+        "survey_date_end": "2019-07-24",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "4"
+      },
+      "47863": {
+        "source_survey_id": "H08013",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "47864": {
+        "source_survey_id": "H07934.interpolated",
+        "survey_date_start": "1951-01-01",
+        "survey_date_end": "1951-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "47865": {
+        "source_survey_id": "H08013.interpolated",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49511": {
+        "source_survey_id": "H07793.interpolated",
+        "survey_date_start": "1950-01-01",
+        "survey_date_end": "1950-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49487": {
+        "source_survey_id": "H07793",
+        "survey_date_start": "1950-01-01",
+        "survey_date_end": "1950-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      }
+    },
+    "BC25Z26M": {
+      "0": {
+        "source_survey_id": "NBS Generalization",
+        "survey_date_start": "1807-02-10",
+        "survey_date_end": "1807-02-10",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "59284": {
+        "source_survey_id": "H08014",
+        "survey_date_start": "1953-01-01",
+        "survey_date_end": "1953-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "51798": {
+        "source_survey_id": "H07820",
+        "survey_date_start": "1950-01-01",
+        "survey_date_end": "1950-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "47863": {
+        "source_survey_id": "H08013",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "60489": {
+        "source_survey_id": "H07820.interpolated",
+        "survey_date_start": "1950-01-01",
+        "survey_date_end": "1950-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "47865": {
+        "source_survey_id": "H08013.interpolated",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "59285": {
+        "source_survey_id": "H08014.interpolated",
+        "survey_date_start": "1953-01-01",
+        "survey_date_end": "1953-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49511": {
+        "source_survey_id": "H07793.interpolated",
+        "survey_date_start": "1950-01-01",
+        "survey_date_end": "1950-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49487": {
+        "source_survey_id": "H07793",
+        "survey_date_start": "1950-01-01",
+        "survey_date_end": "1950-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      }
+    },
+    "BF2HB2K7": {
+      "0": {
+        "source_survey_id": "NBS Generalization",
+        "survey_date_start": "1807-02-10",
+        "survey_date_end": "1807-02-10",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "201374": {
+        "source_survey_id": "W00232_MB_8m_MLLW_4of4",
+        "survey_date_start": "2009-09-12",
+        "survey_date_end": "2009-09-18",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "16"
+      },
+      "28685": {
+        "source_survey_id": "W00406_MB_16m_MLLW_4of4",
+        "survey_date_start": "2015-06-07",
+        "survey_date_end": "2015-06-12",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "32"
+      },
+      "201385": {
+        "source_survey_id": "W00406_4m_MLLW_Xof4.upsampled",
+        "survey_date_start": "2015-06-07",
+        "survey_date_end": "2015-06-12",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "32"
+      },
+      "29956": {
+        "source_survey_id": "W00424_4m_MLLW_Xof3.upsampled",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49321": {
+        "source_survey_id": "H08060",
+        "survey_date_start": "1953-01-01",
+        "survey_date_end": "1953-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "201386": {
+        "source_survey_id": "W00424_MB_16m_MLLW_3of3",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "201387": {
+        "source_survey_id": "W00424_MB_8m_MLLW_2of3",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "27611": {
+        "source_survey_id": "W00397_MB_8m_MLLW_5of5",
+        "survey_date_start": "2008-08-09",
+        "survey_date_end": "2008-08-16",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "16"
+      },
+      "49336": {
+        "source_survey_id": "H08060.interpolated",
+        "survey_date_start": "1953-01-01",
+        "survey_date_end": "1953-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "62546": {
+        "source_survey_id": "D00158_MB_VR_MLLW_8of11.upsampled",
+        "survey_date_start": "2011-06-05",
+        "survey_date_end": "2011-06-08",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "54711": {
+        "source_survey_id": "D00158_MB_VR_MLLW_8of11",
+        "survey_date_start": "2011-06-05",
+        "survey_date_end": "2011-06-08",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "106685": {
+        "source_survey_id": "W00657_MB_16m_MLLW_2of2",
+        "survey_date_start": "2018-10-29",
+        "survey_date_end": "2018-11-14",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "136985": {
+        "source_survey_id": "W00552_MB_4m_MLLW_5of7",
+        "survey_date_start": "2020-09-07",
+        "survey_date_end": "2020-09-15",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "0"
+      },
+      "131539": {
+        "source_survey_id": "US,US,graph,Chart 11450_20031101_US4FL1FX_20250828",
+        "survey_date_start": "2003-11-01",
+        "survey_date_end": "2003-11-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "131540": {
+        "source_survey_id": "US,US,graph,Chart 11452_20140901_US4FL1FX_20250828",
+        "survey_date_start": "2014-09-01",
+        "survey_date_end": "2014-09-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "138028": {
+        "source_survey_id": "GMRT_61m_US3FL1BF",
+        "survey_date_start": "2026-06-24",
+        "survey_date_end": "2026-06-24",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "131548": {
+        "source_survey_id": "US,US,graph,W-00407_20150626_US4FL1FX_20250828",
+        "survey_date_start": "2015-06-26",
+        "survey_date_end": "2015-06-26",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "131549": {
+        "source_survey_id": "US,US,graph,W-00424_20110930_US4FL1FX_20250828",
+        "survey_date_start": "2011-09-30",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "131550": {
+        "source_survey_id": "US,US,graph,Chart 11462_20130101_US4FL1FX_20250828",
+        "survey_date_start": "2013-01-01",
+        "survey_date_end": "2013-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "138022": {
+        "source_survey_id": "GMRT_61m_US3FL1BG",
+        "survey_date_start": "2026-06-24",
+        "survey_date_end": "2026-06-24",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      }
+    },
+    "BF2H62K6": {
+      "0": {
+        "source_survey_id": "NBS Generalization",
+        "survey_date_start": "1807-02-10",
+        "survey_date_end": "1807-02-10",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49613": {
+        "source_survey_id": "H07933",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "29829": {
+        "source_survey_id": "FL1806-TB-C_BLK05_US4FL1ET_mllw_5m_sb_clip_dem",
+        "survey_date_start": "2018-11-20",
+        "survey_date_end": "2019-03-23",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "242761": {
+        "source_survey_id": "FL1806-TB-C_BLK05_US4FL1ET_mllw_5m_sb_clip_dem.upsampled",
+        "survey_date_start": "2018-11-20",
+        "survey_date_end": "2019-03-23",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "49685": {
+        "source_survey_id": "H08017",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "29955": {
+        "source_survey_id": "W00232_MB_4m_MLLW_3of4",
+        "survey_date_start": "2009-09-12",
+        "survey_date_end": "2009-09-18",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "8"
+      },
+      "201383": {
+        "source_survey_id": "W00406_MB_4m_MLLW_2of4",
+        "survey_date_start": "2015-06-07",
+        "survey_date_end": "2015-06-12",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "8"
+      },
+      "201384": {
+        "source_survey_id": "W00406_MB_8m_MLLW_3of4",
+        "survey_date_start": "2015-06-07",
+        "survey_date_end": "2015-06-12",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "16"
+      },
+      "201385": {
+        "source_survey_id": "W00406_4m_MLLW_Xof4.upsampled",
+        "survey_date_start": "2015-06-07",
+        "survey_date_end": "2015-06-12",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "32"
+      },
+      "29956": {
+        "source_survey_id": "W00424_4m_MLLW_Xof3.upsampled",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "201386": {
+        "source_survey_id": "W00424_MB_16m_MLLW_3of3",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "201387": {
+        "source_survey_id": "W00424_MB_8m_MLLW_2of3",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "27611": {
+        "source_survey_id": "W00397_MB_8m_MLLW_5of5",
+        "survey_date_start": "2008-08-09",
+        "survey_date_end": "2008-08-16",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "16"
+      },
+      "26972": {
+        "source_survey_id": "W00397_4m_MLLW_Xof5.upsampled",
+        "survey_date_start": "2008-08-09",
+        "survey_date_end": "2008-08-16",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "8"
+      },
+      "29963": {
+        "source_survey_id": "W00605_MB_8m_MLLW_3of3",
+        "survey_date_start": "2016-08-10",
+        "survey_date_end": "2016-08-22",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "16"
+      },
+      "29964": {
+        "source_survey_id": "W00605_4m_MLLW_Xof3.upsampled",
+        "survey_date_start": "2016-08-10",
+        "survey_date_end": "2016-08-22",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "16"
+      },
+      "33343": {
+        "source_survey_id": "H13428_MB_1m_MLLW_1of3",
+        "survey_date_start": "2021-05-13",
+        "survey_date_end": "2021-06-23",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "2"
+      },
+      "33344": {
+        "source_survey_id": "H13428_MB_2m_MLLW_2of3",
+        "survey_date_start": "2021-05-13",
+        "survey_date_end": "2021-06-23",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "4"
+      },
+      "33345": {
+        "source_survey_id": "H13428_MB_4m_MLLW_3of3",
+        "survey_date_start": "2021-05-13",
+        "survey_date_end": "2021-06-23",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "8"
+      },
+      "137052": {
+        "source_survey_id": "W00603_MB_16m_MLLW_7of7",
+        "survey_date_start": "2021-03-18",
+        "survey_date_end": "2021-04-10",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "137053": {
+        "source_survey_id": "W00603_4m_MLLW_Xof7.upsampled",
+        "survey_date_start": "2021-03-18",
+        "survey_date_end": "2021-04-10",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "59319": {
+        "source_survey_id": "W00656_MB_VR_MLLW_2of5.upsampled",
+        "survey_date_start": "2017-07-22",
+        "survey_date_end": "2017-08-05",
+        "coverage": "1",
+        "bathy_coverage": "0",
+        "feature_size": "2"
+      },
+      "54419": {
+        "source_survey_id": "W00656_MB_VR_MLLW_2of5",
+        "survey_date_start": "2017-07-22",
+        "survey_date_end": "2017-08-05",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "2"
+      },
+      "49688": {
+        "source_survey_id": "H07933.interpolated",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "50183": {
+        "source_survey_id": "2019_NGS_FL_topobathy_DEM_Irma_J1050629_001_000",
+        "survey_date_start": "2018-11-20",
+        "survey_date_end": "2019-03-23",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "59341": {
+        "source_survey_id": "D00158_MB_VR_MLLW_10of11.upsampled",
+        "survey_date_start": "2011-06-05",
+        "survey_date_end": "2011-06-08",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "54676": {
+        "source_survey_id": "D00158_MB_VR_MLLW_10of11",
+        "survey_date_start": "2011-06-05",
+        "survey_date_end": "2011-06-08",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "59349": {
+        "source_survey_id": "D00158_MB_VR_MLLW_9of11.upsampled",
+        "survey_date_start": "2011-06-05",
+        "survey_date_end": "2011-06-08",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "54677": {
+        "source_survey_id": "D00158_MB_VR_MLLW_9of11",
+        "survey_date_start": "2011-06-05",
+        "survey_date_end": "2011-06-08",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "106685": {
+        "source_survey_id": "W00657_MB_16m_MLLW_2of2",
+        "survey_date_start": "2018-10-29",
+        "survey_date_end": "2018-11-14",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "136985": {
+        "source_survey_id": "W00552_MB_4m_MLLW_5of7",
+        "survey_date_start": "2020-09-07",
+        "survey_date_end": "2020-09-15",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "0"
+      },
+      "131463": {
+        "source_survey_id": "US,US,graph,Chart 11434_20030801_US4FL1ET_20260618",
+        "survey_date_start": "2003-08-01",
+        "survey_date_end": "2003-08-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "131646": {
+        "source_survey_id": "US,US,graph,Chart 11434_20080601_US4FL1ET_20260618",
+        "survey_date_start": "2008-06-01",
+        "survey_date_end": "2008-06-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "131469": {
+        "source_survey_id": "US,US,graph,W-00424_20110930_US4FL1ET_20260618",
+        "survey_date_start": "2011-09-30",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "138026": {
+        "source_survey_id": "GMRT_61m_US3FL1BE",
+        "survey_date_start": "2026-06-24",
+        "survey_date_end": "2026-06-24",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "131464": {
+        "source_survey_id": "US,US,graph,Chart 11442_20030701_US4FL1ET_20260618",
+        "survey_date_start": "2003-07-01",
+        "survey_date_end": "2003-07-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "138028": {
+        "source_survey_id": "GMRT_61m_US3FL1BF",
+        "survey_date_start": "2026-06-24",
+        "survey_date_end": "2026-06-24",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      }
+    },
+    "BF2H92K5": {
+      "0": {
+        "source_survey_id": "NBS Generalization",
+        "survey_date_start": "1807-02-10",
+        "survey_date_end": "1807-02-10",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "50205": {
+        "source_survey_id": "H08104",
+        "survey_date_start": "1954-01-01",
+        "survey_date_end": "1954-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "49994": {
+        "source_survey_id": "H08733",
+        "survey_date_start": "1963-01-01",
+        "survey_date_end": "1963-01-01",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "29956": {
+        "source_survey_id": "W00424_4m_MLLW_Xof3.upsampled",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "201386": {
+        "source_survey_id": "W00424_MB_16m_MLLW_3of3",
+        "survey_date_start": "2011-09-14",
+        "survey_date_end": "2011-09-30",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "71291": {
+        "source_survey_id": "H08733.interpolated",
+        "survey_date_start": "1963-01-01",
+        "survey_date_end": "1963-01-01",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      },
+      "131523": {
+        "source_survey_id": "US,US,reprt,L-19-2024_20240123_US4PP2Z0_20240206",
+        "survey_date_start": "2024-01-23",
+        "survey_date_end": "2024-01-23",
+        "coverage": "1",
+        "bathy_coverage": "1",
+        "feature_size": "1000000"
+      },
+      "138028": {
+        "source_survey_id": "GMRT_61m_US3FL1BF",
+        "survey_date_start": "2026-06-24",
+        "survey_date_end": "2026-06-24",
+        "coverage": "0",
+        "bathy_coverage": "0",
+        "feature_size": "1000000"
+      }
+    }
+  },
+  "reference_latlon": {
+    "A3": [
+      24.70762167,
+      -80.51752167
+    ],
+    "A4": [
+      24.74516667,
+      -80.45983333
+    ],
+    "KW": [
+      24.36339667,
+      -81.84566167
+    ],
+    "MS": [
+      24.25548167,
+      -80.90450833
+    ],
+    "JS": [
+      24.273735,
+      -81.03641
+    ],
+    "18a": [
+      24.73240667,
+      -80.46929333
+    ],
+    "18b": [
+      24.73953333,
+      -80.46233667
+    ],
+    "19a": [
+      24.74725,
+      -80.42117333
+    ],
+    "19b": [
+      24.75338667,
+      -80.41900333
+    ],
+    "20a": [
+      24.712685,
+      -80.51941167
+    ],
+    "20b": [
+      24.71647,
+      -80.52085667
+    ],
+    "26a": [
+      24.34738667,
+      -81.86122833
+    ],
+    "26b": [
+      24.33664167,
+      -81.862045
+    ]
+  }
+}

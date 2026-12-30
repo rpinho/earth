@@ -1,0 +1,1506 @@
+{
+  "study": "Bermuda Triangle Multi-Modality Real-Data Audit v2.1",
+  "upgrades_doi": "10.5281/zenodo.25134699",
+  "timestamp_utc": "2026-12-29T01:41:55Z",
+  "modality_1_ntsb_aviation": {
+    "source": "NTSB Aviation Accident Database (avall.mdb exported 2026-12-01)",
+    "date_range": [
+      "2008-01-01",
+      "2026-11-23"
+    ],
+    "total_ntsb_events": 31551,
+    "total_valid_geocoded_accidents": 27025,
+    "invalid_out_of_range_coords_excluded": 11,
+    "placeholder_ocean_coords_detected": [
+      {
+        "center_lat": 37.635,
+        "center_lon": -72.8614,
+        "count": 11,
+        "sample_ntsb_nos": [
+          "DCA11WA110",
+          "ERA12FAMS1",
+          "ERA12FAMS2",
+          "ERA12LA410",
+          "ERA12LA578",
+          "ERA15LA349"
+        ]
+      }
+    ],
+    "acft_missing_coding_note": "Excluded from headline rates because avall.mdb contains zero 'Y' values in acft_missing across 2009-2018.",
+    "regions": {
+      "bermuda_triangle": {
+        "all_over_water_clean": {
+          "n_accidents": 32,
+          "n_damaged_accidents": 26,
+          "n_fatal_accidents": 9,
+          "total_fatalities": 21,
+          "n_us_registered": 28,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 1132696.5,
+          "acc_per_100k_km2": 2.83,
+          "acc_per_100k_km2_ci95": [
+            1.93,
+            3.99
+          ],
+          "fatal_per_100k_km2": 0.79,
+          "fatal_per_100k_km2_ci95": [
+            0.36,
+            1.51
+          ]
+        },
+        "offshore_gt_5km_clean": {
+          "n_accidents": 22,
+          "n_damaged_accidents": 18,
+          "n_fatal_accidents": 5,
+          "total_fatalities": 10,
+          "n_us_registered": 19,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 1117541.7,
+          "acc_per_100k_km2": 1.97,
+          "acc_per_100k_km2_ci95": [
+            1.23,
+            2.98
+          ],
+          "fatal_per_100k_km2": 0.45,
+          "fatal_per_100k_km2_ci95": [
+            0.15,
+            1.04
+          ]
+        },
+        "offshore_gt_5km_damaged_only": {
+          "n_accidents": 18,
+          "n_damaged_accidents": 18,
+          "n_fatal_accidents": 5,
+          "total_fatalities": 10,
+          "n_us_registered": 15,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 1117541.7,
+          "acc_per_100k_km2": 1.61,
+          "acc_per_100k_km2_ci95": [
+            0.95,
+            2.55
+          ],
+          "fatal_per_100k_km2": 0.45,
+          "fatal_per_100k_km2_ci95": [
+            0.15,
+            1.04
+          ]
+        },
+        "offshore_gt_5km_raw_unfiltered": {
+          "n_accidents": 22,
+          "n_damaged_accidents": 18,
+          "n_fatal_accidents": 5,
+          "total_fatalities": 10,
+          "n_us_registered": 19,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 1117541.7,
+          "acc_per_100k_km2": 1.97,
+          "acc_per_100k_km2_ci95": [
+            1.23,
+            2.98
+          ],
+          "fatal_per_100k_km2": 0.45,
+          "fatal_per_100k_km2_ci95": [
+            0.15,
+            1.04
+          ]
+        }
+      },
+      "gulf_of_mexico": {
+        "all_over_water_clean": {
+          "n_accidents": 158,
+          "n_damaged_accidents": 150,
+          "n_fatal_accidents": 54,
+          "total_fatalities": 103,
+          "n_us_registered": 157,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 866362.1,
+          "acc_per_100k_km2": 18.24,
+          "acc_per_100k_km2_ci95": [
+            15.5,
+            21.31
+          ],
+          "fatal_per_100k_km2": 6.23,
+          "fatal_per_100k_km2_ci95": [
+            4.68,
+            8.13
+          ]
+        },
+        "offshore_gt_5km_clean": {
+          "n_accidents": 54,
+          "n_damaged_accidents": 48,
+          "n_fatal_accidents": 17,
+          "total_fatalities": 30,
+          "n_us_registered": 54,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 832594.8,
+          "acc_per_100k_km2": 6.49,
+          "acc_per_100k_km2_ci95": [
+            4.87,
+            8.46
+          ],
+          "fatal_per_100k_km2": 2.04,
+          "fatal_per_100k_km2_ci95": [
+            1.19,
+            3.27
+          ]
+        },
+        "offshore_gt_5km_damaged_only": {
+          "n_accidents": 48,
+          "n_damaged_accidents": 48,
+          "n_fatal_accidents": 17,
+          "total_fatalities": 30,
+          "n_us_registered": 48,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 832594.8,
+          "acc_per_100k_km2": 5.77,
+          "acc_per_100k_km2_ci95": [
+            4.25,
+            7.64
+          ],
+          "fatal_per_100k_km2": 2.04,
+          "fatal_per_100k_km2_ci95": [
+            1.19,
+            3.27
+          ]
+        },
+        "offshore_gt_5km_raw_unfiltered": {
+          "n_accidents": 54,
+          "n_damaged_accidents": 48,
+          "n_fatal_accidents": 17,
+          "total_fatalities": 30,
+          "n_us_registered": 54,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 832594.8,
+          "acc_per_100k_km2": 6.49,
+          "acc_per_100k_km2_ci95": [
+            4.87,
+            8.46
+          ],
+          "fatal_per_100k_km2": 2.04,
+          "fatal_per_100k_km2_ci95": [
+            1.19,
+            3.27
+          ]
+        }
+      },
+      "california_coast": {
+        "all_over_water_clean": {
+          "n_accidents": 41,
+          "n_damaged_accidents": 39,
+          "n_fatal_accidents": 19,
+          "total_fatalities": 39,
+          "n_us_registered": 40,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 280217.1,
+          "acc_per_100k_km2": 14.63,
+          "acc_per_100k_km2_ci95": [
+            10.5,
+            19.85
+          ],
+          "fatal_per_100k_km2": 6.78,
+          "fatal_per_100k_km2_ci95": [
+            4.08,
+            10.59
+          ]
+        },
+        "offshore_gt_5km_clean": {
+          "n_accidents": 17,
+          "n_damaged_accidents": 16,
+          "n_fatal_accidents": 4,
+          "total_fatalities": 7,
+          "n_us_registered": 16,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 270431.1,
+          "acc_per_100k_km2": 6.29,
+          "acc_per_100k_km2_ci95": [
+            3.66,
+            10.06
+          ],
+          "fatal_per_100k_km2": 1.48,
+          "fatal_per_100k_km2_ci95": [
+            0.4,
+            3.79
+          ]
+        },
+        "offshore_gt_5km_damaged_only": {
+          "n_accidents": 16,
+          "n_damaged_accidents": 16,
+          "n_fatal_accidents": 4,
+          "total_fatalities": 7,
+          "n_us_registered": 15,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 270431.1,
+          "acc_per_100k_km2": 5.92,
+          "acc_per_100k_km2_ci95": [
+            3.38,
+            9.61
+          ],
+          "fatal_per_100k_km2": 1.48,
+          "fatal_per_100k_km2_ci95": [
+            0.4,
+            3.79
+          ]
+        },
+        "offshore_gt_5km_raw_unfiltered": {
+          "n_accidents": 17,
+          "n_damaged_accidents": 16,
+          "n_fatal_accidents": 4,
+          "total_fatalities": 7,
+          "n_us_registered": 16,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 270431.1,
+          "acc_per_100k_km2": 6.29,
+          "acc_per_100k_km2_ci95": [
+            3.66,
+            10.06
+          ],
+          "fatal_per_100k_km2": 1.48,
+          "fatal_per_100k_km2_ci95": [
+            0.4,
+            3.79
+          ]
+        }
+      },
+      "ne_atlantic": {
+        "all_over_water_clean": {
+          "n_accidents": 63,
+          "n_damaged_accidents": 61,
+          "n_fatal_accidents": 21,
+          "total_fatalities": 42,
+          "n_us_registered": 63,
+          "n_placeholders_excluded": 11,
+          "open_water_km2": 538078.9,
+          "acc_per_100k_km2": 11.71,
+          "acc_per_100k_km2_ci95": [
+            9.0,
+            14.98
+          ],
+          "fatal_per_100k_km2": 3.9,
+          "fatal_per_100k_km2_ci95": [
+            2.42,
+            5.97
+          ]
+        },
+        "offshore_gt_5km_clean": {
+          "n_accidents": 6,
+          "n_damaged_accidents": 5,
+          "n_fatal_accidents": 3,
+          "total_fatalities": 9,
+          "n_us_registered": 6,
+          "n_placeholders_excluded": 11,
+          "open_water_km2": 519460.0,
+          "acc_per_100k_km2": 1.16,
+          "acc_per_100k_km2_ci95": [
+            0.42,
+            2.51
+          ],
+          "fatal_per_100k_km2": 0.58,
+          "fatal_per_100k_km2_ci95": [
+            0.12,
+            1.69
+          ]
+        },
+        "offshore_gt_5km_damaged_only": {
+          "n_accidents": 5,
+          "n_damaged_accidents": 5,
+          "n_fatal_accidents": 3,
+          "total_fatalities": 9,
+          "n_us_registered": 5,
+          "n_placeholders_excluded": 11,
+          "open_water_km2": 519460.0,
+          "acc_per_100k_km2": 0.96,
+          "acc_per_100k_km2_ci95": [
+            0.31,
+            2.25
+          ],
+          "fatal_per_100k_km2": 0.58,
+          "fatal_per_100k_km2_ci95": [
+            0.12,
+            1.69
+          ]
+        },
+        "offshore_gt_5km_raw_unfiltered": {
+          "n_accidents": 17,
+          "n_damaged_accidents": 15,
+          "n_fatal_accidents": 11,
+          "total_fatalities": 23,
+          "n_us_registered": 16,
+          "n_placeholders_excluded": 0,
+          "open_water_km2": 519460.0,
+          "acc_per_100k_km2": 3.27,
+          "acc_per_100k_km2_ci95": [
+            1.91,
+            5.24
+          ],
+          "fatal_per_100k_km2": 2.12,
+          "fatal_per_100k_km2_ci95": [
+            1.06,
+            3.79
+          ]
+        }
+      }
+    },
+    "comparisons": {
+      "triangle_vs_gulf_of_mexico": {
+        "all_over_water_clean_total": {
+          "rr": 0.1549,
+          "ci95": [
+            0.1025,
+            0.2276
+          ],
+          "p_two_sided": 1.452e-29
+        },
+        "offshore_5km_clean_total": {
+          "rr": 0.3035,
+          "ci95": [
+            0.176,
+            0.5068
+          ],
+          "p_two_sided": 1.04e-06
+        },
+        "offshore_5km_clean_fatal": {
+          "rr": 0.2191,
+          "ci95": [
+            0.0632,
+            0.6187
+          ],
+          "p_two_sided": 0.00175
+        },
+        "offshore_5km_damaged_only": {
+          "rr": 0.2794,
+          "ci95": [
+            0.1529,
+            0.4892
+          ],
+          "p_two_sided": 1.111e-06
+        }
+      },
+      "triangle_vs_california_coast": {
+        "all_over_water_clean_total": {
+          "rr": 0.1931,
+          "ci95": [
+            0.1177,
+            0.3142
+          ],
+          "p_two_sided": 8.235e-12
+        },
+        "offshore_5km_clean_total": {
+          "rr": 0.3132,
+          "ci95": [
+            0.1588,
+            0.6281
+          ],
+          "p_two_sided": 0.0007235
+        },
+        "offshore_5km_clean_fatal": {
+          "rr": 0.3025,
+          "ci95": [
+            0.0651,
+            1.5244
+          ],
+          "p_two_sided": 0.07898
+        },
+        "offshore_5km_damaged_only": {
+          "rr": 0.2722,
+          "ci95": [
+            0.131,
+            0.5706
+          ],
+          "p_two_sided": 0.0002556
+        }
+      },
+      "triangle_vs_ne_atlantic": {
+        "all_over_water_clean_total": {
+          "rr": 0.2413,
+          "ci95": [
+            0.1525,
+            0.3749
+          ],
+          "p_two_sided": 1.17e-11
+        },
+        "offshore_5km_clean_total": {
+          "rr": 1.7044,
+          "ci95": [
+            0.6702,
+            5.1381
+          ],
+          "p_two_sided": 0.3113
+        },
+        "offshore_5km_clean_fatal": {
+          "rr": 0.7747,
+          "ci95": [
+            0.1507,
+            4.9887
+          ],
+          "p_two_sided": 0.7146
+        },
+        "offshore_5km_damaged_only": {
+          "rr": 1.6734,
+          "ci95": [
+            0.5988,
+            5.7658
+          ],
+          "p_two_sided": 0.375
+        }
+      },
+      "triangle_vs_pooled_controls_all_over_water_clean": {
+        "total": {
+          "rr": 0.1817,
+          "ci95": [
+            0.1217,
+            0.2628
+          ],
+          "p_two_sided": 9.428e-29
+        },
+        "fatal": {
+          "rr": 0.1424,
+          "ci95": [
+            0.0632,
+            0.282
+          ],
+          "p_two_sided": 1.065e-12
+        },
+        "pooled_ctrl_acc_per_100k_km2": 15.55,
+        "pooled_ctrl_fatal_per_100k_km2": 5.58
+      },
+      "triangle_vs_pooled_controls_offshore_gt_5km_clean": {
+        "total": {
+          "rr": 0.4148,
+          "ci95": [
+            0.2458,
+            0.6735
+          ],
+          "p_two_sided": 0.0001312
+        },
+        "fatal": {
+          "rr": 0.3025,
+          "ci95": [
+            0.0901,
+            0.8087
+          ],
+          "p_two_sided": 0.01257
+        },
+        "pooled_ctrl_acc_per_100k_km2": 4.75,
+        "pooled_ctrl_fatal_per_100k_km2": 1.48
+      },
+      "triangle_vs_pooled_controls_offshore_gt_5km_damaged_only": {
+        "total": {
+          "rr": 0.3787,
+          "ci95": [
+            0.2121,
+            0.6436
+          ],
+          "p_two_sided": 0.0001085
+        },
+        "fatal": {
+          "rr": 0.3025,
+          "ci95": [
+            0.0901,
+            0.8087
+          ],
+          "p_two_sided": 0.01257
+        },
+        "pooled_ctrl_acc_per_100k_km2": 4.25,
+        "pooled_ctrl_fatal_per_100k_km2": 1.48
+      }
+    }
+  },
+  "modality_2_noaa_geomagnetic": {
+    "source": "NOAA NCEI WMM2025 (WMM2025.COF) + IGRF-14 (igrf14coeffs.txt, 1900-2030)",
+    "scope_note": "Broad-scale main-field spherical harmonic models (degree 12-13); does not measure localized crustal anomalies or transient geomagnetic storms.",
+    "wmm2025_unit_test_points": 100,
+    "wmm2025_unit_test_max_abs_err_deg": 0.00497,
+    "wmm2025_archived_api_spotcheck": {
+      "archived_file": "raw_sources/noaa_wmm_api_spotcheck.json",
+      "lat": 25.0,
+      "lon": -71.0,
+      "year": 2025.0,
+      "computed_deg": -11.94678,
+      "noaa_api_deg": -11.94678,
+      "abs_diff_deg": 0.0
+    },
+    "agonic_exit_year_at_25N": 1957.27,
+    "agonic_exit_year_whole_triangle_miami": 1964.73,
+    "landmarks_2026_declination_deg": {
+      "Miami": -7.32,
+      "Bermuda": -14.41,
+      "San Juan": -13.67,
+      "Triangle Center": -12.33
+    },
+    "agonic_line_2026_lon_at_25N": -91.987,
+    "distance_miami_to_agonic_2026_km": 1187.6,
+    "distance_miami_to_agonic_2026_miles": 737.9,
+    "agonic_history_1900_2026": [
+      {
+        "year": 1900,
+        "agonic_lon_at_25N": -75.125,
+        "miami_declination_deg": 2.002,
+        "triangle_center_declination_deg": -2.559
+      },
+      {
+        "year": 1905,
+        "agonic_lon_at_25N": -75.567,
+        "miami_declination_deg": 1.915,
+        "triangle_center_declination_deg": -2.906
+      },
+      {
+        "year": 1910,
+        "agonic_lon_at_25N": -76.093,
+        "miami_declination_deg": 1.789,
+        "triangle_center_declination_deg": -3.352
+      },
+      {
+        "year": 1915,
+        "agonic_lon_at_25N": -76.579,
+        "miami_declination_deg": 1.673,
+        "triangle_center_declination_deg": -3.842
+      },
+      {
+        "year": 1920,
+        "agonic_lon_at_25N": -76.888,
+        "miami_declination_deg": 1.611,
+        "triangle_center_declination_deg": -4.252
+      },
+      {
+        "year": 1925,
+        "agonic_lon_at_25N": -77.188,
+        "miami_declination_deg": 1.516,
+        "triangle_center_declination_deg": -4.633
+      },
+      {
+        "year": 1930,
+        "agonic_lon_at_25N": -77.442,
+        "miami_declination_deg": 1.444,
+        "triangle_center_declination_deg": -5.024
+      },
+      {
+        "year": 1935,
+        "agonic_lon_at_25N": -77.605,
+        "miami_declination_deg": 1.413,
+        "triangle_center_declination_deg": -5.347
+      },
+      {
+        "year": 1940,
+        "agonic_lon_at_25N": -77.728,
+        "miami_declination_deg": 1.392,
+        "triangle_center_declination_deg": -5.614
+      },
+      {
+        "year": 1945,
+        "agonic_lon_at_25N": -77.729,
+        "miami_declination_deg": 1.421,
+        "triangle_center_declination_deg": -5.669
+      },
+      {
+        "year": 1950,
+        "agonic_lon_at_25N": -78.035,
+        "miami_declination_deg": 1.229,
+        "triangle_center_declination_deg": -5.898
+      },
+      {
+        "year": 1955,
+        "agonic_lon_at_25N": -78.407,
+        "miami_declination_deg": 1.023,
+        "triangle_center_declination_deg": -6.364
+      },
+      {
+        "year": 1960,
+        "agonic_lon_at_25N": -79.103,
+        "miami_declination_deg": 0.543,
+        "triangle_center_declination_deg": -6.776
+      },
+      {
+        "year": 1965,
+        "agonic_lon_at_25N": -79.969,
+        "miami_declination_deg": -0.031,
+        "triangle_center_declination_deg": -7.387
+      },
+      {
+        "year": 1970,
+        "agonic_lon_at_25N": -80.976,
+        "miami_declination_deg": -0.703,
+        "triangle_center_declination_deg": -7.848
+      },
+      {
+        "year": 1975,
+        "agonic_lon_at_25N": -82.051,
+        "miami_declination_deg": -1.405,
+        "triangle_center_declination_deg": -8.397
+      },
+      {
+        "year": 1980,
+        "agonic_lon_at_25N": -83.23,
+        "miami_declination_deg": -2.184,
+        "triangle_center_declination_deg": -9.088
+      },
+      {
+        "year": 1985,
+        "agonic_lon_at_25N": -84.328,
+        "miami_declination_deg": -2.929,
+        "triangle_center_declination_deg": -9.736
+      },
+      {
+        "year": 1990,
+        "agonic_lon_at_25N": -85.358,
+        "miami_declination_deg": -3.619,
+        "triangle_center_declination_deg": -10.302
+      },
+      {
+        "year": 1995,
+        "agonic_lon_at_25N": -86.398,
+        "miami_declination_deg": -4.371,
+        "triangle_center_declination_deg": -10.908
+      },
+      {
+        "year": 2000,
+        "agonic_lon_at_25N": -87.327,
+        "miami_declination_deg": -4.975,
+        "triangle_center_declination_deg": -11.283
+      },
+      {
+        "year": 2005,
+        "agonic_lon_at_25N": -88.181,
+        "miami_declination_deg": -5.454,
+        "triangle_center_declination_deg": -11.529
+      },
+      {
+        "year": 2010,
+        "agonic_lon_at_25N": -89.149,
+        "miami_declination_deg": -5.935,
+        "triangle_center_declination_deg": -11.709
+      },
+      {
+        "year": 2015,
+        "agonic_lon_at_25N": -90.115,
+        "miami_declination_deg": -6.414,
+        "triangle_center_declination_deg": -11.91
+      },
+      {
+        "year": 2020,
+        "agonic_lon_at_25N": -91.032,
+        "miami_declination_deg": -6.836,
+        "triangle_center_declination_deg": -12.071
+      },
+      {
+        "year": 2025,
+        "agonic_lon_at_25N": -91.84,
+        "miami_declination_deg": -7.249,
+        "triangle_center_declination_deg": -12.281
+      },
+      {
+        "year": 2026,
+        "agonic_lon_at_25N": -91.987,
+        "miami_declination_deg": -7.328,
+        "triangle_center_declination_deg": -12.326
+      }
+    ],
+    "grid_2026_comparison": {
+      "triangle_n_pts": 102,
+      "natl_outside_n_pts": 2634,
+      "triangle_declination_range_deg": [
+        -14.34,
+        -8.04
+      ],
+      "triangle_mean_grad_deg_per_100km": 0.4,
+      "natl_mean_grad_deg_per_100km": 0.393,
+      "triangle_max_grad_deg_per_100km": 0.584,
+      "natl_max_grad_deg_per_100km": 1.138,
+      "triangle_mean_sv_deg_per_yr": 0.049,
+      "natl_mean_sv_deg_per_yr": 0.127
+    }
+  },
+  "modality_3_noaa_ndbc_buoys": {
+    "source": "NOAA NDBC Historical Standard Meteorological Data (2015-2024 UTC, first valid reading per hour)",
+    "total_station_years": 136,
+    "total_wave_hours_all_stations": 1002840,
+    "groups": {
+      "triangle_interior_2": {
+        "n_stations": 2,
+        "stations": [
+          "41046",
+          "41047"
+        ],
+        "total_wave_hours": 161434,
+        "mean_station_wvht_m": 1.687,
+        "mean_station_p99_wvht_m": 4.25,
+        "max_observed_wvht_m": 12.28,
+        "pooled_rate_hs_gt_6m_per_10k_hrs": 13.57,
+        "pooled_rate_hs_gt_8m_per_10k_hrs": 2.91,
+        "pooled_rate_steep_per_10k_hrs": 1.8,
+        "pooled_rate_gust_gt_20ms_per_10k_hrs": 10.63,
+        "pooled_rate_dp_neg6hpa_3h_per_10k_hrs": 1.22
+      },
+      "triangle_region_6": {
+        "n_stations": 6,
+        "stations": [
+          "41046",
+          "41047",
+          "41048",
+          "41049",
+          "41010",
+          "41043"
+        ],
+        "total_wave_hours": 462858,
+        "mean_station_wvht_m": 1.72,
+        "mean_station_p99_wvht_m": 4.48,
+        "max_observed_wvht_m": 13.42,
+        "pooled_rate_hs_gt_6m_per_10k_hrs": 21.37,
+        "pooled_rate_hs_gt_8m_per_10k_hrs": 4.13,
+        "pooled_rate_steep_per_10k_hrs": 2.01,
+        "pooled_rate_gust_gt_20ms_per_10k_hrs": 19.44,
+        "pooled_rate_dp_neg6hpa_3h_per_10k_hrs": 2.05
+      },
+      "gulf_control": {
+        "n_stations": 4,
+        "stations": [
+          "42001",
+          "42002",
+          "42003",
+          "42039"
+        ],
+        "total_wave_hours": 257674,
+        "mean_station_wvht_m": 1.07,
+        "mean_station_p99_wvht_m": 3.41,
+        "max_observed_wvht_m": 10.76,
+        "pooled_rate_hs_gt_6m_per_10k_hrs": 2.33,
+        "pooled_rate_hs_gt_8m_per_10k_hrs": 0.31,
+        "pooled_rate_steep_per_10k_hrs": 1.16,
+        "pooled_rate_gust_gt_20ms_per_10k_hrs": 11.94,
+        "pooled_rate_dp_neg6hpa_3h_per_10k_hrs": 0.77
+      },
+      "natl_control": {
+        "n_stations": 4,
+        "stations": [
+          "41002",
+          "44008",
+          "44011",
+          "44014"
+        ],
+        "total_wave_hours": 282308,
+        "mean_station_wvht_m": 1.713,
+        "mean_station_p99_wvht_m": 5.35,
+        "max_observed_wvht_m": 13.03,
+        "pooled_rate_hs_gt_6m_per_10k_hrs": 56.82,
+        "pooled_rate_hs_gt_8m_per_10k_hrs": 7.05,
+        "pooled_rate_steep_per_10k_hrs": 9.49,
+        "pooled_rate_gust_gt_20ms_per_10k_hrs": 82.98,
+        "pooled_rate_dp_neg6hpa_3h_per_10k_hrs": 33.8
+      }
+    },
+    "mann_whitney_station_tests": {
+      "hs_gt_6m_triangle_interior_2_vs_gulf_control": {
+        "u_stat": 8.0,
+        "p_two_sided": 0.1333
+      },
+      "hs_gt_6m_triangle_interior_2_vs_natl_control": {
+        "u_stat": 1.0,
+        "p_two_sided": 0.2667
+      },
+      "hs_gt_6m_triangle_region_6_vs_gulf_control": {
+        "u_stat": 23.0,
+        "p_two_sided": 0.019
+      },
+      "hs_gt_6m_triangle_region_6_vs_natl_control": {
+        "u_stat": 6.0,
+        "p_two_sided": 0.2571
+      }
+    },
+    "stations": {
+      "41046": {
+        "station": "41046",
+        "name": "East Bahamas",
+        "group": "triangle_region",
+        "inside_polygon": true,
+        "station_years_files": 10,
+        "n_wave_hours": 79612,
+        "wvht_mean_m": 1.699,
+        "wvht_p99_m": 3.97,
+        "wvht_max_m": 9.37,
+        "hours_hs_gt_6m": 63,
+        "rate_hs_gt_6m_per_10k_hrs": 7.91,
+        "hours_hs_gt_8m": 3,
+        "rate_hs_gt_8m_per_10k_hrs": 0.38,
+        "n_steep_valid_hours": 79538,
+        "hours_steep_ge4m_S045": 5,
+        "rate_steep_per_10k_hrs": 0.63,
+        "n_gust_hours": 82379,
+        "hours_gust_gt_20ms": 63,
+        "rate_gust_gt_20ms_per_10k_hrs": 7.65,
+        "n_pres_3h_pairs": 82059,
+        "hours_dp_le_neg6hpa_3h": 8,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 0.97
+      },
+      "41047": {
+        "station": "41047",
+        "name": "NE Bahamas",
+        "group": "triangle_region",
+        "inside_polygon": true,
+        "station_years_files": 10,
+        "n_wave_hours": 81822,
+        "wvht_mean_m": 1.675,
+        "wvht_p99_m": 4.54,
+        "wvht_max_m": 12.28,
+        "hours_hs_gt_6m": 156,
+        "rate_hs_gt_6m_per_10k_hrs": 19.07,
+        "hours_hs_gt_8m": 44,
+        "rate_hs_gt_8m_per_10k_hrs": 5.38,
+        "n_steep_valid_hours": 81822,
+        "hours_steep_ge4m_S045": 24,
+        "rate_steep_per_10k_hrs": 2.93,
+        "n_gust_hours": 82225,
+        "hours_gust_gt_20ms": 112,
+        "rate_gust_gt_20ms_per_10k_hrs": 13.62,
+        "n_pres_3h_pairs": 81973,
+        "hours_dp_le_neg6hpa_3h": 12,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 1.46
+      },
+      "41048": {
+        "station": "41048",
+        "name": "West Bermuda (Perimeter)",
+        "group": "triangle_region",
+        "inside_polygon": false,
+        "station_years_files": 9,
+        "n_wave_hours": 71211,
+        "wvht_mean_m": 1.877,
+        "wvht_p99_m": 5.66,
+        "wvht_max_m": 12.12,
+        "hours_hs_gt_6m": 522,
+        "rate_hs_gt_6m_per_10k_hrs": 73.3,
+        "hours_hs_gt_8m": 105,
+        "rate_hs_gt_8m_per_10k_hrs": 14.74,
+        "n_steep_valid_hours": 71211,
+        "hours_steep_ge4m_S045": 35,
+        "rate_steep_per_10k_hrs": 4.91,
+        "n_gust_hours": 64302,
+        "hours_gust_gt_20ms": 373,
+        "rate_gust_gt_20ms_per_10k_hrs": 58.01,
+        "n_pres_3h_pairs": 71075,
+        "hours_dp_le_neg6hpa_3h": 55,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 7.74
+      },
+      "41049": {
+        "station": "41049",
+        "name": "South Bermuda (Perimeter)",
+        "group": "triangle_region",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 84973,
+        "wvht_mean_m": 1.794,
+        "wvht_p99_m": 4.55,
+        "wvht_max_m": 8.94,
+        "hours_hs_gt_6m": 142,
+        "rate_hs_gt_6m_per_10k_hrs": 16.71,
+        "hours_hs_gt_8m": 10,
+        "rate_hs_gt_8m_per_10k_hrs": 1.18,
+        "n_steep_valid_hours": 84973,
+        "hours_steep_ge4m_S045": 9,
+        "rate_steep_per_10k_hrs": 1.06,
+        "n_gust_hours": 85854,
+        "hours_gust_gt_20ms": 87,
+        "rate_gust_gt_20ms_per_10k_hrs": 10.13,
+        "n_pres_3h_pairs": 81148,
+        "hours_dp_le_neg6hpa_3h": 6,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 0.74
+      },
+      "41010": {
+        "station": "41010",
+        "name": "Canaveral East (Perimeter)",
+        "group": "triangle_region",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 61774,
+        "wvht_mean_m": 1.483,
+        "wvht_p99_m": 4.39,
+        "wvht_max_m": 9.99,
+        "hours_hs_gt_6m": 78,
+        "rate_hs_gt_6m_per_10k_hrs": 12.63,
+        "hours_hs_gt_8m": 25,
+        "rate_hs_gt_8m_per_10k_hrs": 4.05,
+        "n_steep_valid_hours": 61718,
+        "hours_steep_ge4m_S045": 13,
+        "rate_steep_per_10k_hrs": 2.11,
+        "n_gust_hours": 69220,
+        "hours_gust_gt_20ms": 246,
+        "rate_gust_gt_20ms_per_10k_hrs": 35.54,
+        "n_pres_3h_pairs": 66118,
+        "hours_dp_le_neg6hpa_3h": 9,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 1.36
+      },
+      "41043": {
+        "station": "41043",
+        "name": "NE Puerto Rico (Perimeter)",
+        "group": "triangle_region",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 83466,
+        "wvht_mean_m": 1.792,
+        "wvht_p99_m": 3.77,
+        "wvht_max_m": 13.42,
+        "hours_hs_gt_6m": 28,
+        "rate_hs_gt_6m_per_10k_hrs": 3.35,
+        "hours_hs_gt_8m": 4,
+        "rate_hs_gt_8m_per_10k_hrs": 0.48,
+        "n_steep_valid_hours": 83466,
+        "hours_steep_ge4m_S045": 7,
+        "rate_steep_per_10k_hrs": 0.84,
+        "n_gust_hours": 84587,
+        "hours_gust_gt_20ms": 30,
+        "rate_gust_gt_20ms_per_10k_hrs": 3.55,
+        "n_pres_3h_pairs": 81304,
+        "hours_dp_le_neg6hpa_3h": 5,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 0.61
+      },
+      "42001": {
+        "station": "42001",
+        "name": "Mid Gulf",
+        "group": "gulf_control",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 53011,
+        "wvht_mean_m": 1.038,
+        "wvht_p99_m": 3.36,
+        "wvht_max_m": 5.92,
+        "hours_hs_gt_6m": 0,
+        "rate_hs_gt_6m_per_10k_hrs": 0.0,
+        "hours_hs_gt_8m": 0,
+        "rate_hs_gt_8m_per_10k_hrs": 0.0,
+        "n_steep_valid_hours": 50836,
+        "hours_steep_ge4m_S045": 1,
+        "rate_steep_per_10k_hrs": 0.2,
+        "n_gust_hours": 61266,
+        "hours_gust_gt_20ms": 50,
+        "rate_gust_gt_20ms_per_10k_hrs": 8.16,
+        "n_pres_3h_pairs": 61646,
+        "hours_dp_le_neg6hpa_3h": 3,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 0.49
+      },
+      "42002": {
+        "station": "42002",
+        "name": "West Gulf",
+        "group": "gulf_control",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 84865,
+        "wvht_mean_m": 1.227,
+        "wvht_p99_m": 3.65,
+        "wvht_max_m": 10.76,
+        "hours_hs_gt_6m": 17,
+        "rate_hs_gt_6m_per_10k_hrs": 2.0,
+        "hours_hs_gt_8m": 5,
+        "rate_hs_gt_8m_per_10k_hrs": 0.59,
+        "n_steep_valid_hours": 84092,
+        "hours_steep_ge4m_S045": 5,
+        "rate_steep_per_10k_hrs": 0.59,
+        "n_gust_hours": 85134,
+        "hours_gust_gt_20ms": 93,
+        "rate_gust_gt_20ms_per_10k_hrs": 10.92,
+        "n_pres_3h_pairs": 78759,
+        "hours_dp_le_neg6hpa_3h": 10,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 1.27
+      },
+      "42003": {
+        "station": "42003",
+        "name": "East Gulf",
+        "group": "gulf_control",
+        "inside_polygon": false,
+        "station_years_files": 8,
+        "n_wave_hours": 52488,
+        "wvht_mean_m": 1.048,
+        "wvht_p99_m": 3.31,
+        "wvht_max_m": 8.36,
+        "hours_hs_gt_6m": 33,
+        "rate_hs_gt_6m_per_10k_hrs": 6.29,
+        "hours_hs_gt_8m": 2,
+        "rate_hs_gt_8m_per_10k_hrs": 0.38,
+        "n_steep_valid_hours": 50891,
+        "hours_steep_ge4m_S045": 5,
+        "rate_steep_per_10k_hrs": 0.98,
+        "n_gust_hours": 52856,
+        "hours_gust_gt_20ms": 73,
+        "rate_gust_gt_20ms_per_10k_hrs": 13.81,
+        "n_pres_3h_pairs": 52558,
+        "hours_dp_le_neg6hpa_3h": 0,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 0.0
+      },
+      "42039": {
+        "station": "42039",
+        "name": "Pensacola",
+        "group": "gulf_control",
+        "inside_polygon": false,
+        "station_years_files": 9,
+        "n_wave_hours": 67310,
+        "wvht_mean_m": 0.965,
+        "wvht_p99_m": 3.31,
+        "wvht_max_m": 9.36,
+        "hours_hs_gt_6m": 10,
+        "rate_hs_gt_6m_per_10k_hrs": 1.49,
+        "hours_hs_gt_8m": 1,
+        "rate_hs_gt_8m_per_10k_hrs": 0.15,
+        "n_steep_valid_hours": 64481,
+        "hours_steep_ge4m_S045": 18,
+        "rate_steep_per_10k_hrs": 2.79,
+        "n_gust_hours": 68797,
+        "hours_gust_gt_20ms": 104,
+        "rate_gust_gt_20ms_per_10k_hrs": 15.12,
+        "n_pres_3h_pairs": 67664,
+        "hours_dp_le_neg6hpa_3h": 7,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 1.03
+      },
+      "41002": {
+        "station": "41002",
+        "name": "South Hatteras",
+        "group": "natl_control",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 69514,
+        "wvht_mean_m": 1.722,
+        "wvht_p99_m": 5.16,
+        "wvht_max_m": 10.06,
+        "hours_hs_gt_6m": 296,
+        "rate_hs_gt_6m_per_10k_hrs": 42.58,
+        "hours_hs_gt_8m": 27,
+        "rate_hs_gt_8m_per_10k_hrs": 3.88,
+        "n_steep_valid_hours": 69514,
+        "hours_steep_ge4m_S045": 47,
+        "rate_steep_per_10k_hrs": 6.76,
+        "n_gust_hours": 79901,
+        "hours_gust_gt_20ms": 532,
+        "rate_gust_gt_20ms_per_10k_hrs": 66.58,
+        "n_pres_3h_pairs": 75504,
+        "hours_dp_le_neg6hpa_3h": 20,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 2.65
+      },
+      "44008": {
+        "station": "44008",
+        "name": "Nantucket",
+        "group": "natl_control",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 74334,
+        "wvht_mean_m": 1.736,
+        "wvht_p99_m": 5.52,
+        "wvht_max_m": 11.57,
+        "hours_hs_gt_6m": 448,
+        "rate_hs_gt_6m_per_10k_hrs": 60.27,
+        "hours_hs_gt_8m": 46,
+        "rate_hs_gt_8m_per_10k_hrs": 6.19,
+        "n_steep_valid_hours": 74334,
+        "hours_steep_ge4m_S045": 102,
+        "rate_steep_per_10k_hrs": 13.72,
+        "n_gust_hours": 69703,
+        "hours_gust_gt_20ms": 879,
+        "rate_gust_gt_20ms_per_10k_hrs": 126.11,
+        "n_pres_3h_pairs": 74210,
+        "hours_dp_le_neg6hpa_3h": 403,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 54.31
+      },
+      "44011": {
+        "station": "44011",
+        "name": "Georges Bank",
+        "group": "natl_control",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 60484,
+        "wvht_mean_m": 1.945,
+        "wvht_p99_m": 6.33,
+        "wvht_max_m": 13.03,
+        "hours_hs_gt_6m": 780,
+        "rate_hs_gt_6m_per_10k_hrs": 128.96,
+        "hours_hs_gt_8m": 125,
+        "rate_hs_gt_8m_per_10k_hrs": 20.67,
+        "n_steep_valid_hours": 60484,
+        "hours_steep_ge4m_S045": 83,
+        "rate_steep_per_10k_hrs": 13.72,
+        "n_gust_hours": 31902,
+        "hours_gust_gt_20ms": 359,
+        "rate_gust_gt_20ms_per_10k_hrs": 112.53,
+        "n_pres_3h_pairs": 60039,
+        "hours_dp_le_neg6hpa_3h": 404,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 67.29
+      },
+      "44014": {
+        "station": "44014",
+        "name": "Virginia Beach",
+        "group": "natl_control",
+        "inside_polygon": false,
+        "station_years_files": 10,
+        "n_wave_hours": 77976,
+        "wvht_mean_m": 1.447,
+        "wvht_p99_m": 4.4,
+        "wvht_max_m": 8.47,
+        "hours_hs_gt_6m": 80,
+        "rate_hs_gt_6m_per_10k_hrs": 10.26,
+        "hours_hs_gt_8m": 1,
+        "rate_hs_gt_8m_per_10k_hrs": 0.13,
+        "n_steep_valid_hours": 77975,
+        "hours_steep_ge4m_S045": 36,
+        "rate_steep_per_10k_hrs": 4.62,
+        "n_gust_hours": 79401,
+        "hours_gust_gt_20ms": 395,
+        "rate_gust_gt_20ms_per_10k_hrs": 49.75,
+        "n_pres_3h_pairs": 78748,
+        "hours_dp_le_neg6hpa_3h": 148,
+        "rate_dp_neg6hpa_3h_per_10k_hrs": 18.79
+      }
+    }
+  },
+  "modality_4_noaa_gdp_drifters": {
+    "source": "NOAA AOML Global Drifter Program 6-Hour QC Dataset (DOI: 10.25921/7ntx-z961, 2019-2024)",
+    "total_valid_fixes_4_downloaded_boxes": 324736,
+    "florida_current_core_note": "Florida Current / Gulf Stream core (25-30N, 80.2-79.0W) borders the western Miami-Bahamas gateway of the Triangle (mostly just west of the Miami-Bermuda rhumb line).",
+    "regions": {
+      "florida_current_gulf_stream_core": {
+        "all": {
+          "n_6h_fixes": 1530,
+          "n_unique_drifters": 82,
+          "frac_drogued_15m": 0.3817,
+          "speed_mean_ms": 0.803,
+          "speed_median_ms": 0.639,
+          "speed_p95_ms": 1.837,
+          "speed_max_ms": 2.523,
+          "speed_p95_mph": 4.11,
+          "speed_max_mph": 5.64,
+          "frac_ge_1_5_ms": 0.1556,
+          "n_24h_windows": 408,
+          "n_24h_drifters": 80,
+          "n_72h_windows": 161,
+          "n_72h_drifters": 70,
+          "drift_24h_median_km": 54.5,
+          "drift_24h_p90_km": 140.5,
+          "frac_gt_50mi_radius_24h": 0.3578,
+          "drift_72h_median_km": 154.2,
+          "drift_72h_p90_km": 393.0,
+          "drift_72h_median_miles": 95.8,
+          "drift_72h_p90_miles": 244.2,
+          "frac_end_gt_50mi_radius_72h": 0.7081,
+          "frac_ever_gt_50mi_radius_72h": 0.7143,
+          "frac_end_gt_100mi_radius_72h": 0.4969
+        },
+        "drogued_15m": {
+          "n_6h_fixes": 584,
+          "n_unique_drifters": 29,
+          "frac_drogued_15m": 1.0,
+          "speed_mean_ms": 0.883,
+          "speed_median_ms": 0.774,
+          "speed_p95_ms": 1.828,
+          "speed_max_ms": 2.356,
+          "speed_p95_mph": 4.09,
+          "speed_max_mph": 5.27,
+          "frac_ge_1_5_ms": 0.1832,
+          "n_24h_windows": 159,
+          "n_24h_drifters": 29,
+          "n_72h_windows": 66,
+          "n_72h_drifters": 29,
+          "drift_24h_median_km": 65.0,
+          "drift_24h_p90_km": 144.8,
+          "frac_gt_50mi_radius_24h": 0.4277,
+          "drift_72h_median_km": 180.9,
+          "drift_72h_p90_km": 424.9,
+          "drift_72h_median_miles": 112.4,
+          "drift_72h_p90_miles": 264.0,
+          "frac_end_gt_50mi_radius_72h": 0.803,
+          "frac_ever_gt_50mi_radius_72h": 0.803,
+          "frac_end_gt_100mi_radius_72h": 0.5606
+        },
+        "undrogued_surface": {
+          "n_6h_fixes": 946,
+          "n_unique_drifters": 55,
+          "frac_drogued_15m": 0.0,
+          "speed_mean_ms": 0.753,
+          "speed_median_ms": 0.575,
+          "speed_p95_ms": 1.851,
+          "speed_max_ms": 2.523,
+          "speed_p95_mph": 4.14,
+          "speed_max_mph": 5.64,
+          "frac_ge_1_5_ms": 0.1385,
+          "n_24h_windows": 249,
+          "n_24h_drifters": 52,
+          "n_72h_windows": 95,
+          "n_72h_drifters": 42,
+          "drift_24h_median_km": 48.3,
+          "drift_24h_p90_km": 134.2,
+          "frac_gt_50mi_radius_24h": 0.3133,
+          "drift_72h_median_km": 125.7,
+          "drift_72h_p90_km": 349.6,
+          "drift_72h_median_miles": 78.1,
+          "drift_72h_p90_miles": 217.2,
+          "frac_end_gt_50mi_radius_72h": 0.6421,
+          "frac_ever_gt_50mi_radius_72h": 0.6526,
+          "frac_end_gt_100mi_radius_72h": 0.4526
+        }
+      },
+      "bermuda_triangle_polygon_all": {
+        "all": {
+          "n_6h_fixes": 112106,
+          "n_unique_drifters": 238,
+          "frac_drogued_15m": 0.1697,
+          "speed_mean_ms": 0.251,
+          "speed_median_ms": 0.226,
+          "speed_p95_ms": 0.527,
+          "speed_max_ms": 2.529,
+          "speed_p95_mph": 1.18,
+          "speed_max_mph": 5.66,
+          "frac_ge_1_5_ms": 0.0002,
+          "n_24h_windows": 28208,
+          "n_24h_drifters": 233,
+          "n_72h_windows": 9557,
+          "n_72h_drifters": 230,
+          "drift_24h_median_km": 18.3,
+          "drift_24h_p90_km": 35.9,
+          "frac_gt_50mi_radius_24h": 0.001,
+          "drift_72h_median_km": 50.0,
+          "drift_72h_p90_km": 94.8,
+          "drift_72h_median_miles": 31.1,
+          "drift_72h_p90_miles": 58.9,
+          "frac_end_gt_50mi_radius_72h": 0.1821,
+          "frac_ever_gt_50mi_radius_72h": 0.1839,
+          "frac_end_gt_100mi_radius_72h": 0.0053
+        },
+        "drogued_15m": {
+          "n_6h_fixes": 19024,
+          "n_unique_drifters": 55,
+          "frac_drogued_15m": 1.0,
+          "speed_mean_ms": 0.225,
+          "speed_median_ms": 0.2,
+          "speed_p95_ms": 0.486,
+          "speed_max_ms": 2.286,
+          "speed_p95_mph": 1.09,
+          "speed_max_mph": 5.11,
+          "frac_ge_1_5_ms": 0.0004,
+          "n_24h_windows": 4778,
+          "n_24h_drifters": 55,
+          "n_72h_windows": 1617,
+          "n_72h_drifters": 54,
+          "drift_24h_median_km": 16.1,
+          "drift_24h_p90_km": 33.0,
+          "frac_gt_50mi_radius_24h": 0.0017,
+          "drift_72h_median_km": 45.4,
+          "drift_72h_p90_km": 88.3,
+          "drift_72h_median_miles": 28.2,
+          "drift_72h_p90_miles": 54.9,
+          "frac_end_gt_50mi_radius_72h": 0.1435,
+          "frac_ever_gt_50mi_radius_72h": 0.1447,
+          "frac_end_gt_100mi_radius_72h": 0.0062
+        },
+        "undrogued_surface": {
+          "n_6h_fixes": 93082,
+          "n_unique_drifters": 213,
+          "frac_drogued_15m": 0.0,
+          "speed_mean_ms": 0.256,
+          "speed_median_ms": 0.232,
+          "speed_p95_ms": 0.533,
+          "speed_max_ms": 2.529,
+          "speed_p95_mph": 1.19,
+          "speed_max_mph": 5.66,
+          "frac_ge_1_5_ms": 0.0001,
+          "n_24h_windows": 23414,
+          "n_24h_drifters": 203,
+          "n_72h_windows": 7930,
+          "n_72h_drifters": 199,
+          "drift_24h_median_km": 18.7,
+          "drift_24h_p90_km": 36.5,
+          "frac_gt_50mi_radius_24h": 0.0009,
+          "drift_72h_median_km": 51.0,
+          "drift_72h_p90_km": 95.9,
+          "drift_72h_median_miles": 31.7,
+          "drift_72h_p90_miles": 59.6,
+          "frac_end_gt_50mi_radius_72h": 0.1897,
+          "frac_ever_gt_50mi_radius_72h": 0.1917,
+          "frac_end_gt_100mi_radius_72h": 0.005
+        }
+      },
+      "bermuda_triangle_sargasso_interior": {
+        "all": {
+          "n_6h_fixes": 109098,
+          "n_unique_drifters": 213,
+          "frac_drogued_15m": 0.1694,
+          "speed_mean_ms": 0.249,
+          "speed_median_ms": 0.225,
+          "speed_p95_ms": 0.52,
+          "speed_max_ms": 2.529,
+          "speed_p95_mph": 1.16,
+          "speed_max_mph": 5.66,
+          "frac_ge_1_5_ms": 0.0001,
+          "n_24h_windows": 27468,
+          "n_24h_drifters": 211,
+          "n_72h_windows": 9314,
+          "n_72h_drifters": 211,
+          "drift_24h_median_km": 18.2,
+          "drift_24h_p90_km": 35.6,
+          "frac_gt_50mi_radius_24h": 0.0004,
+          "drift_72h_median_km": 50.0,
+          "drift_72h_p90_km": 94.1,
+          "drift_72h_median_miles": 31.1,
+          "drift_72h_p90_miles": 58.5,
+          "frac_end_gt_50mi_radius_72h": 0.1789,
+          "frac_ever_gt_50mi_radius_72h": 0.1805,
+          "frac_end_gt_100mi_radius_72h": 0.0033
+        }
+      },
+      "gulf_of_mexico": {
+        "all": {
+          "n_6h_fixes": 21805,
+          "n_unique_drifters": 121,
+          "frac_drogued_15m": 0.1173,
+          "speed_mean_ms": 0.413,
+          "speed_median_ms": 0.313,
+          "speed_p95_ms": 1.111,
+          "speed_max_ms": 2.499,
+          "speed_p95_mph": 2.49,
+          "speed_max_mph": 5.59,
+          "frac_ge_1_5_ms": 0.0112,
+          "n_24h_windows": 5347,
+          "n_24h_drifters": 120,
+          "n_72h_windows": 1725,
+          "n_72h_drifters": 118,
+          "drift_24h_median_km": 24.5,
+          "drift_24h_p90_km": 74.2,
+          "frac_gt_50mi_radius_24h": 0.0791,
+          "drift_72h_median_km": 66.7,
+          "drift_72h_p90_km": 198.1,
+          "drift_72h_median_miles": 41.5,
+          "drift_72h_p90_miles": 123.1,
+          "frac_end_gt_50mi_radius_72h": 0.411,
+          "frac_ever_gt_50mi_radius_72h": 0.4139,
+          "frac_end_gt_100mi_radius_72h": 0.1687
+        },
+        "drogued_15m": {
+          "n_6h_fixes": 2557,
+          "n_unique_drifters": 18,
+          "frac_drogued_15m": 1.0,
+          "speed_mean_ms": 0.386,
+          "speed_median_ms": 0.243,
+          "speed_p95_ms": 1.185,
+          "speed_max_ms": 1.958,
+          "speed_p95_mph": 2.65,
+          "speed_max_mph": 4.38,
+          "frac_ge_1_5_ms": 0.0137,
+          "n_24h_windows": 625,
+          "n_24h_drifters": 17,
+          "n_72h_windows": 203,
+          "n_72h_drifters": 17,
+          "drift_24h_median_km": 18.8,
+          "drift_24h_p90_km": 82.1,
+          "frac_gt_50mi_radius_24h": 0.1056,
+          "drift_72h_median_km": 50.2,
+          "drift_72h_p90_km": 215.7,
+          "drift_72h_median_miles": 31.2,
+          "drift_72h_p90_miles": 134.0,
+          "frac_end_gt_50mi_radius_72h": 0.3498,
+          "frac_ever_gt_50mi_radius_72h": 0.3498,
+          "frac_end_gt_100mi_radius_72h": 0.197
+        }
+      },
+      "ne_atlantic": {
+        "all": {
+          "n_6h_fixes": 37177,
+          "n_unique_drifters": 183,
+          "frac_drogued_15m": 0.393,
+          "speed_mean_ms": 0.475,
+          "speed_median_ms": 0.323,
+          "speed_p95_ms": 1.491,
+          "speed_max_ms": 2.831,
+          "speed_p95_mph": 3.34,
+          "speed_max_mph": 6.33,
+          "frac_ge_1_5_ms": 0.0491,
+          "n_24h_windows": 9006,
+          "n_24h_drifters": 182,
+          "n_72h_windows": 2857,
+          "n_72h_drifters": 176,
+          "drift_24h_median_km": 26.0,
+          "drift_24h_p90_km": 87.9,
+          "frac_gt_50mi_radius_24h": 0.1164,
+          "drift_72h_median_km": 63.5,
+          "drift_72h_p90_km": 200.7,
+          "drift_72h_median_miles": 39.5,
+          "drift_72h_p90_miles": 124.7,
+          "frac_end_gt_50mi_radius_72h": 0.3931,
+          "frac_ever_gt_50mi_radius_72h": 0.4144,
+          "frac_end_gt_100mi_radius_72h": 0.1453
+        },
+        "drogued_15m": {
+          "n_6h_fixes": 14609,
+          "n_unique_drifters": 67,
+          "frac_drogued_15m": 1.0,
+          "speed_mean_ms": 0.373,
+          "speed_median_ms": 0.215,
+          "speed_p95_ms": 1.402,
+          "speed_max_ms": 2.777,
+          "speed_p95_mph": 3.14,
+          "speed_max_mph": 6.21,
+          "frac_ge_1_5_ms": 0.0412,
+          "n_24h_windows": 3567,
+          "n_24h_drifters": 67,
+          "n_72h_windows": 1148,
+          "n_72h_drifters": 64,
+          "drift_24h_median_km": 17.3,
+          "drift_24h_p90_km": 76.8,
+          "frac_gt_50mi_radius_24h": 0.0925,
+          "drift_72h_median_km": 46.1,
+          "drift_72h_p90_km": 166.2,
+          "drift_72h_median_miles": 28.7,
+          "drift_72h_p90_miles": 103.3,
+          "frac_end_gt_50mi_radius_72h": 0.2631,
+          "frac_ever_gt_50mi_radius_72h": 0.2822,
+          "frac_end_gt_100mi_radius_72h": 0.1071
+        }
+      },
+      "california_coast": {
+        "all": {
+          "n_6h_fixes": 55619,
+          "n_unique_drifters": 198,
+          "frac_drogued_15m": 0.8176,
+          "speed_mean_ms": 0.167,
+          "speed_median_ms": 0.143,
+          "speed_p95_ms": 0.375,
+          "speed_max_ms": 2.601,
+          "speed_p95_mph": 0.84,
+          "speed_max_mph": 5.82,
+          "frac_ge_1_5_ms": 0.0001,
+          "n_24h_windows": 13689,
+          "n_24h_drifters": 195,
+          "n_72h_windows": 4457,
+          "n_72h_drifters": 189,
+          "drift_24h_median_km": 11.7,
+          "drift_24h_p90_km": 25.7,
+          "frac_gt_50mi_radius_24h": 0.0003,
+          "drift_72h_median_km": 33.6,
+          "drift_72h_p90_km": 71.0,
+          "drift_72h_median_miles": 20.9,
+          "drift_72h_p90_miles": 44.1,
+          "frac_end_gt_50mi_radius_72h": 0.0608,
+          "frac_ever_gt_50mi_radius_72h": 0.061,
+          "frac_end_gt_100mi_radius_72h": 0.0009
+        },
+        "drogued_15m": {
+          "n_6h_fixes": 45476,
+          "n_unique_drifters": 162,
+          "frac_drogued_15m": 1.0,
+          "speed_mean_ms": 0.158,
+          "speed_median_ms": 0.136,
+          "speed_p95_ms": 0.352,
+          "speed_max_ms": 2.601,
+          "speed_p95_mph": 0.79,
+          "speed_max_mph": 5.82,
+          "frac_ge_1_5_ms": 0.0002,
+          "n_24h_windows": 11202,
+          "n_24h_drifters": 160,
+          "n_72h_windows": 3652,
+          "n_72h_drifters": 158,
+          "drift_24h_median_km": 11.2,
+          "drift_24h_p90_km": 24.2,
+          "frac_gt_50mi_radius_24h": 0.0004,
+          "drift_72h_median_km": 32.1,
+          "drift_72h_p90_km": 67.8,
+          "drift_72h_median_miles": 20.0,
+          "drift_72h_p90_miles": 42.1,
+          "frac_end_gt_50mi_radius_72h": 0.0512,
+          "frac_ever_gt_50mi_radius_72h": 0.0515,
+          "frac_end_gt_100mi_radius_72h": 0.0003
+        }
+      }
+    }
+  },
+  "elapsed_sec": 19.9
+}

@@ -1,0 +1,4294 @@
+{
+ "data_sha256": "80b17c8e81223d41126c4fd8581664a69546e06bcdb4156fdef75c27da0d1af3",
+ "settings": {
+  "primary_threshold_km": 10.0,
+  "primary_lag_days": 365,
+  "bootstrap_resamples": 2000,
+  "permutations": 1000,
+  "seed": 20261227,
+  "ridge": 1.0,
+  "numpy": "2.5.5",
+  "improvement": "Brier(baseline) - Brier(model), positive is better"
+ },
+ "population": {
+  "filter_steps": [
+   [
+    "rows in the SODIR table",
+    2205
+   ],
+   [
+    "planned purpose is WILDCAT",
+    1524
+   ],
+   [
+    "initial wellbore (no sidetracks or re-entries)",
+    1347
+   ],
+   [
+    "valid coordinates",
+    1347
+   ],
+   [
+    "entry date present",
+    1340
+   ],
+   [
+    "completion date present and not before entry",
+    1338
+   ]
+  ],
+  "split": {
+   "history_only_entered_before_2013_completed_by_2022": 942,
+   "development_entered_2013_or_later_completed_by_2022": 305,
+   "holdout_completed_2023_to_2025": 74,
+   "completed_after_2025_not_used": 17
+  },
+  "sources": {
+   "all_exploration_wellbores_with_valid_dates_and_coordinates": 2152,
+   "of_which_completed_by_2022": 1997,
+   "of_which_completed_by_2022_and_discovery": 557,
+   "earliest_completion": "1966-10-10",
+   "composition_by_type_completed_by_2025": {
+    "discovery": {
+     "total": 608,
+     "initial_wildcats": 536,
+     "wildcat_sidetracks_and_reentries": 44,
+     "appraisal_wellbores": 28,
+     "other_purpose": 0
+    },
+    "non_discovery": {
+     "total": 1519,
+     "initial_wildcats": 785,
+     "wildcat_sidetracks_and_reentries": 116,
+     "appraisal_wellbores": 613,
+     "other_purpose": 5
+    },
+    "dry_or_shows": {
+     "total": 837,
+     "initial_wildcats": 671,
+     "wildcat_sidetracks_and_reentries": 56,
+     "appraisal_wellbores": 109,
+     "other_purpose": 1
+    },
+    "dry_or_shows_initial_wildcats": {
+     "total": 671,
+     "initial_wildcats": 671,
+     "wildcat_sidetracks_and_reentries": 0,
+     "appraisal_wellbores": 0,
+     "other_purpose": 0
+    },
+    "any_result": {
+     "total": 2127,
+     "initial_wildcats": 1321,
+     "wildcat_sidetracks_and_reentries": 160,
+     "appraisal_wellbores": 641,
+     "other_purpose": 5
+    }
+   }
+  }
+ },
+ "development_2013_2022": {
+  "wells": 305,
+  "cells": 94,
+  "completion_years": 10,
+  "wells_by_sea": {
+   "NORTH SEA": 166,
+   "NORWEGIAN SEA": 79,
+   "BARENTS SEA": 60
+  },
+  "median_km_to_prior_discovery": 6.475555,
+  "missing_water_depth": [],
+  "outcomes": {
+   "all_discoveries": {
+    "hits": 135,
+    "rate": 0.442623,
+    "primary": {
+     "brier_baseline": 0.249384,
+     "brier_model": 0.244718,
+     "improvement": {
+      "estimate": 0.004665,
+      "ci95_year_block": [
+       -0.002329,
+       0.010968
+      ],
+      "ci95_cell_block": [
+       -0.001553,
+       0.010402
+      ]
+     },
+     "relative_improvement_pct": 1.870665,
+     "near": {
+      "hits": 99,
+      "wells": 205,
+      "rate": 0.482927
+     },
+     "far": {
+      "hits": 36,
+      "wells": 100,
+      "rate": 0.36
+     },
+     "hit_rate_difference": {
+      "estimate": 0.122927,
+      "ci95_year_block": [
+       -0.029766,
+       0.264821
+      ],
+      "ci95_cell_block": [
+       -0.004661,
+       0.247522
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.572505,
+      "ci95_year_block": [
+       0.483089,
+       0.660146
+      ],
+      "ci95_cell_block": [
+       0.502344,
+       0.647585
+      ]
+     },
+     "auc_forecast_baseline": 0.507342,
+     "auc_forecast_model": 0.533834,
+     "auc_forecast_difference": 0.026492
+    },
+    "calibration": {
+     "observed_rate": 0.442623,
+     "baseline": {
+      "mean_forecast": 0.390068,
+      "forecast_minus_observed": -0.052555,
+      "mean_forecast_near": 0.390335,
+      "mean_forecast_far": 0.38952,
+      "brier": 0.249384,
+      "brier_mean_shift_component": 0.002762,
+      "brier_remainder": 0.246621
+     },
+     "distance_rule": {
+      "mean_forecast": 0.411547,
+      "forecast_minus_observed": -0.031076,
+      "mean_forecast_near": 0.443572,
+      "mean_forecast_far": 0.345895,
+      "brier": 0.244718,
+      "brier_mean_shift_component": 0.000966,
+      "brier_remainder": 0.243753
+     },
+     "improvement": {
+      "total": 0.004665,
+      "from_mean_shift": 0.001796,
+      "from_remainder": 0.002869,
+      "mean_shift_pct_of_total": 38.505333
+     },
+     "near_share": {
+      "targets": 0.672131,
+      "past_wells_mean": 0.451062
+     },
+     "always_50_percent": {
+      "brier": 0.25,
+      "improvement_of_distance_rule": 0.005282
+     }
+    },
+    "by_completion_year": {
+     "2013": {
+      "wells": 35,
+      "improvement": 0.009214,
+      "near_hits": 10,
+      "near_wells": 20,
+      "far_hits": 4,
+      "far_wells": 15
+     },
+     "2014": {
+      "wells": 38,
+      "improvement": -0.015768,
+      "near_hits": 7,
+      "near_wells": 22,
+      "far_hits": 10,
+      "far_wells": 16
+     },
+     "2015": {
+      "wells": 39,
+      "improvement": -0.003606,
+      "near_hits": 11,
+      "near_wells": 30,
+      "far_hits": 3,
+      "far_wells": 9
+     },
+     "2016": {
+      "wells": 23,
+      "improvement": 0.018026,
+      "near_hits": 11,
+      "near_wells": 18,
+      "far_hits": 1,
+      "far_wells": 5
+     },
+     "2017": {
+      "wells": 21,
+      "improvement": 0.001483,
+      "near_hits": 6,
+      "near_wells": 11,
+      "far_hits": 5,
+      "far_wells": 10
+     },
+     "2018": {
+      "wells": 26,
+      "improvement": 0.001558,
+      "near_hits": 8,
+      "near_wells": 18,
+      "far_hits": 3,
+      "far_wells": 8
+     },
+     "2019": {
+      "wells": 44,
+      "improvement": 0.010582,
+      "near_hits": 16,
+      "near_wells": 32,
+      "far_hits": 2,
+      "far_wells": 12
+     },
+     "2020": {
+      "wells": 24,
+      "improvement": 0.017448,
+      "near_hits": 10,
+      "near_wells": 16,
+      "far_hits": 2,
+      "far_wells": 8
+     },
+     "2021": {
+      "wells": 26,
+      "improvement": 0.009432,
+      "near_hits": 10,
+      "near_wells": 17,
+      "far_hits": 4,
+      "far_wells": 9
+     },
+     "2022": {
+      "wells": 29,
+      "improvement": 0.007737,
+      "near_hits": 10,
+      "near_wells": 21,
+      "far_hits": 2,
+      "far_wells": 8
+     }
+    },
+    "threshold_sensitivity": {
+     "5_km": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.248108,
+      "improvement": {
+       "estimate": 0.001275,
+       "ci95_year_block": [
+        -0.005689,
+        0.008015
+       ],
+       "ci95_cell_block": [
+        -0.003769,
+        0.006601
+       ]
+      },
+      "relative_improvement_pct": 0.511277,
+      "near": {
+       "hits": 50,
+       "wells": 103,
+       "rate": 0.485437
+      },
+      "far": {
+       "hits": 85,
+       "wells": 202,
+       "rate": 0.420792
+      },
+      "hit_rate_difference": {
+       "estimate": 0.064645,
+       "ci95_year_block": [
+        -0.085911,
+        0.209113
+       ],
+       "ci95_cell_block": [
+        -0.039971,
+        0.181916
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.572505,
+       "ci95_year_block": [
+        0.483089,
+        0.660146
+       ],
+       "ci95_cell_block": [
+        0.502344,
+        0.647585
+       ]
+      },
+      "auc_forecast_baseline": 0.507342,
+      "auc_forecast_model": 0.514488,
+      "auc_forecast_difference": 0.007146
+     },
+     "10_km": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.244718,
+      "improvement": {
+       "estimate": 0.004665,
+       "ci95_year_block": [
+        -0.002329,
+        0.010968
+       ],
+       "ci95_cell_block": [
+        -0.001553,
+        0.010402
+       ]
+      },
+      "relative_improvement_pct": 1.870665,
+      "near": {
+       "hits": 99,
+       "wells": 205,
+       "rate": 0.482927
+      },
+      "far": {
+       "hits": 36,
+       "wells": 100,
+       "rate": 0.36
+      },
+      "hit_rate_difference": {
+       "estimate": 0.122927,
+       "ci95_year_block": [
+        -0.029766,
+        0.264821
+       ],
+       "ci95_cell_block": [
+        -0.004661,
+        0.247522
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.572505,
+       "ci95_year_block": [
+        0.483089,
+        0.660146
+       ],
+       "ci95_cell_block": [
+        0.502344,
+        0.647585
+       ]
+      },
+      "auc_forecast_baseline": 0.507342,
+      "auc_forecast_model": 0.533834,
+      "auc_forecast_difference": 0.026492
+     },
+     "12_km": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.245059,
+      "improvement": {
+       "estimate": 0.004324,
+       "ci95_year_block": [
+        -0.001573,
+        0.010209
+       ],
+       "ci95_cell_block": [
+        -0.000997,
+        0.009325
+       ]
+      },
+      "relative_improvement_pct": 1.733908,
+      "near": {
+       "hits": 105,
+       "wells": 219,
+       "rate": 0.479452
+      },
+      "far": {
+       "hits": 30,
+       "wells": 86,
+       "rate": 0.348837
+      },
+      "hit_rate_difference": {
+       "estimate": 0.130615,
+       "ci95_year_block": [
+        -0.029327,
+        0.280239
+       ],
+       "ci95_cell_block": [
+        -0.007375,
+        0.257109
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.572505,
+       "ci95_year_block": [
+        0.483089,
+        0.660146
+       ],
+       "ci95_cell_block": [
+        0.502344,
+        0.647585
+       ]
+      },
+      "auc_forecast_baseline": 0.507342,
+      "auc_forecast_model": 0.535512,
+      "auc_forecast_difference": 0.02817
+     },
+     "20_km": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.244023,
+      "improvement": {
+       "estimate": 0.005361,
+       "ci95_year_block": [
+        -0.001538,
+        0.011778
+       ],
+       "ci95_cell_block": [
+        -0.001209,
+        0.011787
+       ]
+      },
+      "relative_improvement_pct": 2.149616,
+      "near": {
+       "hits": 117,
+       "wells": 246,
+       "rate": 0.47561
+      },
+      "far": {
+       "hits": 18,
+       "wells": 59,
+       "rate": 0.305085
+      },
+      "hit_rate_difference": {
+       "estimate": 0.170525,
+       "ci95_year_block": [
+        0.001573,
+        0.321749
+       ],
+       "ci95_cell_block": [
+        0.013789,
+        0.322497
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.572505,
+       "ci95_year_block": [
+        0.483089,
+        0.660146
+       ],
+       "ci95_cell_block": [
+        0.502344,
+        0.647585
+       ]
+      },
+      "auc_forecast_baseline": 0.507342,
+      "auc_forecast_model": 0.54,
+      "auc_forecast_difference": 0.032658
+     },
+     "40_km": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.24625,
+      "improvement": {
+       "estimate": 0.003134,
+       "ci95_year_block": [
+        -0.002622,
+        0.008689
+       ],
+       "ci95_cell_block": [
+        -0.003608,
+        0.009156
+       ]
+      },
+      "relative_improvement_pct": 1.256586,
+      "near": {
+       "hits": 125,
+       "wells": 273,
+       "rate": 0.457875
+      },
+      "far": {
+       "hits": 10,
+       "wells": 32,
+       "rate": 0.3125
+      },
+      "hit_rate_difference": {
+       "estimate": 0.145375,
+       "ci95_year_block": [
+        -0.052243,
+        0.30696
+       ],
+       "ci95_cell_block": [
+        -0.056244,
+        0.346144
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.572505,
+       "ci95_year_block": [
+        0.483089,
+        0.660146
+       ],
+       "ci95_cell_block": [
+        0.502344,
+        0.647585
+       ]
+      },
+      "auc_forecast_baseline": 0.507342,
+      "auc_forecast_model": 0.522876,
+      "auc_forecast_difference": 0.015534
+     }
+    },
+    "lag_sensitivity": {
+     "180_days": {
+      "brier_baseline": 0.24948,
+      "brier_model": 0.244643,
+      "improvement": {
+       "estimate": 0.004837,
+       "ci95_year_block": [
+        -0.001914,
+        0.011153
+       ],
+       "ci95_cell_block": [
+        -0.001491,
+        0.010676
+       ]
+      },
+      "relative_improvement_pct": 1.939013,
+      "near": {
+       "hits": 100,
+       "wells": 207,
+       "rate": 0.483092
+      },
+      "far": {
+       "hits": 35,
+       "wells": 98,
+       "rate": 0.357143
+      },
+      "hit_rate_difference": {
+       "estimate": 0.125949,
+       "ci95_year_block": [
+        -0.01636,
+        0.260895
+       ],
+       "ci95_cell_block": [
+        -0.00533,
+        0.249425
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.573943,
+       "ci95_year_block": [
+        0.490337,
+        0.65943
+       ],
+       "ci95_cell_block": [
+        0.504872,
+        0.65009
+       ]
+      },
+      "auc_forecast_baseline": 0.491656,
+      "auc_forecast_model": 0.545468,
+      "auc_forecast_difference": 0.053813
+     },
+     "365_days": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.244718,
+      "improvement": {
+       "estimate": 0.004665,
+       "ci95_year_block": [
+        -0.002329,
+        0.010968
+       ],
+       "ci95_cell_block": [
+        -0.001553,
+        0.010402
+       ]
+      },
+      "relative_improvement_pct": 1.870665,
+      "near": {
+       "hits": 99,
+       "wells": 205,
+       "rate": 0.482927
+      },
+      "far": {
+       "hits": 36,
+       "wells": 100,
+       "rate": 0.36
+      },
+      "hit_rate_difference": {
+       "estimate": 0.122927,
+       "ci95_year_block": [
+        -0.029766,
+        0.264821
+       ],
+       "ci95_cell_block": [
+        -0.004661,
+        0.247522
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.572505,
+       "ci95_year_block": [
+        0.483089,
+        0.660146
+       ],
+       "ci95_cell_block": [
+        0.502344,
+        0.647585
+       ]
+      },
+      "auc_forecast_baseline": 0.507342,
+      "auc_forecast_model": 0.533834,
+      "auc_forecast_difference": 0.026492
+     },
+     "730_days": {
+      "brier_baseline": 0.249417,
+      "brier_model": 0.243147,
+      "improvement": {
+       "estimate": 0.00627,
+       "ci95_year_block": [
+        -0.00214,
+        0.013697
+       ],
+       "ci95_cell_block": [
+        -0.001639,
+        0.013905
+       ]
+      },
+      "relative_improvement_pct": 2.513962,
+      "near": {
+       "hits": 98,
+       "wells": 200,
+       "rate": 0.49
+      },
+      "far": {
+       "hits": 37,
+       "wells": 105,
+       "rate": 0.352381
+      },
+      "hit_rate_difference": {
+       "estimate": 0.137619,
+       "ci95_year_block": [
+        -0.010724,
+        0.263903
+       ],
+       "ci95_cell_block": [
+        0.014973,
+        0.25902
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.588105,
+       "ci95_year_block": [
+        0.498174,
+        0.669319
+       ],
+       "ci95_cell_block": [
+        0.52232,
+        0.658483
+       ]
+      },
+      "auc_forecast_baseline": 0.533965,
+      "auc_forecast_model": 0.56037,
+      "auc_forecast_difference": 0.026405
+     }
+    },
+    "placebo_distance": {
+     "nearest_non_discovery_wellbore": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.244919,
+      "improvement": {
+       "estimate": 0.004464,
+       "ci95_year_block": [
+        -0.005627,
+        0.013871
+       ],
+       "ci95_cell_block": [
+        -0.002072,
+        0.010816
+       ]
+      },
+      "relative_improvement_pct": 1.790191,
+      "near": {
+       "hits": 108,
+       "wells": 227,
+       "rate": 0.475771
+      },
+      "far": {
+       "hits": 27,
+       "wells": 78,
+       "rate": 0.346154
+      },
+      "auc_distance_nearer_first": 0.564009,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.000201,
+       "ci95_year_block": [
+        -0.005038,
+        0.004401
+       ],
+       "ci95_cell_block": [
+        -0.004971,
+        0.005423
+       ]
+      }
+     },
+     "nearest_dry_or_shows_wellbore": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.247778,
+      "improvement": {
+       "estimate": 0.001606,
+       "ci95_year_block": [
+        -0.005148,
+        0.00847
+       ],
+       "ci95_cell_block": [
+        -0.004096,
+        0.006814
+       ]
+      },
+      "relative_improvement_pct": 0.643921,
+      "near": {
+       "hits": 98,
+       "wells": 213,
+       "rate": 0.460094
+      },
+      "far": {
+       "hits": 37,
+       "wells": 92,
+       "rate": 0.402174
+      },
+      "auc_distance_nearer_first": 0.561002,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.003059,
+       "ci95_year_block": [
+        -0.000267,
+        0.005937
+       ],
+       "ci95_cell_block": [
+        -0.001912,
+        0.008566
+       ]
+      }
+     },
+     "nearest_dry_or_shows_initial_wildcat": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.248168,
+      "improvement": {
+       "estimate": 0.001215,
+       "ci95_year_block": [
+        -0.004718,
+        0.006915
+       ],
+       "ci95_cell_block": [
+        -0.003437,
+        0.005519
+       ]
+      },
+      "relative_improvement_pct": 0.48727,
+      "near": {
+       "hits": 93,
+       "wells": 203,
+       "rate": 0.458128
+      },
+      "far": {
+       "hits": 42,
+       "wells": 102,
+       "rate": 0.411765
+      },
+      "auc_distance_nearer_first": 0.55159,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.00345,
+       "ci95_year_block": [
+        -6.6e-05,
+        0.006774
+       ],
+       "ci95_cell_block": [
+        -0.001428,
+        0.008675
+       ]
+      }
+     },
+     "nearest_wellbore_of_any_result": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.244358,
+      "improvement": {
+       "estimate": 0.005026,
+       "ci95_year_block": [
+        -0.000751,
+        0.010518
+       ],
+       "ci95_cell_block": [
+        -0.000519,
+        0.010331
+       ]
+      },
+      "relative_improvement_pct": 2.015311,
+      "near": {
+       "hits": 116,
+       "wells": 244,
+       "rate": 0.47541
+      },
+      "far": {
+       "hits": 19,
+       "wells": 61,
+       "rate": 0.311475
+      },
+      "auc_distance_nearer_first": 0.564706,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": -0.000361,
+       "ci95_year_block": [
+        -0.003551,
+        0.003067
+       ],
+       "ci95_cell_block": [
+        -0.004538,
+        0.003566
+       ]
+      }
+     }
+    },
+    "permutation_null": {
+     "within_sea": {
+      "observed_improvement": 0.004665,
+      "observed_share_of_targets_near": 0.672131,
+      "null_mean": 0.003828,
+      "null_mean_as_pct_of_observed": 82.048101,
+      "null_sd": 0.001961,
+      "null_quantiles_2.5_50_97.5": [
+       0.000268,
+       0.003708,
+       0.007835
+      ],
+      "null_mean_share_of_targets_near": 0.633052,
+      "permutations": 1000,
+      "permutations_at_least_observed": 324,
+      "p_one_sided": 0.324675
+     },
+     "within_sea_and_decade": {
+      "observed_improvement": 0.004665,
+      "observed_share_of_targets_near": 0.672131,
+      "null_mean": 0.004168,
+      "null_mean_as_pct_of_observed": 89.349875,
+      "null_sd": 0.00202,
+      "null_quantiles_2.5_50_97.5": [
+       0.000359,
+       0.004091,
+       0.008182
+      ],
+      "null_mean_share_of_targets_near": 0.634318,
+      "permutations": 1000,
+      "permutations_at_least_observed": 389,
+      "p_one_sided": 0.38961
+     },
+     "within_sea_initial_wildcats_only": {
+      "observed_improvement": 0.005111,
+      "observed_share_of_targets_near": 0.665574,
+      "null_mean": 0.003867,
+      "null_mean_as_pct_of_observed": 75.649048,
+      "null_sd": 0.001869,
+      "null_quantiles_2.5_50_97.5": [
+       0.00058,
+       0.00377,
+       0.007767
+      ],
+      "null_mean_share_of_targets_near": 0.640475,
+      "permutations": 1000,
+      "permutations_at_least_observed": 236,
+      "p_one_sided": 0.236763
+     }
+    },
+    "model_controls": {
+     "sea_rate_vs_unconditional": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.249281,
+      "improvement": {
+       "estimate": 0.000103,
+       "ci95_year_block": [
+        -0.001273,
+        0.001945
+       ],
+       "ci95_cell_block": [
+        -0.0025,
+        0.002741
+       ]
+      },
+      "relative_improvement_pct": 0.041125
+     },
+     "distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.249281,
+      "brier_model": 0.244718,
+      "improvement": {
+       "estimate": 0.004563,
+       "ci95_year_block": [
+        -0.002708,
+        0.011466
+       ],
+       "ci95_cell_block": [
+        -0.002709,
+        0.011305
+       ]
+      },
+      "relative_improvement_pct": 1.830292
+     },
+     "sea_by_distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.249281,
+      "brier_model": 0.244272,
+      "improvement": {
+       "estimate": 0.005009,
+       "ci95_year_block": [
+        -0.002271,
+        0.012162
+       ],
+       "ci95_cell_block": [
+        -0.001031,
+        0.011335
+       ]
+      },
+      "relative_improvement_pct": 2.009347
+     },
+     "logit_controls_vs_unconditional": {
+      "brier_baseline": 0.249384,
+      "brier_model": 0.239532,
+      "improvement": {
+       "estimate": 0.009852,
+       "ci95_year_block": [
+        0.001574,
+        0.018182
+       ],
+       "ci95_cell_block": [
+        -0.00024,
+        0.020252
+       ]
+      },
+      "relative_improvement_pct": 3.95041
+     },
+     "logit_controls_plus_near_vs_logit_controls": {
+      "brier_baseline": 0.239532,
+      "brier_model": 0.239411,
+      "improvement": {
+       "estimate": 0.000121,
+       "ci95_year_block": [
+        -0.000157,
+        0.000432
+       ],
+       "ci95_cell_block": [
+        -0.000376,
+        0.000568
+       ]
+      },
+      "relative_improvement_pct": 0.050328
+     },
+     "logit_controls_plus_log_distance_vs_logit_controls": {
+      "brier_baseline": 0.239532,
+      "brier_model": 0.2383,
+      "improvement": {
+       "estimate": 0.001232,
+       "ci95_year_block": [
+        -0.001503,
+        0.004315
+       ],
+       "ci95_cell_block": [
+        -0.002728,
+        0.005657
+       ]
+      },
+      "relative_improvement_pct": 0.514394
+     },
+     "auc": {
+      "logit_controls": 0.590784,
+      "logit_controls_plus_near": 0.590218,
+      "logit_controls_plus_log_distance": 0.602484
+     }
+    },
+    "by_sea": {
+     "NORTH SEA": {
+      "near_hits": 58,
+      "near_wells": 136,
+      "far_hits": 5,
+      "far_wells": 30
+     },
+     "NORWEGIAN SEA": {
+      "near_hits": 31,
+      "near_wells": 53,
+      "far_hits": 10,
+      "far_wells": 26
+     },
+     "BARENTS SEA": {
+      "near_hits": 10,
+      "near_wells": 16,
+      "far_hits": 21,
+      "far_wells": 44
+     }
+    },
+    "excluding_junked_or_unknown_content": {
+     "brier_baseline": 0.252331,
+     "brier_model": 0.246684,
+     "improvement": {
+      "estimate": 0.005647,
+      "ci95_year_block": [
+       -0.001388,
+       0.011826
+      ],
+      "ci95_cell_block": [
+       -0.00093,
+       0.011701
+      ]
+     },
+     "relative_improvement_pct": 2.238008,
+     "near": {
+      "hits": 99,
+      "wells": 198,
+      "rate": 0.5
+     },
+     "far": {
+      "hits": 36,
+      "wells": 98,
+      "rate": 0.367347
+     },
+     "hit_rate_difference": {
+      "estimate": 0.132653,
+      "ci95_year_block": [
+       -0.017409,
+       0.272744
+      ],
+      "ci95_cell_block": [
+       -0.002105,
+       0.25974
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.571613,
+      "ci95_year_block": [
+       0.482121,
+       0.659681
+      ],
+      "ci95_cell_block": [
+       0.50151,
+       0.646649
+      ]
+     },
+     "auc_forecast_baseline": 0.50957,
+     "auc_forecast_model": 0.537359,
+     "auc_forecast_difference": 0.027789,
+     "wells": 296
+    }
+   },
+   "oil_bearing": {
+    "hits": 85,
+    "rate": 0.278689,
+    "primary": {
+     "brier_baseline": 0.202197,
+     "brier_model": 0.193042,
+     "improvement": {
+      "estimate": 0.009154,
+      "ci95_year_block": [
+       0.002539,
+       0.016413
+      ],
+      "ci95_cell_block": [
+       0.002124,
+       0.016328
+      ]
+     },
+     "relative_improvement_pct": 4.527411,
+     "near": {
+      "hits": 71,
+      "wells": 205,
+      "rate": 0.346341
+     },
+     "far": {
+      "hits": 14,
+      "wells": 100,
+      "rate": 0.14
+     },
+     "hit_rate_difference": {
+      "estimate": 0.206341,
+      "ci95_year_block": [
+       0.114834,
+       0.312402
+      ],
+      "ci95_cell_block": [
+       0.107094,
+       0.303999
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.648824,
+      "ci95_year_block": [
+       0.594165,
+       0.705904
+      ],
+      "ci95_cell_block": [
+       0.584128,
+       0.724326
+      ]
+     },
+     "auc_forecast_baseline": 0.497193,
+     "auc_forecast_model": 0.594813,
+     "auc_forecast_difference": 0.09762
+    },
+    "calibration": {
+     "observed_rate": 0.278689,
+     "baseline": {
+      "mean_forecast": 0.244132,
+      "forecast_minus_observed": -0.034557,
+      "mean_forecast_near": 0.244227,
+      "mean_forecast_far": 0.243937,
+      "brier": 0.202197,
+      "brier_mean_shift_component": 0.001194,
+      "brier_remainder": 0.201002
+     },
+     "distance_rule": {
+      "mean_forecast": 0.273646,
+      "forecast_minus_observed": -0.005043,
+      "mean_forecast_near": 0.317465,
+      "mean_forecast_far": 0.183817,
+      "brier": 0.193042,
+      "brier_mean_shift_component": 2.5e-05,
+      "brier_remainder": 0.193017
+     },
+     "improvement": {
+      "total": 0.009154,
+      "from_mean_shift": 0.001169,
+      "from_remainder": 0.007986,
+      "mean_shift_pct_of_total": 12.766956
+     },
+     "near_share": {
+      "targets": 0.672131,
+      "past_wells_mean": 0.451062
+     },
+     "always_50_percent": {
+      "brier": 0.25,
+      "improvement_of_distance_rule": 0.056958
+     }
+    },
+    "by_completion_year": {
+     "2013": {
+      "wells": 35,
+      "improvement": -0.002613,
+      "near_hits": 5,
+      "near_wells": 20,
+      "far_hits": 3,
+      "far_wells": 15
+     },
+     "2014": {
+      "wells": 38,
+      "improvement": 0.004716,
+      "near_hits": 7,
+      "near_wells": 22,
+      "far_hits": 3,
+      "far_wells": 16
+     },
+     "2015": {
+      "wells": 39,
+      "improvement": -0.003112,
+      "near_hits": 7,
+      "near_wells": 30,
+      "far_hits": 1,
+      "far_wells": 9
+     },
+     "2016": {
+      "wells": 23,
+      "improvement": 0.017912,
+      "near_hits": 7,
+      "near_wells": 18,
+      "far_hits": 0,
+      "far_wells": 5
+     },
+     "2017": {
+      "wells": 21,
+      "improvement": -0.011809,
+      "near_hits": 2,
+      "near_wells": 11,
+      "far_hits": 3,
+      "far_wells": 10
+     },
+     "2018": {
+      "wells": 26,
+      "improvement": 0.007731,
+      "near_hits": 5,
+      "near_wells": 18,
+      "far_hits": 0,
+      "far_wells": 8
+     },
+     "2019": {
+      "wells": 44,
+      "improvement": 0.017031,
+      "near_hits": 13,
+      "near_wells": 32,
+      "far_hits": 1,
+      "far_wells": 12
+     },
+     "2020": {
+      "wells": 24,
+      "improvement": 0.029166,
+      "near_hits": 8,
+      "near_wells": 16,
+      "far_hits": 0,
+      "far_wells": 8
+     },
+     "2021": {
+      "wells": 26,
+      "improvement": 0.018219,
+      "near_hits": 9,
+      "near_wells": 17,
+      "far_hits": 3,
+      "far_wells": 9
+     },
+     "2022": {
+      "wells": 29,
+      "improvement": 0.01854,
+      "near_hits": 8,
+      "near_wells": 21,
+      "far_hits": 0,
+      "far_wells": 8
+     }
+    },
+    "threshold_sensitivity": {
+     "5_km": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.197499,
+      "improvement": {
+       "estimate": 0.004697,
+       "ci95_year_block": [
+        -0.001116,
+        0.010357
+       ],
+       "ci95_cell_block": [
+        -0.001289,
+        0.01161
+       ]
+      },
+      "relative_improvement_pct": 2.323129,
+      "near": {
+       "hits": 38,
+       "wells": 103,
+       "rate": 0.368932
+      },
+      "far": {
+       "hits": 47,
+       "wells": 202,
+       "rate": 0.232673
+      },
+      "hit_rate_difference": {
+       "estimate": 0.136259,
+       "ci95_year_block": [
+        0.030769,
+        0.234404
+       ],
+       "ci95_cell_block": [
+        0.031079,
+        0.255782
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.648824,
+       "ci95_year_block": [
+        0.594165,
+        0.705904
+       ],
+       "ci95_cell_block": [
+        0.584128,
+        0.724326
+       ]
+      },
+      "auc_forecast_baseline": 0.497193,
+      "auc_forecast_model": 0.543717,
+      "auc_forecast_difference": 0.046524
+     },
+     "10_km": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.193042,
+      "improvement": {
+       "estimate": 0.009154,
+       "ci95_year_block": [
+        0.002539,
+        0.016413
+       ],
+       "ci95_cell_block": [
+        0.002124,
+        0.016328
+       ]
+      },
+      "relative_improvement_pct": 4.527411,
+      "near": {
+       "hits": 71,
+       "wells": 205,
+       "rate": 0.346341
+      },
+      "far": {
+       "hits": 14,
+       "wells": 100,
+       "rate": 0.14
+      },
+      "hit_rate_difference": {
+       "estimate": 0.206341,
+       "ci95_year_block": [
+        0.114834,
+        0.312402
+       ],
+       "ci95_cell_block": [
+        0.107094,
+        0.303999
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.648824,
+       "ci95_year_block": [
+        0.594165,
+        0.705904
+       ],
+       "ci95_cell_block": [
+        0.584128,
+        0.724326
+       ]
+      },
+      "auc_forecast_baseline": 0.497193,
+      "auc_forecast_model": 0.594813,
+      "auc_forecast_difference": 0.09762
+     },
+     "12_km": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.194341,
+      "improvement": {
+       "estimate": 0.007855,
+       "ci95_year_block": [
+        0.002058,
+        0.014284
+       ],
+       "ci95_cell_block": [
+        0.00269,
+        0.0128
+       ]
+      },
+      "relative_improvement_pct": 3.88497,
+      "near": {
+       "hits": 74,
+       "wells": 219,
+       "rate": 0.3379
+      },
+      "far": {
+       "hits": 11,
+       "wells": 86,
+       "rate": 0.127907
+      },
+      "hit_rate_difference": {
+       "estimate": 0.209993,
+       "ci95_year_block": [
+        0.112033,
+        0.32267
+       ],
+       "ci95_cell_block": [
+        0.111277,
+        0.298855
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.648824,
+       "ci95_year_block": [
+        0.594165,
+        0.705904
+       ],
+       "ci95_cell_block": [
+        0.584128,
+        0.724326
+       ]
+      },
+      "auc_forecast_baseline": 0.497193,
+      "auc_forecast_model": 0.592968,
+      "auc_forecast_difference": 0.095775
+     },
+     "20_km": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.194681,
+      "improvement": {
+       "estimate": 0.007516,
+       "ci95_year_block": [
+        0.002113,
+        0.013111
+       ],
+       "ci95_cell_block": [
+        0.001751,
+        0.013111
+       ]
+      },
+      "relative_improvement_pct": 3.717086,
+      "near": {
+       "hits": 79,
+       "wells": 246,
+       "rate": 0.321138
+      },
+      "far": {
+       "hits": 6,
+       "wells": 59,
+       "rate": 0.101695
+      },
+      "hit_rate_difference": {
+       "estimate": 0.219443,
+       "ci95_year_block": [
+        0.132915,
+        0.318241
+       ],
+       "ci95_cell_block": [
+        0.107055,
+        0.321622
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.648824,
+       "ci95_year_block": [
+        0.594165,
+        0.705904
+       ],
+       "ci95_cell_block": [
+        0.584128,
+        0.724326
+       ]
+      },
+      "auc_forecast_baseline": 0.497193,
+      "auc_forecast_model": 0.561337,
+      "auc_forecast_difference": 0.064144
+     },
+     "40_km": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.197484,
+      "improvement": {
+       "estimate": 0.004712,
+       "ci95_year_block": [
+        0.001567,
+        0.008809
+       ],
+       "ci95_cell_block": [
+        -0.00048,
+        0.009639
+       ]
+      },
+      "relative_improvement_pct": 2.3306,
+      "near": {
+       "hits": 82,
+       "wells": 273,
+       "rate": 0.300366
+      },
+      "far": {
+       "hits": 3,
+       "wells": 32,
+       "rate": 0.09375
+      },
+      "hit_rate_difference": {
+       "estimate": 0.206616,
+       "ci95_year_block": [
+        0.142015,
+        0.301351
+       ],
+       "ci95_cell_block": [
+        0.070543,
+        0.326808
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.648824,
+       "ci95_year_block": [
+        0.594165,
+        0.705904
+       ],
+       "ci95_cell_block": [
+        0.584128,
+        0.724326
+       ]
+      },
+      "auc_forecast_baseline": 0.497193,
+      "auc_forecast_model": 0.52484,
+      "auc_forecast_difference": 0.027647
+     }
+    },
+    "lag_sensitivity": {
+     "180_days": {
+      "brier_baseline": 0.202217,
+      "brier_model": 0.19282,
+      "improvement": {
+       "estimate": 0.009397,
+       "ci95_year_block": [
+        0.003364,
+        0.015844
+       ],
+       "ci95_cell_block": [
+        0.003219,
+        0.015733
+       ]
+      },
+      "relative_improvement_pct": 4.646939,
+      "near": {
+       "hits": 72,
+       "wells": 207,
+       "rate": 0.347826
+      },
+      "far": {
+       "hits": 13,
+       "wells": 98,
+       "rate": 0.132653
+      },
+      "hit_rate_difference": {
+       "estimate": 0.215173,
+       "ci95_year_block": [
+        0.122216,
+        0.313884
+       ],
+       "ci95_cell_block": [
+        0.117203,
+        0.306295
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.651337,
+       "ci95_year_block": [
+        0.600784,
+        0.705071
+       ],
+       "ci95_cell_block": [
+        0.588477,
+        0.725401
+       ]
+      },
+      "auc_forecast_baseline": 0.468636,
+      "auc_forecast_model": 0.615187,
+      "auc_forecast_difference": 0.146551
+     },
+     "365_days": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.193042,
+      "improvement": {
+       "estimate": 0.009154,
+       "ci95_year_block": [
+        0.002539,
+        0.016413
+       ],
+       "ci95_cell_block": [
+        0.002124,
+        0.016328
+       ]
+      },
+      "relative_improvement_pct": 4.527411,
+      "near": {
+       "hits": 71,
+       "wells": 205,
+       "rate": 0.346341
+      },
+      "far": {
+       "hits": 14,
+       "wells": 100,
+       "rate": 0.14
+      },
+      "hit_rate_difference": {
+       "estimate": 0.206341,
+       "ci95_year_block": [
+        0.114834,
+        0.312402
+       ],
+       "ci95_cell_block": [
+        0.107094,
+        0.303999
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.648824,
+       "ci95_year_block": [
+        0.594165,
+        0.705904
+       ],
+       "ci95_cell_block": [
+        0.584128,
+        0.724326
+       ]
+      },
+      "auc_forecast_baseline": 0.497193,
+      "auc_forecast_model": 0.594813,
+      "auc_forecast_difference": 0.09762
+     },
+     "730_days": {
+      "brier_baseline": 0.202208,
+      "brier_model": 0.192394,
+      "improvement": {
+       "estimate": 0.009814,
+       "ci95_year_block": [
+        0.002692,
+        0.017576
+       ],
+       "ci95_cell_block": [
+        0.001489,
+        0.017804
+       ]
+      },
+      "relative_improvement_pct": 4.853196,
+      "near": {
+       "hits": 70,
+       "wells": 200,
+       "rate": 0.35
+      },
+      "far": {
+       "hits": 15,
+       "wells": 105,
+       "rate": 0.142857
+      },
+      "hit_rate_difference": {
+       "estimate": 0.207143,
+       "ci95_year_block": [
+        0.122936,
+        0.298742
+       ],
+       "ci95_cell_block": [
+        0.111329,
+        0.297958
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.657647,
+       "ci95_year_block": [
+        0.603886,
+        0.715745
+       ],
+       "ci95_cell_block": [
+        0.595937,
+        0.725917
+       ]
+      },
+      "auc_forecast_baseline": 0.530882,
+      "auc_forecast_model": 0.588743,
+      "auc_forecast_difference": 0.057861
+     }
+    },
+    "placebo_distance": {
+     "nearest_non_discovery_wellbore": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.193967,
+      "improvement": {
+       "estimate": 0.00823,
+       "ci95_year_block": [
+        0.000726,
+        0.017048
+       ],
+       "ci95_cell_block": [
+        0.001076,
+        0.015399
+       ]
+      },
+      "relative_improvement_pct": 4.070224,
+      "near": {
+       "hits": 75,
+       "wells": 227,
+       "rate": 0.330396
+      },
+      "far": {
+       "hits": 10,
+       "wells": 78,
+       "rate": 0.128205
+      },
+      "auc_distance_nearer_first": 0.636578,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.000924,
+       "ci95_year_block": [
+        -0.006426,
+        0.007033
+       ],
+       "ci95_cell_block": [
+        -0.00486,
+        0.006901
+       ]
+      }
+     },
+     "nearest_dry_or_shows_wellbore": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.195977,
+      "improvement": {
+       "estimate": 0.00622,
+       "ci95_year_block": [
+        0.001116,
+        0.012672
+       ],
+       "ci95_cell_block": [
+        0.000859,
+        0.011513
+       ]
+      },
+      "relative_improvement_pct": 3.076091,
+      "near": {
+       "hits": 70,
+       "wells": 213,
+       "rate": 0.328638
+      },
+      "far": {
+       "hits": 15,
+       "wells": 92,
+       "rate": 0.163043
+      },
+      "auc_distance_nearer_first": 0.633529,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.002935,
+       "ci95_year_block": [
+        -0.002791,
+        0.008037
+       ],
+       "ci95_cell_block": [
+        -0.003186,
+        0.009512
+       ]
+      }
+     },
+     "nearest_dry_or_shows_initial_wildcat": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.197294,
+      "improvement": {
+       "estimate": 0.004902,
+       "ci95_year_block": [
+        0.000534,
+        0.01048
+       ],
+       "ci95_cell_block": [
+        0.000809,
+        0.009417
+       ]
+      },
+      "relative_improvement_pct": 2.424477,
+      "near": {
+       "hits": 66,
+       "wells": 203,
+       "rate": 0.325123
+      },
+      "far": {
+       "hits": 19,
+       "wells": 102,
+       "rate": 0.186275
+      },
+      "auc_distance_nearer_first": 0.613957,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.004252,
+       "ci95_year_block": [
+        -0.001876,
+        0.009646
+       ],
+       "ci95_cell_block": [
+        -0.001933,
+        0.010382
+       ]
+      }
+     },
+     "nearest_wellbore_of_any_result": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.193575,
+      "improvement": {
+       "estimate": 0.008621,
+       "ci95_year_block": [
+        0.003726,
+        0.014431
+       ],
+       "ci95_cell_block": [
+        0.00351,
+        0.013968
+       ]
+      },
+      "relative_improvement_pct": 4.263862,
+      "near": {
+       "hits": 80,
+       "wells": 244,
+       "rate": 0.327869
+      },
+      "far": {
+       "hits": 5,
+       "wells": 61,
+       "rate": 0.081967
+      },
+      "auc_distance_nearer_first": 0.663209,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.000533,
+       "ci95_year_block": [
+        -0.004606,
+        0.00557
+       ],
+       "ci95_cell_block": [
+        -0.004023,
+        0.00459
+       ]
+      }
+     }
+    },
+    "permutation_null": {
+     "within_sea": {
+      "observed_improvement": 0.009154,
+      "observed_share_of_targets_near": 0.672131,
+      "null_mean": 0.008537,
+      "null_mean_as_pct_of_observed": 93.253439,
+      "null_sd": 0.002359,
+      "null_quantiles_2.5_50_97.5": [
+       0.004159,
+       0.008458,
+       0.013158
+      ],
+      "null_mean_share_of_targets_near": 0.632544,
+      "permutations": 1000,
+      "permutations_at_least_observed": 386,
+      "p_one_sided": 0.386613
+     },
+     "within_sea_and_decade": {
+      "observed_improvement": 0.009154,
+      "observed_share_of_targets_near": 0.672131,
+      "null_mean": 0.008436,
+      "null_mean_as_pct_of_observed": 92.15135,
+      "null_sd": 0.002337,
+      "null_quantiles_2.5_50_97.5": [
+       0.004225,
+       0.008379,
+       0.013105
+      ],
+      "null_mean_share_of_targets_near": 0.634259,
+      "permutations": 1000,
+      "permutations_at_least_observed": 369,
+      "p_one_sided": 0.36963
+     },
+     "within_sea_initial_wildcats_only": {
+      "observed_improvement": 0.009416,
+      "observed_share_of_targets_near": 0.665574,
+      "null_mean": 0.008492,
+      "null_mean_as_pct_of_observed": 90.180972,
+      "null_sd": 0.002289,
+      "null_quantiles_2.5_50_97.5": [
+       0.004209,
+       0.008389,
+       0.013059
+      ],
+      "null_mean_share_of_targets_near": 0.640721,
+      "permutations": 1000,
+      "permutations_at_least_observed": 339,
+      "p_one_sided": 0.33966
+     }
+    },
+    "model_controls": {
+     "sea_rate_vs_unconditional": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.206422,
+      "improvement": {
+       "estimate": -0.004225,
+       "ci95_year_block": [
+        -0.009752,
+        0.001504
+       ],
+       "ci95_cell_block": [
+        -0.011783,
+        0.002568
+       ]
+      },
+      "relative_improvement_pct": -2.089529
+     },
+     "distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.206422,
+      "brier_model": 0.193042,
+      "improvement": {
+       "estimate": 0.013379,
+       "ci95_year_block": [
+        0.004489,
+        0.02099
+       ],
+       "ci95_cell_block": [
+        0.004257,
+        0.024265
+       ]
+      },
+      "relative_improvement_pct": 6.481508
+     },
+     "sea_by_distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.206422,
+      "brier_model": 0.201963,
+      "improvement": {
+       "estimate": 0.004459,
+       "ci95_year_block": [
+        -0.003266,
+        0.012439
+       ],
+       "ci95_cell_block": [
+        -0.002467,
+        0.010516
+       ]
+      },
+      "relative_improvement_pct": 2.159928
+     },
+     "logit_controls_vs_unconditional": {
+      "brier_baseline": 0.202197,
+      "brier_model": 0.195039,
+      "improvement": {
+       "estimate": 0.007158,
+       "ci95_year_block": [
+        -0.002952,
+        0.016542
+       ],
+       "ci95_cell_block": [
+        -0.001934,
+        0.016774
+       ]
+      },
+      "relative_improvement_pct": 3.53998
+     },
+     "logit_controls_plus_near_vs_logit_controls": {
+      "brier_baseline": 0.195039,
+      "brier_model": 0.19448,
+      "improvement": {
+       "estimate": 0.000559,
+       "ci95_year_block": [
+        -0.00029,
+        0.00138
+       ],
+       "ci95_cell_block": [
+        -0.000509,
+        0.001717
+       ]
+      },
+      "relative_improvement_pct": 0.286566
+     },
+     "logit_controls_plus_log_distance_vs_logit_controls": {
+      "brier_baseline": 0.195039,
+      "brier_model": 0.192828,
+      "improvement": {
+       "estimate": 0.002211,
+       "ci95_year_block": [
+        -1.9e-05,
+        0.004702
+       ],
+       "ci95_cell_block": [
+        -0.001523,
+        0.007022
+       ]
+      },
+      "relative_improvement_pct": 1.133594
+     },
+     "auc": {
+      "logit_controls": 0.618717,
+      "logit_controls_plus_near": 0.619358,
+      "logit_controls_plus_log_distance": 0.634973
+     }
+    },
+    "by_sea": {
+     "NORTH SEA": {
+      "near_hits": 44,
+      "near_wells": 136,
+      "far_hits": 3,
+      "far_wells": 30
+     },
+     "NORWEGIAN SEA": {
+      "near_hits": 19,
+      "near_wells": 53,
+      "far_hits": 3,
+      "far_wells": 26
+     },
+     "BARENTS SEA": {
+      "near_hits": 8,
+      "near_wells": 16,
+      "far_hits": 8,
+      "far_wells": 44
+     }
+    },
+    "excluding_junked_or_unknown_content": {
+     "brier_baseline": 0.206537,
+     "brier_model": 0.196307,
+     "improvement": {
+      "estimate": 0.01023,
+      "ci95_year_block": [
+       0.003395,
+       0.017721
+      ],
+      "ci95_cell_block": [
+       0.002872,
+       0.017555
+      ]
+     },
+     "relative_improvement_pct": 4.95289,
+     "near": {
+      "hits": 71,
+      "wells": 198,
+      "rate": 0.358586
+     },
+     "far": {
+      "hits": 14,
+      "wells": 98,
+      "rate": 0.142857
+     },
+     "hit_rate_difference": {
+      "estimate": 0.215729,
+      "ci95_year_block": [
+       0.117654,
+       0.324392
+      ],
+      "ci95_cell_block": [
+       0.110476,
+       0.317659
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.648062,
+      "ci95_year_block": [
+       0.592934,
+       0.70599
+      ],
+      "ci95_cell_block": [
+       0.581756,
+       0.723676
+      ]
+     },
+     "auc_forecast_baseline": 0.495623,
+     "auc_forecast_model": 0.598132,
+     "auc_forecast_difference": 0.102509,
+     "wells": 296
+    }
+   }
+  }
+ },
+ "descriptive_logit_completed_by_2022": {
+  "all_discoveries": {
+   "wells": 1247,
+   "log_odds_per_unit": {
+    "norwegian_sea": 0.057038,
+    "barents_sea": 0.326459,
+    "log_water_depth": 0.248027,
+    "log1p_prior_wellbores_10km": 0.269,
+    "near_prior_discovery_10km": 0.10937
+   }
+  },
+  "oil_bearing": {
+   "wells": 1247,
+   "log_odds_per_unit": {
+    "norwegian_sea": -0.568392,
+    "barents_sea": -0.160982,
+    "log_water_depth": 0.20543,
+    "log1p_prior_wellbores_10km": 0.341347,
+    "near_prior_discovery_10km": 0.246078
+   }
+  }
+ },
+ "holdout_2023_2025": {
+  "wells": 74,
+  "cells": 37,
+  "completion_years": 3,
+  "wells_by_sea": {
+   "NORTH SEA": 46,
+   "NORWEGIAN SEA": 17,
+   "BARENTS SEA": 11
+  },
+  "median_km_to_prior_discovery": 6.127705,
+  "missing_water_depth": [
+   "35/11-31 S"
+  ],
+  "outcomes": {
+   "all_discoveries": {
+    "hits": 38,
+    "rate": 0.513514,
+    "primary": {
+     "brier_baseline": 0.262578,
+     "brier_model": 0.251123,
+     "improvement": {
+      "estimate": 0.011455,
+      "ci95_year_block": [
+       -0.006183,
+       0.02259
+      ],
+      "ci95_cell_block": [
+       -0.004574,
+       0.023664
+      ]
+     },
+     "relative_improvement_pct": 4.362378,
+     "near": {
+      "hits": 31,
+      "wells": 55,
+      "rate": 0.563636
+     },
+     "far": {
+      "hits": 7,
+      "wells": 19,
+      "rate": 0.368421
+     },
+     "hit_rate_difference": {
+      "estimate": 0.195215,
+      "ci95_year_block": [
+       -0.2,
+       0.497585
+      ],
+      "ci95_cell_block": [
+       -0.09794,
+       0.412739
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.557749,
+      "ci95_year_block": [
+       0.309091,
+       0.741176
+      ],
+      "ci95_cell_block": [
+       0.388116,
+       0.697754
+      ]
+     },
+     "auc_forecast_baseline": 0.469298,
+     "auc_forecast_model": 0.576754,
+     "auc_forecast_difference": 0.107456
+    },
+    "calibration": {
+     "observed_rate": 0.513514,
+     "baseline": {
+      "mean_forecast": 0.400813,
+      "forecast_minus_observed": -0.1127,
+      "mean_forecast_near": 0.400674,
+      "mean_forecast_far": 0.401217,
+      "brier": 0.262578,
+      "brier_mean_shift_component": 0.012701,
+      "brier_remainder": 0.249877
+     },
+     "distance_rule": {
+      "mean_forecast": 0.428669,
+      "forecast_minus_observed": -0.084844,
+      "mean_forecast_near": 0.457008,
+      "mean_forecast_far": 0.346637,
+      "brier": 0.251123,
+      "brier_mean_shift_component": 0.007199,
+      "brier_remainder": 0.243925
+     },
+     "improvement": {
+      "total": 0.011455,
+      "from_mean_shift": 0.005503,
+      "from_remainder": 0.005952,
+      "mean_shift_pct_of_total": 48.039611
+     },
+     "near_share": {
+      "targets": 0.743243,
+      "past_wells_mean": 0.490266
+     },
+     "always_50_percent": {
+      "brier": 0.25,
+      "improvement_of_distance_rule": -0.001123
+     }
+    },
+    "by_completion_year": {
+     "2023": {
+      "wells": 21,
+      "improvement": 0.012125,
+      "near_hits": 10,
+      "near_wells": 17,
+      "far_hits": 2,
+      "far_wells": 4
+     },
+     "2024": {
+      "wells": 21,
+      "improvement": -0.006183,
+      "near_hits": 7,
+      "near_wells": 15,
+      "far_hits": 4,
+      "far_wells": 6
+     },
+     "2025": {
+      "wells": 32,
+      "improvement": 0.02259,
+      "near_hits": 14,
+      "near_wells": 23,
+      "far_hits": 1,
+      "far_wells": 9
+     }
+    },
+    "primary_rates_frozen_at_2022": {
+     "brier_baseline": 0.26294,
+     "brier_model": 0.251429,
+     "improvement": {
+      "estimate": 0.01151,
+      "ci95_year_block": [
+       -0.005879,
+       0.022519
+      ],
+      "ci95_cell_block": [
+       -0.004376,
+       0.023625
+      ]
+     },
+     "relative_improvement_pct": 4.377593,
+     "near": {
+      "hits": 31,
+      "wells": 55,
+      "rate": 0.563636
+     },
+     "far": {
+      "hits": 7,
+      "wells": 19,
+      "rate": 0.368421
+     },
+     "hit_rate_difference": {
+      "estimate": 0.195215,
+      "ci95_year_block": [
+       -0.2,
+       0.497585
+      ],
+      "ci95_cell_block": [
+       -0.09794,
+       0.412739
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.557749,
+      "ci95_year_block": [
+       0.309091,
+       0.741176
+      ],
+      "ci95_cell_block": [
+       0.388116,
+       0.697754
+      ]
+     },
+     "auc_forecast_baseline": 0.485015,
+     "auc_forecast_model": 0.58114,
+     "auc_forecast_difference": 0.096126
+    },
+    "calibration_rates_frozen_at_2022": {
+     "observed_rate": 0.513514,
+     "baseline": {
+      "mean_forecast": 0.399004,
+      "forecast_minus_observed": -0.11451,
+      "mean_forecast_near": 0.398961,
+      "mean_forecast_far": 0.399125,
+      "brier": 0.26294,
+      "brier_mean_shift_component": 0.013113,
+      "brier_remainder": 0.249827
+     },
+     "distance_rule": {
+      "mean_forecast": 0.427048,
+      "forecast_minus_observed": -0.086465,
+      "mean_forecast_near": 0.455128,
+      "mean_forecast_far": 0.345764,
+      "brier": 0.251429,
+      "brier_mean_shift_component": 0.007476,
+      "brier_remainder": 0.243953
+     },
+     "improvement": {
+      "total": 0.01151,
+      "from_mean_shift": 0.005636,
+      "from_remainder": 0.005874,
+      "mean_shift_pct_of_total": 48.966804
+     },
+     "near_share": {
+      "targets": 0.743243,
+      "past_wells_mean": 0.486502
+     },
+     "always_50_percent": {
+      "brier": 0.25,
+      "improvement_of_distance_rule": -0.001429
+     }
+    },
+    "three_year_enumeration": {
+     "draws": 27,
+     "min": -0.006183,
+     "max": 0.02259,
+     "share_of_draws_at_or_below_zero": 0.148148
+    },
+    "threshold_sensitivity": {
+     "5_km": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.259986,
+      "improvement": {
+       "estimate": 0.002592,
+       "ci95_year_block": [
+        -0.013603,
+        0.014255
+       ],
+       "ci95_cell_block": [
+        -0.01277,
+        0.01584
+       ]
+      },
+      "relative_improvement_pct": 0.987241,
+      "near": {
+       "hits": 17,
+       "wells": 32,
+       "rate": 0.53125
+      },
+      "far": {
+       "hits": 21,
+       "wells": 42,
+       "rate": 0.5
+      },
+      "hit_rate_difference": {
+       "estimate": 0.03125,
+       "ci95_year_block": [
+        -0.336364,
+        0.309524
+       ],
+       "ci95_cell_block": [
+        -0.261112,
+        0.252526
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.557749,
+       "ci95_year_block": [
+        0.309091,
+        0.741176
+       ],
+       "ci95_cell_block": [
+        0.388116,
+        0.697754
+       ]
+      },
+      "auc_forecast_baseline": 0.469298,
+      "auc_forecast_model": 0.433114,
+      "auc_forecast_difference": -0.036184
+     },
+     "10_km": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.251123,
+      "improvement": {
+       "estimate": 0.011455,
+       "ci95_year_block": [
+        -0.006183,
+        0.02259
+       ],
+       "ci95_cell_block": [
+        -0.004574,
+        0.023664
+       ]
+      },
+      "relative_improvement_pct": 4.362378,
+      "near": {
+       "hits": 31,
+       "wells": 55,
+       "rate": 0.563636
+      },
+      "far": {
+       "hits": 7,
+       "wells": 19,
+       "rate": 0.368421
+      },
+      "hit_rate_difference": {
+       "estimate": 0.195215,
+       "ci95_year_block": [
+        -0.2,
+        0.497585
+       ],
+       "ci95_cell_block": [
+        -0.09794,
+        0.412739
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.557749,
+       "ci95_year_block": [
+        0.309091,
+        0.741176
+       ],
+       "ci95_cell_block": [
+        0.388116,
+        0.697754
+       ]
+      },
+      "auc_forecast_baseline": 0.469298,
+      "auc_forecast_model": 0.576754,
+      "auc_forecast_difference": 0.107456
+     },
+     "12_km": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.249886,
+      "improvement": {
+       "estimate": 0.012692,
+       "ci95_year_block": [
+        0.005187,
+        0.021873
+       ],
+       "ci95_cell_block": [
+        -9e-06,
+        0.022998
+       ]
+      },
+      "relative_improvement_pct": 4.833475,
+      "near": {
+       "hits": 34,
+       "wells": 60,
+       "rate": 0.566667
+      },
+      "far": {
+       "hits": 4,
+       "wells": 14,
+       "rate": 0.285714
+      },
+      "hit_rate_difference": {
+       "estimate": 0.280952,
+       "ci95_year_block": [
+        -0.111111,
+        0.6
+       ],
+       "ci95_cell_block": [
+        -0.017874,
+        0.51608
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.557749,
+       "ci95_year_block": [
+        0.309091,
+        0.741176
+       ],
+       "ci95_cell_block": [
+        0.388116,
+        0.697754
+       ]
+      },
+      "auc_forecast_baseline": 0.469298,
+      "auc_forecast_model": 0.593202,
+      "auc_forecast_difference": 0.123904
+     },
+     "20_km": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.252789,
+      "improvement": {
+       "estimate": 0.009789,
+       "ci95_year_block": [
+        0.0002,
+        0.019589
+       ],
+       "ci95_cell_block": [
+        -0.00521,
+        0.021708
+       ]
+      },
+      "relative_improvement_pct": 3.728212,
+      "near": {
+       "hits": 36,
+       "wells": 67,
+       "rate": 0.537313
+      },
+      "far": {
+       "hits": 2,
+       "wells": 7,
+       "rate": 0.285714
+      },
+      "hit_rate_difference": {
+       "estimate": 0.251599,
+       "ci95_year_block": [
+        -0.5,
+        0.555556
+       ],
+       "ci95_cell_block": [
+        -0.280846,
+        0.597248
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.557749,
+       "ci95_year_block": [
+        0.309091,
+        0.741176
+       ],
+       "ci95_cell_block": [
+        0.388116,
+        0.697754
+       ]
+      },
+      "auc_forecast_baseline": 0.469298,
+      "auc_forecast_model": 0.549708,
+      "auc_forecast_difference": 0.080409
+     },
+     "40_km": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.256775,
+      "improvement": {
+       "estimate": 0.005803,
+       "ci95_year_block": [
+        -0.000431,
+        0.009662
+       ],
+       "ci95_cell_block": [
+        -0.005784,
+        0.015282
+       ]
+      },
+      "relative_improvement_pct": 2.210097,
+      "near": {
+       "hits": 37,
+       "wells": 71,
+       "rate": 0.521127
+      },
+      "far": {
+       "hits": 1,
+       "wells": 3,
+       "rate": 0.333333
+      },
+      "hit_rate_difference": {
+       "estimate": 0.187793,
+       "ci95_year_block": [
+        -0.467742,
+        0.513889
+       ],
+       "ci95_cell_block": [
+        -0.537294,
+        0.633697
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.557749,
+       "ci95_year_block": [
+        0.309091,
+        0.741176
+       ],
+       "ci95_cell_block": [
+        0.388116,
+        0.697754
+       ]
+      },
+      "auc_forecast_baseline": 0.469298,
+      "auc_forecast_model": 0.527047,
+      "auc_forecast_difference": 0.057749
+     }
+    },
+    "lag_sensitivity": {
+     "180_days": {
+      "brier_baseline": 0.262449,
+      "brier_model": 0.252489,
+      "improvement": {
+       "estimate": 0.00996,
+       "ci95_year_block": [
+        -0.007304,
+        0.019939
+       ],
+       "ci95_cell_block": [
+        -0.006755,
+        0.022587
+       ]
+      },
+      "relative_improvement_pct": 3.795186,
+      "near": {
+       "hits": 31,
+       "wells": 56,
+       "rate": 0.553571
+      },
+      "far": {
+       "hits": 7,
+       "wells": 18,
+       "rate": 0.388889
+      },
+      "hit_rate_difference": {
+       "estimate": 0.164683,
+       "ci95_year_block": [
+        -0.2,
+        0.458333
+       ],
+       "ci95_cell_block": [
+        -0.139196,
+        0.403576
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.547515,
+       "ci95_year_block": [
+        0.309091,
+        0.721569
+       ],
+       "ci95_cell_block": [
+        0.372706,
+        0.690575
+       ]
+      },
+      "auc_forecast_baseline": 0.47807,
+      "auc_forecast_model": 0.51462,
+      "auc_forecast_difference": 0.03655
+     },
+     "365_days": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.251123,
+      "improvement": {
+       "estimate": 0.011455,
+       "ci95_year_block": [
+        -0.006183,
+        0.02259
+       ],
+       "ci95_cell_block": [
+        -0.004574,
+        0.023664
+       ]
+      },
+      "relative_improvement_pct": 4.362378,
+      "near": {
+       "hits": 31,
+       "wells": 55,
+       "rate": 0.563636
+      },
+      "far": {
+       "hits": 7,
+       "wells": 19,
+       "rate": 0.368421
+      },
+      "hit_rate_difference": {
+       "estimate": 0.195215,
+       "ci95_year_block": [
+        -0.2,
+        0.497585
+       ],
+       "ci95_cell_block": [
+        -0.09794,
+        0.412739
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.557749,
+       "ci95_year_block": [
+        0.309091,
+        0.741176
+       ],
+       "ci95_cell_block": [
+        0.388116,
+        0.697754
+       ]
+      },
+      "auc_forecast_baseline": 0.469298,
+      "auc_forecast_model": 0.576754,
+      "auc_forecast_difference": 0.107456
+     },
+     "730_days": {
+      "brier_baseline": 0.263121,
+      "brier_model": 0.255657,
+      "improvement": {
+       "estimate": 0.007464,
+       "ci95_year_block": [
+        -0.0137,
+        0.021202
+       ],
+       "ci95_cell_block": [
+        -0.012145,
+        0.023361
+       ]
+      },
+      "relative_improvement_pct": 2.836565,
+      "near": {
+       "hits": 28,
+       "wells": 52,
+       "rate": 0.538462
+      },
+      "far": {
+       "hits": 10,
+       "wells": 22,
+       "rate": 0.454545
+      },
+      "hit_rate_difference": {
+       "estimate": 0.083916,
+       "ci95_year_block": [
+        -0.285714,
+        0.390909
+       ],
+       "ci95_cell_block": [
+        -0.178869,
+        0.329278
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.542398,
+       "ci95_year_block": [
+        0.290909,
+        0.729412
+       ],
+       "ci95_cell_block": [
+        0.371195,
+        0.682992
+       ]
+      },
+      "auc_forecast_baseline": 0.428363,
+      "auc_forecast_model": 0.527047,
+      "auc_forecast_difference": 0.098684
+     }
+    },
+    "placebo_distance": {
+     "nearest_non_discovery_wellbore": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.253236,
+      "improvement": {
+       "estimate": 0.009342,
+       "ci95_year_block": [
+        0.00502,
+        0.013251
+       ],
+       "ci95_cell_block": [
+        -0.006265,
+        0.02235
+       ]
+      },
+      "relative_improvement_pct": 3.557934,
+      "near": {
+       "hits": 31,
+       "wells": 56,
+       "rate": 0.553571
+      },
+      "far": {
+       "hits": 7,
+       "wells": 18,
+       "rate": 0.388889
+      },
+      "auc_distance_nearer_first": 0.501462,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.002112,
+       "ci95_year_block": [
+        -0.011203,
+        0.009339
+       ],
+       "ci95_cell_block": [
+        -0.008791,
+        0.011504
+       ]
+      }
+     },
+     "nearest_dry_or_shows_wellbore": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.257133,
+      "improvement": {
+       "estimate": 0.005445,
+       "ci95_year_block": [
+        0.000285,
+        0.00877
+       ],
+       "ci95_cell_block": [
+        -0.010687,
+        0.017629
+       ]
+      },
+      "relative_improvement_pct": 2.073596,
+      "near": {
+       "hits": 28,
+       "wells": 52,
+       "rate": 0.538462
+      },
+      "far": {
+       "hits": 10,
+       "wells": 22,
+       "rate": 0.454545
+      },
+      "auc_distance_nearer_first": 0.499269,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.00601,
+       "ci95_year_block": [
+        -0.006468,
+        0.015941
+       ],
+       "ci95_cell_block": [
+        -0.007926,
+        0.018748
+       ]
+      }
+     },
+     "nearest_dry_or_shows_initial_wildcat": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.257238,
+      "improvement": {
+       "estimate": 0.00534,
+       "ci95_year_block": [
+        0.000978,
+        0.008374
+       ],
+       "ci95_cell_block": [
+        -0.008674,
+        0.015936
+       ]
+      },
+      "relative_improvement_pct": 2.033583,
+      "near": {
+       "hits": 28,
+       "wells": 52,
+       "rate": 0.538462
+      },
+      "far": {
+       "hits": 10,
+       "wells": 22,
+       "rate": 0.454545
+      },
+      "auc_distance_nearer_first": 0.501462,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.006115,
+       "ci95_year_block": [
+        -0.007161,
+        0.016379
+       ],
+       "ci95_cell_block": [
+        -0.006943,
+        0.017685
+       ]
+      }
+     },
+     "nearest_wellbore_of_any_result": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.255065,
+      "improvement": {
+       "estimate": 0.007513,
+       "ci95_year_block": [
+        -0.000823,
+        0.015653
+       ],
+       "ci95_cell_block": [
+        -0.006224,
+        0.0188
+       ]
+      },
+      "relative_improvement_pct": 2.861141,
+      "near": {
+       "hits": 33,
+       "wells": 61,
+       "rate": 0.540984
+      },
+      "far": {
+       "hits": 5,
+       "wells": 13,
+       "rate": 0.384615
+      },
+      "auc_distance_nearer_first": 0.47807,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.003942,
+       "ci95_year_block": [
+        -0.00536,
+        0.00868
+       ],
+       "ci95_cell_block": [
+        -0.002442,
+        0.008733
+       ]
+      }
+     }
+    },
+    "permutation_null": {
+     "within_sea": {
+      "observed_improvement": 0.011455,
+      "observed_share_of_targets_near": 0.743243,
+      "null_mean": 0.008845,
+      "null_mean_as_pct_of_observed": 77.215392,
+      "null_sd": 0.004049,
+      "null_quantiles_2.5_50_97.5": [
+       0.001434,
+       0.008802,
+       0.016801
+      ],
+      "null_mean_share_of_targets_near": 0.677892,
+      "permutations": 1000,
+      "permutations_at_least_observed": 257,
+      "p_one_sided": 0.257742
+     },
+     "within_sea_and_decade": {
+      "observed_improvement": 0.011455,
+      "observed_share_of_targets_near": 0.743243,
+      "null_mean": 0.009614,
+      "null_mean_as_pct_of_observed": 83.929646,
+      "null_sd": 0.004084,
+      "null_quantiles_2.5_50_97.5": [
+       0.002086,
+       0.009531,
+       0.018101
+      ],
+      "null_mean_share_of_targets_near": 0.695595,
+      "permutations": 1000,
+      "permutations_at_least_observed": 311,
+      "p_one_sided": 0.311688
+     },
+     "within_sea_initial_wildcats_only": {
+      "observed_improvement": 0.011404,
+      "observed_share_of_targets_near": 0.743243,
+      "null_mean": 0.006507,
+      "null_mean_as_pct_of_observed": 57.058369,
+      "null_sd": 0.003721,
+      "null_quantiles_2.5_50_97.5": [
+       -0.000664,
+       0.006413,
+       0.013759
+      ],
+      "null_mean_share_of_targets_near": 0.675824,
+      "permutations": 1000,
+      "permutations_at_least_observed": 94,
+      "p_one_sided": 0.094905
+     }
+    },
+    "model_controls": {
+     "sea_rate_vs_unconditional": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.260063,
+      "improvement": {
+       "estimate": 0.002516,
+       "ci95_year_block": [
+        -0.003184,
+        0.008857
+       ],
+       "ci95_cell_block": [
+        -0.004326,
+        0.011138
+       ]
+      },
+      "relative_improvement_pct": 0.958036
+     },
+     "distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.260063,
+      "brier_model": 0.251123,
+      "improvement": {
+       "estimate": 0.008939,
+       "ci95_year_block": [
+        -0.004736,
+        0.015309
+       ],
+       "ci95_cell_block": [
+        -0.009843,
+        0.024386
+       ]
+      },
+      "relative_improvement_pct": 3.437272
+     },
+     "sea_by_distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.260063,
+      "brier_model": 0.246652,
+      "improvement": {
+       "estimate": 0.013411,
+       "ci95_year_block": [
+        -0.008292,
+        0.027684
+       ],
+       "ci95_cell_block": [
+        -0.004334,
+        0.026728
+       ]
+      },
+      "relative_improvement_pct": 5.156727
+     },
+     "logit_controls_vs_unconditional": {
+      "brier_baseline": 0.262578,
+      "brier_model": 0.246456,
+      "improvement": {
+       "estimate": 0.016122,
+       "ci95_year_block": [
+        -0.005842,
+        0.041157
+       ],
+       "ci95_cell_block": [
+        -0.014703,
+        0.043267
+       ]
+      },
+      "relative_improvement_pct": 6.139973
+     },
+     "logit_controls_plus_near_vs_logit_controls": {
+      "brier_baseline": 0.246456,
+      "brier_model": 0.245505,
+      "improvement": {
+       "estimate": 0.000951,
+       "ci95_year_block": [
+        -0.000521,
+        0.002284
+       ],
+       "ci95_cell_block": [
+        -0.001873,
+        0.00385
+       ]
+      },
+      "relative_improvement_pct": 0.385901
+     },
+     "logit_controls_plus_log_distance_vs_logit_controls": {
+      "brier_baseline": 0.246456,
+      "brier_model": 0.243295,
+      "improvement": {
+       "estimate": 0.003161,
+       "ci95_year_block": [
+        -0.002631,
+        0.006678
+       ],
+       "ci95_cell_block": [
+        -0.005271,
+        0.011697
+       ]
+      },
+      "relative_improvement_pct": 1.282591
+     },
+     "auc": {
+      "logit_controls": 0.550439,
+      "logit_controls_plus_near": 0.557018,
+      "logit_controls_plus_log_distance": 0.567982
+     }
+    },
+    "model_controls_frozen_at_2022": {
+     "sea_rate_vs_unconditional": {
+      "brier_baseline": 0.26294,
+      "brier_model": 0.260446,
+      "improvement": {
+       "estimate": 0.002494,
+       "ci95_year_block": [
+        -0.003184,
+        0.008988
+       ],
+       "ci95_cell_block": [
+        -0.004438,
+        0.011282
+       ]
+      },
+      "relative_improvement_pct": 0.948364
+     },
+     "distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.260446,
+      "brier_model": 0.251429,
+      "improvement": {
+       "estimate": 0.009017,
+       "ci95_year_block": [
+        -0.004155,
+        0.015309
+       ],
+       "ci95_cell_block": [
+        -0.009747,
+        0.024638
+       ]
+      },
+      "relative_improvement_pct": 3.462062
+     },
+     "sea_by_distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.260446,
+      "brier_model": 0.24666,
+      "improvement": {
+       "estimate": 0.013786,
+       "ci95_year_block": [
+        -0.008311,
+        0.028564
+       ],
+       "ci95_cell_block": [
+        -0.003878,
+        0.027124
+       ]
+      },
+      "relative_improvement_pct": 5.293295
+     },
+     "logit_controls_vs_unconditional": {
+      "brier_baseline": 0.26294,
+      "brier_model": 0.246501,
+      "improvement": {
+       "estimate": 0.016439,
+       "ci95_year_block": [
+        -0.005698,
+        0.041795
+       ],
+       "ci95_cell_block": [
+        -0.015318,
+        0.044123
+       ]
+      },
+      "relative_improvement_pct": 6.252001
+     },
+     "logit_controls_plus_near_vs_logit_controls": {
+      "brier_baseline": 0.246501,
+      "brier_model": 0.245555,
+      "improvement": {
+       "estimate": 0.000946,
+       "ci95_year_block": [
+        -0.000211,
+        0.002284
+       ],
+       "ci95_cell_block": [
+        -0.00151,
+        0.003512
+       ]
+      },
+      "relative_improvement_pct": 0.383618
+     },
+     "logit_controls_plus_log_distance_vs_logit_controls": {
+      "brier_baseline": 0.246501,
+      "brier_model": 0.243308,
+      "improvement": {
+       "estimate": 0.003193,
+       "ci95_year_block": [
+        -0.002457,
+        0.006637
+       ],
+       "ci95_cell_block": [
+        -0.005143,
+        0.011644
+       ]
+      },
+      "relative_improvement_pct": 1.29527
+     },
+     "auc": {
+      "logit_controls": 0.554825,
+      "logit_controls_plus_near": 0.555556,
+      "logit_controls_plus_log_distance": 0.570175
+     }
+    },
+    "by_sea": {
+     "NORTH SEA": {
+      "near_hits": 20,
+      "near_wells": 38,
+      "far_hits": 2,
+      "far_wells": 8
+     },
+     "NORWEGIAN SEA": {
+      "near_hits": 6,
+      "near_wells": 11,
+      "far_hits": 2,
+      "far_wells": 6
+     },
+     "BARENTS SEA": {
+      "near_hits": 5,
+      "near_wells": 6,
+      "far_hits": 3,
+      "far_wells": 5
+     }
+    },
+    "excluding_junked_or_unknown_content": {
+     "brier_baseline": 0.266929,
+     "brier_model": 0.254224,
+     "improvement": {
+      "estimate": 0.012705,
+      "ci95_year_block": [
+       -0.006183,
+       0.021988
+      ],
+      "ci95_cell_block": [
+       -0.002792,
+       0.02412
+      ]
+     },
+     "relative_improvement_pct": 4.75979,
+     "near": {
+      "hits": 31,
+      "wells": 53,
+      "rate": 0.584906
+     },
+     "far": {
+      "hits": 7,
+      "wells": 18,
+      "rate": 0.388889
+     },
+     "hit_rate_difference": {
+      "estimate": 0.196017,
+      "ci95_year_block": [
+       -0.2,
+       0.483696
+      ],
+      "ci95_cell_block": [
+       -0.076439,
+       0.416667
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.543062,
+      "ci95_year_block": [
+       0.309091,
+       0.725
+      ],
+      "ci95_cell_block": [
+       0.373913,
+       0.686913
+      ]
+     },
+     "auc_forecast_baseline": 0.450957,
+     "auc_forecast_model": 0.560207,
+     "auc_forecast_difference": 0.10925,
+     "wells": 71
+    }
+   },
+   "oil_bearing": {
+    "hits": 25,
+    "rate": 0.337838,
+    "primary": {
+     "brier_baseline": 0.231028,
+     "brier_model": 0.216412,
+     "improvement": {
+      "estimate": 0.014616,
+      "ci95_year_block": [
+       -0.000503,
+       0.021398
+      ],
+      "ci95_cell_block": [
+       -0.00319,
+       0.028757
+      ]
+     },
+     "relative_improvement_pct": 6.326427,
+     "near": {
+      "hits": 22,
+      "wells": 55,
+      "rate": 0.4
+     },
+     "far": {
+      "hits": 3,
+      "wells": 19,
+      "rate": 0.157895
+     },
+     "hit_rate_difference": {
+      "estimate": 0.242105,
+      "ci95_year_block": [
+       0.0,
+       0.391304
+      ],
+      "ci95_cell_block": [
+       0.032985,
+       0.416705
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.649796,
+      "ci95_year_block": [
+       0.5,
+       0.811594
+      ],
+      "ci95_cell_block": [
+       0.509235,
+       0.78348
+      ]
+     },
+     "auc_forecast_baseline": 0.423673,
+     "auc_forecast_model": 0.559184,
+     "auc_forecast_difference": 0.13551
+    },
+    "calibration": {
+     "observed_rate": 0.337838,
+     "baseline": {
+      "mean_forecast": 0.253624,
+      "forecast_minus_observed": -0.084213,
+      "mean_forecast_near": 0.253475,
+      "mean_forecast_far": 0.254057,
+      "brier": 0.231028,
+      "brier_mean_shift_component": 0.007092,
+      "brier_remainder": 0.223936
+     },
+     "distance_rule": {
+      "mean_forecast": 0.291778,
+      "forecast_minus_observed": -0.04606,
+      "mean_forecast_near": 0.330655,
+      "mean_forecast_far": 0.179237,
+      "brier": 0.216412,
+      "brier_mean_shift_component": 0.002122,
+      "brier_remainder": 0.214291
+     },
+     "improvement": {
+      "total": 0.014616,
+      "from_mean_shift": 0.00497,
+      "from_remainder": 0.009645,
+      "mean_shift_pct_of_total": 34.006685
+     },
+     "near_share": {
+      "targets": 0.743243,
+      "past_wells_mean": 0.490266
+     },
+     "always_50_percent": {
+      "brier": 0.25,
+      "improvement_of_distance_rule": 0.033588
+     }
+    },
+    "by_completion_year": {
+     "2023": {
+      "wells": 21,
+      "improvement": 0.021398,
+      "near_hits": 8,
+      "near_wells": 17,
+      "far_hits": 1,
+      "far_wells": 4
+     },
+     "2024": {
+      "wells": 21,
+      "improvement": -0.000503,
+      "near_hits": 5,
+      "near_wells": 15,
+      "far_hits": 2,
+      "far_wells": 6
+     },
+     "2025": {
+      "wells": 32,
+      "improvement": 0.020087,
+      "near_hits": 9,
+      "near_wells": 23,
+      "far_hits": 0,
+      "far_wells": 9
+     }
+    },
+    "primary_rates_frozen_at_2022": {
+     "brier_baseline": 0.231232,
+     "brier_model": 0.21654,
+     "improvement": {
+      "estimate": 0.014692,
+      "ci95_year_block": [
+       -0.000215,
+       0.021398
+      ],
+      "ci95_cell_block": [
+       -0.003066,
+       0.028696
+      ]
+     },
+     "relative_improvement_pct": 6.353669,
+     "near": {
+      "hits": 22,
+      "wells": 55,
+      "rate": 0.4
+     },
+     "far": {
+      "hits": 3,
+      "wells": 19,
+      "rate": 0.157895
+     },
+     "hit_rate_difference": {
+      "estimate": 0.242105,
+      "ci95_year_block": [
+       0.0,
+       0.391304
+      ],
+      "ci95_cell_block": [
+       0.032985,
+       0.416705
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.649796,
+      "ci95_year_block": [
+       0.5,
+       0.811594
+      ],
+      "ci95_cell_block": [
+       0.509235,
+       0.78348
+      ]
+     },
+     "auc_forecast_baseline": 0.397551,
+     "auc_forecast_model": 0.570612,
+     "auc_forecast_difference": 0.173061
+    },
+    "calibration_rates_frozen_at_2022": {
+     "observed_rate": 0.337838,
+     "baseline": {
+      "mean_forecast": 0.251611,
+      "forecast_minus_observed": -0.086227,
+      "mean_forecast_near": 0.251583,
+      "mean_forecast_far": 0.251691,
+      "brier": 0.231232,
+      "brier_mean_shift_component": 0.007435,
+      "brier_remainder": 0.223797
+     },
+     "distance_rule": {
+      "mean_forecast": 0.289919,
+      "forecast_minus_observed": -0.047919,
+      "mean_forecast_near": 0.328339,
+      "mean_forecast_far": 0.178701,
+      "brier": 0.21654,
+      "brier_mean_shift_component": 0.002296,
+      "brier_remainder": 0.214244
+     },
+     "improvement": {
+      "total": 0.014692,
+      "from_mean_shift": 0.005139,
+      "from_remainder": 0.009553,
+      "mean_shift_pct_of_total": 34.977972
+     },
+     "near_share": {
+      "targets": 0.743243,
+      "past_wells_mean": 0.486502
+     },
+     "always_50_percent": {
+      "brier": 0.25,
+      "improvement_of_distance_rule": 0.03346
+     }
+    },
+    "three_year_enumeration": {
+     "draws": 27,
+     "min": -0.000503,
+     "max": 0.021398,
+     "share_of_draws_at_or_below_zero": 0.037037
+    },
+    "threshold_sensitivity": {
+     "5_km": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.216671,
+      "improvement": {
+       "estimate": 0.014357,
+       "ci95_year_block": [
+        0.004271,
+        0.021886
+       ],
+       "ci95_cell_block": [
+        -0.002602,
+        0.029797
+       ]
+      },
+      "relative_improvement_pct": 6.214382,
+      "near": {
+       "hits": 15,
+       "wells": 32,
+       "rate": 0.46875
+      },
+      "far": {
+       "hits": 10,
+       "wells": 42,
+       "rate": 0.238095
+      },
+      "hit_rate_difference": {
+       "estimate": 0.230655,
+       "ci95_year_block": [
+        0.063636,
+        0.388889
+       ],
+       "ci95_cell_block": [
+        0.015807,
+        0.409107
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.649796,
+       "ci95_year_block": [
+        0.5,
+        0.811594
+       ],
+       "ci95_cell_block": [
+        0.509235,
+        0.78348
+       ]
+      },
+      "auc_forecast_baseline": 0.423673,
+      "auc_forecast_model": 0.576735,
+      "auc_forecast_difference": 0.153061
+     },
+     "10_km": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.216412,
+      "improvement": {
+       "estimate": 0.014616,
+       "ci95_year_block": [
+        -0.000503,
+        0.021398
+       ],
+       "ci95_cell_block": [
+        -0.00319,
+        0.028757
+       ]
+      },
+      "relative_improvement_pct": 6.326427,
+      "near": {
+       "hits": 22,
+       "wells": 55,
+       "rate": 0.4
+      },
+      "far": {
+       "hits": 3,
+       "wells": 19,
+       "rate": 0.157895
+      },
+      "hit_rate_difference": {
+       "estimate": 0.242105,
+       "ci95_year_block": [
+        0.0,
+        0.391304
+       ],
+       "ci95_cell_block": [
+        0.032985,
+        0.416705
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.649796,
+       "ci95_year_block": [
+        0.5,
+        0.811594
+       ],
+       "ci95_cell_block": [
+        0.509235,
+        0.78348
+       ]
+      },
+      "auc_forecast_baseline": 0.423673,
+      "auc_forecast_model": 0.559184,
+      "auc_forecast_difference": 0.13551
+     },
+     "12_km": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.21564,
+      "improvement": {
+       "estimate": 0.015388,
+       "ci95_year_block": [
+        0.014001,
+        0.018576
+       ],
+       "ci95_cell_block": [
+        0.002249,
+        0.025993
+       ]
+      },
+      "relative_improvement_pct": 6.660606,
+      "near": {
+       "hits": 24,
+       "wells": 60,
+       "rate": 0.4
+      },
+      "far": {
+       "hits": 1,
+       "wells": 14,
+       "rate": 0.071429
+      },
+      "hit_rate_difference": {
+       "estimate": 0.328571,
+       "ci95_year_block": [
+        0.111111,
+        0.411765
+       ],
+       "ci95_cell_block": [
+        0.144024,
+        0.478261
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.649796,
+       "ci95_year_block": [
+        0.5,
+        0.811594
+       ],
+       "ci95_cell_block": [
+        0.509235,
+        0.78348
+       ]
+      },
+      "auc_forecast_baseline": 0.423673,
+      "auc_forecast_model": 0.585306,
+      "auc_forecast_difference": 0.161633
+     },
+     "20_km": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.218434,
+      "improvement": {
+       "estimate": 0.012594,
+       "ci95_year_block": [
+        0.008818,
+        0.018068
+       ],
+       "ci95_cell_block": [
+        -0.000181,
+        0.023019
+       ]
+      },
+      "relative_improvement_pct": 5.451427,
+      "near": {
+       "hits": 25,
+       "wells": 67,
+       "rate": 0.373134
+      },
+      "far": {
+       "hits": 0,
+       "wells": 7,
+       "rate": 0.0
+      },
+      "hit_rate_difference": {
+       "estimate": 0.373134,
+       "ci95_year_block": [
+        0.333333,
+        0.45
+       ],
+       "ci95_cell_block": [
+        0.214172,
+        0.487805
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.649796,
+       "ci95_year_block": [
+        0.5,
+        0.811594
+       ],
+       "ci95_cell_block": [
+        0.509235,
+        0.78348
+       ]
+      },
+      "auc_forecast_baseline": 0.423673,
+      "auc_forecast_model": 0.510612,
+      "auc_forecast_difference": 0.086939
+     },
+     "40_km": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.223377,
+      "improvement": {
+       "estimate": 0.007651,
+       "ci95_year_block": [
+        0.004294,
+        0.014639
+       ],
+       "ci95_cell_block": [
+        -0.002304,
+        0.015691
+       ]
+      },
+      "relative_improvement_pct": 3.311927,
+      "near": {
+       "hits": 25,
+       "wells": 71,
+       "rate": 0.352113
+      },
+      "far": {
+       "hits": 0,
+       "wells": 3,
+       "rate": 0.0
+      },
+      "hit_rate_difference": {
+       "estimate": 0.352113,
+       "ci95_year_block": [
+        0.3,
+        0.45
+       ],
+       "ci95_cell_block": [
+        0.193679,
+        0.474309
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.649796,
+       "ci95_year_block": [
+        0.5,
+        0.811594
+       ],
+       "ci95_cell_block": [
+        0.509235,
+        0.78348
+       ]
+      },
+      "auc_forecast_baseline": 0.423673,
+      "auc_forecast_model": 0.457551,
+      "auc_forecast_difference": 0.033878
+     }
+    },
+    "lag_sensitivity": {
+     "180_days": {
+      "brier_baseline": 0.23089,
+      "brier_model": 0.21801,
+      "improvement": {
+       "estimate": 0.012881,
+       "ci95_year_block": [
+        -0.000683,
+        0.020088
+       ],
+       "ci95_cell_block": [
+        -0.003514,
+        0.026562
+       ]
+      },
+      "relative_improvement_pct": 5.578686,
+      "near": {
+       "hits": 22,
+       "wells": 56,
+       "rate": 0.392857
+      },
+      "far": {
+       "hits": 3,
+       "wells": 18,
+       "rate": 0.166667
+      },
+      "hit_rate_difference": {
+       "estimate": 0.22619,
+       "ci95_year_block": [
+        0.0,
+        0.375
+       ],
+       "ci95_cell_block": [
+        -0.001652,
+        0.415102
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.644082,
+       "ci95_year_block": [
+        0.5,
+        0.801932
+       ],
+       "ci95_cell_block": [
+        0.499482,
+        0.780503
+       ]
+      },
+      "auc_forecast_baseline": 0.422041,
+      "auc_forecast_model": 0.539184,
+      "auc_forecast_difference": 0.117143
+     },
+     "365_days": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.216412,
+      "improvement": {
+       "estimate": 0.014616,
+       "ci95_year_block": [
+        -0.000503,
+        0.021398
+       ],
+       "ci95_cell_block": [
+        -0.00319,
+        0.028757
+       ]
+      },
+      "relative_improvement_pct": 6.326427,
+      "near": {
+       "hits": 22,
+       "wells": 55,
+       "rate": 0.4
+      },
+      "far": {
+       "hits": 3,
+       "wells": 19,
+       "rate": 0.157895
+      },
+      "hit_rate_difference": {
+       "estimate": 0.242105,
+       "ci95_year_block": [
+        0.0,
+        0.391304
+       ],
+       "ci95_cell_block": [
+        0.032985,
+        0.416705
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.649796,
+       "ci95_year_block": [
+        0.5,
+        0.811594
+       ],
+       "ci95_cell_block": [
+        0.509235,
+        0.78348
+       ]
+      },
+      "auc_forecast_baseline": 0.423673,
+      "auc_forecast_model": 0.559184,
+      "auc_forecast_difference": 0.13551
+     },
+     "730_days": {
+      "brier_baseline": 0.231579,
+      "brier_model": 0.220919,
+      "improvement": {
+       "estimate": 0.01066,
+       "ci95_year_block": [
+        -0.011747,
+        0.023725
+       ],
+       "ci95_cell_block": [
+        -0.010603,
+        0.028799
+       ]
+      },
+      "relative_improvement_pct": 4.603024,
+      "near": {
+       "hits": 20,
+       "wells": 52,
+       "rate": 0.384615
+      },
+      "far": {
+       "hits": 5,
+       "wells": 22,
+       "rate": 0.227273
+      },
+      "hit_rate_difference": {
+       "estimate": 0.157343,
+       "ci95_year_block": [
+        -0.142857,
+        0.409091
+       ],
+       "ci95_cell_block": [
+        -0.066481,
+        0.360714
+       ]
+      },
+      "auc_distance_nearer_first": {
+       "estimate": 0.63102,
+       "ci95_year_block": [
+        0.479592,
+        0.801932
+       ],
+       "ci95_cell_block": [
+        0.480344,
+        0.776401
+       ]
+      },
+      "auc_forecast_baseline": 0.421633,
+      "auc_forecast_model": 0.531837,
+      "auc_forecast_difference": 0.110204
+     }
+    },
+    "placebo_distance": {
+     "nearest_non_discovery_wellbore": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.208718,
+      "improvement": {
+       "estimate": 0.02231,
+       "ci95_year_block": [
+        0.019416,
+        0.027069
+       ],
+       "ci95_cell_block": [
+        0.007807,
+        0.03448
+       ]
+      },
+      "relative_improvement_pct": 9.656994,
+      "near": {
+       "hits": 24,
+       "wells": 56,
+       "rate": 0.428571
+      },
+      "far": {
+       "hits": 1,
+       "wells": 18,
+       "rate": 0.055556
+      },
+      "auc_distance_nearer_first": 0.635102,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": -0.007695,
+       "ci95_year_block": [
+        -0.022466,
+        0.000671
+       ],
+       "ci95_cell_block": [
+        -0.019165,
+        0.000231
+       ]
+      }
+     },
+     "nearest_dry_or_shows_wellbore": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.214929,
+      "improvement": {
+       "estimate": 0.016099,
+       "ci95_year_block": [
+        0.009519,
+        0.025448
+       ],
+       "ci95_cell_block": [
+        0.000823,
+        0.028763
+       ]
+      },
+      "relative_improvement_pct": 6.968459,
+      "near": {
+       "hits": 22,
+       "wells": 52,
+       "rate": 0.423077
+      },
+      "far": {
+       "hits": 3,
+       "wells": 22,
+       "rate": 0.136364
+      },
+      "auc_distance_nearer_first": 0.609796,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": -0.001483,
+       "ci95_year_block": [
+        -0.010022,
+        0.005805
+       ],
+       "ci95_cell_block": [
+        -0.016629,
+        0.013068
+       ]
+      }
+     },
+     "nearest_dry_or_shows_initial_wildcat": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.215788,
+      "improvement": {
+       "estimate": 0.015241,
+       "ci95_year_block": [
+        0.009284,
+        0.024046
+       ],
+       "ci95_cell_block": [
+        0.00068,
+        0.026912
+       ]
+      },
+      "relative_improvement_pct": 6.59692,
+      "near": {
+       "hits": 22,
+       "wells": 52,
+       "rate": 0.423077
+      },
+      "far": {
+       "hits": 3,
+       "wells": 22,
+       "rate": 0.136364
+      },
+      "auc_distance_nearer_first": 0.604898,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": -0.000625,
+       "ci95_year_block": [
+        -0.009787,
+        0.006716
+       ],
+       "ci95_cell_block": [
+        -0.01534,
+        0.013196
+       ]
+      }
+     },
+     "nearest_wellbore_of_any_result": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.216531,
+      "improvement": {
+       "estimate": 0.014498,
+       "ci95_year_block": [
+        0.011936,
+        0.015742
+       ],
+       "ci95_cell_block": [
+        0.002182,
+        0.02498
+       ]
+      },
+      "relative_improvement_pct": 6.275312,
+      "near": {
+       "hits": 24,
+       "wells": 61,
+       "rate": 0.393443
+      },
+      "far": {
+       "hits": 1,
+       "wells": 13,
+       "rate": 0.076923
+      },
+      "auc_distance_nearer_first": 0.600816,
+      "discovery_distance_minus_placebo_improvement": {
+       "estimate": 0.000118,
+       "ci95_year_block": [
+        -0.016246,
+        0.009462
+       ],
+       "ci95_cell_block": [
+        -0.009952,
+        0.0074
+       ]
+      }
+     }
+    },
+    "permutation_null": {
+     "within_sea": {
+      "observed_improvement": 0.014616,
+      "observed_share_of_targets_near": 0.743243,
+      "null_mean": 0.015742,
+      "null_mean_as_pct_of_observed": 107.706942,
+      "null_sd": 0.004968,
+      "null_quantiles_2.5_50_97.5": [
+       0.005851,
+       0.01577,
+       0.025146
+      ],
+      "null_mean_share_of_targets_near": 0.677446,
+      "permutations": 1000,
+      "permutations_at_least_observed": 599,
+      "p_one_sided": 0.599401
+     },
+     "within_sea_and_decade": {
+      "observed_improvement": 0.014616,
+      "observed_share_of_targets_near": 0.743243,
+      "null_mean": 0.016085,
+      "null_mean_as_pct_of_observed": 110.05075,
+      "null_sd": 0.00472,
+      "null_quantiles_2.5_50_97.5": [
+       0.006712,
+       0.016201,
+       0.025635
+      ],
+      "null_mean_share_of_targets_near": 0.694932,
+      "permutations": 1000,
+      "permutations_at_least_observed": 625,
+      "p_one_sided": 0.625375
+     },
+     "within_sea_initial_wildcats_only": {
+      "observed_improvement": 0.014401,
+      "observed_share_of_targets_near": 0.743243,
+      "null_mean": 0.01196,
+      "null_mean_as_pct_of_observed": 83.04845,
+      "null_sd": 0.00499,
+      "null_quantiles_2.5_50_97.5": [
+       0.002331,
+       0.011909,
+       0.021721
+      ],
+      "null_mean_share_of_targets_near": 0.67873,
+      "permutations": 1000,
+      "permutations_at_least_observed": 315,
+      "p_one_sided": 0.315684
+     }
+    },
+    "model_controls": {
+     "sea_rate_vs_unconditional": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.227258,
+      "improvement": {
+       "estimate": 0.003771,
+       "ci95_year_block": [
+        -0.01086,
+        0.015729
+       ],
+       "ci95_cell_block": [
+        -0.00766,
+        0.013352
+       ]
+      },
+      "relative_improvement_pct": 1.632055
+     },
+     "distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.227258,
+      "brier_model": 0.216412,
+      "improvement": {
+       "estimate": 0.010845,
+       "ci95_year_block": [
+        -0.016233,
+        0.030947
+       ],
+       "ci95_cell_block": [
+        -0.008045,
+        0.02692
+       ]
+      },
+      "relative_improvement_pct": 4.772259
+     },
+     "sea_by_distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.227258,
+      "brier_model": 0.213582,
+      "improvement": {
+       "estimate": 0.013675,
+       "ci95_year_block": [
+        -0.00732,
+        0.023699
+       ],
+       "ci95_cell_block": [
+        -0.002349,
+        0.026346
+       ]
+      },
+      "relative_improvement_pct": 6.017549
+     },
+     "logit_controls_vs_unconditional": {
+      "brier_baseline": 0.231028,
+      "brier_model": 0.210289,
+      "improvement": {
+       "estimate": 0.02074,
+       "ci95_year_block": [
+        0.003046,
+        0.032806
+       ],
+       "ci95_cell_block": [
+        -0.010115,
+        0.048782
+       ]
+      },
+      "relative_improvement_pct": 8.977154
+     },
+     "logit_controls_plus_near_vs_logit_controls": {
+      "brier_baseline": 0.210289,
+      "brier_model": 0.209941,
+      "improvement": {
+       "estimate": 0.000347,
+       "ci95_year_block": [
+        -0.001434,
+        0.004069
+       ],
+       "ci95_cell_block": [
+        -0.002999,
+        0.004723
+       ]
+      },
+      "relative_improvement_pct": 0.165041
+     },
+     "logit_controls_plus_log_distance_vs_logit_controls": {
+      "brier_baseline": 0.210289,
+      "brier_model": 0.208198,
+      "improvement": {
+       "estimate": 0.002091,
+       "ci95_year_block": [
+        -0.002108,
+        0.00599
+       ],
+       "ci95_cell_block": [
+        -0.006177,
+        0.010623
+       ]
+      },
+      "relative_improvement_pct": 0.994157
+     },
+     "auc": {
+      "logit_controls": 0.635102,
+      "logit_controls_plus_near": 0.635918,
+      "logit_controls_plus_log_distance": 0.64
+     }
+    },
+    "model_controls_frozen_at_2022": {
+     "sea_rate_vs_unconditional": {
+      "brier_baseline": 0.231232,
+      "brier_model": 0.227413,
+      "improvement": {
+       "estimate": 0.003819,
+       "ci95_year_block": [
+        -0.010643,
+        0.015567
+       ],
+       "ci95_cell_block": [
+        -0.007675,
+        0.01333
+       ]
+      },
+      "relative_improvement_pct": 1.651405
+     },
+     "distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.227413,
+      "brier_model": 0.21654,
+      "improvement": {
+       "estimate": 0.010873,
+       "ci95_year_block": [
+        -0.015782,
+        0.030716
+       ],
+       "ci95_cell_block": [
+        -0.007865,
+        0.026722
+       ]
+      },
+      "relative_improvement_pct": 4.781222
+     },
+     "sea_by_distance_rate_vs_sea_rate": {
+      "brier_baseline": 0.227413,
+      "brier_model": 0.213259,
+      "improvement": {
+       "estimate": 0.014154,
+       "ci95_year_block": [
+        -0.007128,
+        0.02468
+       ],
+       "ci95_cell_block": [
+        -0.001727,
+        0.02686
+       ]
+      },
+      "relative_improvement_pct": 6.224029
+     },
+     "logit_controls_vs_unconditional": {
+      "brier_baseline": 0.231232,
+      "brier_model": 0.210077,
+      "improvement": {
+       "estimate": 0.021155,
+       "ci95_year_block": [
+        0.003523,
+        0.032806
+       ],
+       "ci95_cell_block": [
+        -0.009506,
+        0.049321
+       ]
+      },
+      "relative_improvement_pct": 9.148923
+     },
+     "logit_controls_plus_near_vs_logit_controls": {
+      "brier_baseline": 0.210077,
+      "brier_model": 0.209564,
+      "improvement": {
+       "estimate": 0.000513,
+       "ci95_year_block": [
+        -0.001276,
+        0.004069
+       ],
+       "ci95_cell_block": [
+        -0.002606,
+        0.004634
+       ]
+      },
+      "relative_improvement_pct": 0.244039
+     },
+     "logit_controls_plus_log_distance_vs_logit_controls": {
+      "brier_baseline": 0.210077,
+      "brier_model": 0.207816,
+      "improvement": {
+       "estimate": 0.00226,
+       "ci95_year_block": [
+        -0.00183,
+        0.00599
+       ],
+       "ci95_cell_block": [
+        -0.005964,
+        0.010719
+       ]
+      },
+      "relative_improvement_pct": 1.076007
+     },
+     "auc": {
+      "logit_controls": 0.632653,
+      "logit_controls_plus_near": 0.640816,
+      "logit_controls_plus_log_distance": 0.643265
+     }
+    },
+    "by_sea": {
+     "NORTH SEA": {
+      "near_hits": 16,
+      "near_wells": 38,
+      "far_hits": 2,
+      "far_wells": 8
+     },
+     "NORWEGIAN SEA": {
+      "near_hits": 3,
+      "near_wells": 11,
+      "far_hits": 0,
+      "far_wells": 6
+     },
+     "BARENTS SEA": {
+      "near_hits": 3,
+      "near_wells": 6,
+      "far_hits": 1,
+      "far_wells": 5
+     }
+    },
+    "excluding_junked_or_unknown_content": {
+     "brier_baseline": 0.238093,
+     "brier_model": 0.222075,
+     "improvement": {
+      "estimate": 0.016018,
+      "ci95_year_block": [
+       -0.000503,
+       0.028307
+      ],
+      "ci95_cell_block": [
+       -0.001279,
+       0.030093
+      ]
+     },
+     "relative_improvement_pct": 6.72749,
+     "near": {
+      "hits": 22,
+      "wells": 53,
+      "rate": 0.415094
+     },
+     "far": {
+      "hits": 3,
+      "wells": 18,
+      "rate": 0.166667
+     },
+     "hit_rate_difference": {
+      "estimate": 0.248428,
+      "ci95_year_block": [
+       0.0,
+       0.391304
+      ],
+      "ci95_cell_block": [
+       0.040789,
+       0.428641
+      ]
+     },
+     "auc_distance_nearer_first": {
+      "estimate": 0.64087,
+      "ci95_year_block": [
+       0.5,
+       0.80303
+      ],
+      "ci95_cell_block": [
+       0.498015,
+       0.775014
+      ]
+     },
+     "auc_forecast_baseline": 0.413478,
+     "auc_forecast_model": 0.547391,
+     "auc_forecast_difference": 0.133913,
+     "wells": 71
+    }
+   }
+  }
+ },
+ "bar": {
+  "development_2013_2022_all_discoveries": {
+   "improvement_positive": true,
+   "year_block_ci_excludes_zero": false,
+   "cell_block_ci_excludes_zero": false
+  },
+  "development_2013_2022_oil_bearing": {
+   "improvement_positive": true,
+   "year_block_ci_excludes_zero": true,
+   "cell_block_ci_excludes_zero": true
+  },
+  "holdout_2023_2025_all_discoveries": {
+   "improvement_positive": true,
+   "year_block_ci_excludes_zero": false,
+   "cell_block_ci_excludes_zero": false
+  },
+  "holdout_2023_2025_oil_bearing": {
+   "improvement_positive": true,
+   "year_block_ci_excludes_zero": false,
+   "cell_block_ci_excludes_zero": false
+  }
+ }
+}
