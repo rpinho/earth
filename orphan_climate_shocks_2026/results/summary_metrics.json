@@ -1,0 +1,599 @@
+{
+  "common_window": "750-1898 CE",
+  "datasets": {
+    "evolv2k_v4": {
+      "n_eruptions": 256,
+      "year_min_ad_bce": -491,
+      "year_min_iso": -490,
+      "year_max": 1890,
+      "doi": "10.1594/PANGAEA.971968"
+    },
+    "ntrend2015": {
+      "n_sites_total": 54,
+      "n_raw_sites_used": 36,
+      "n_pure_mxd_sites": 18,
+      "doi": "10.25921/kztr-jd59"
+    },
+    "schneider2015_mxd": {
+      "n_sites": 15,
+      "noaa_study_id": 18875,
+      "note": "Shares 9-11 MXD chronologies/pairs with NTREND2015; pure-MXD sensitivity check"
+    }
+  },
+  "ntrend_schneider_overlap": [
+    {
+      "ntrend": "ALPS",
+      "schneider": "LoeMXD",
+      "first_diff_r": 0.95,
+      "relation": "shared MXD site (Western Alps / Lotschental)"
+    },
+    {
+      "ntrend": "TYR",
+      "schneider": "TyrMXD",
+      "first_diff_r": 1.0,
+      "relation": "shared Schneider 2015 MXD chronology (Tyrol)"
+    },
+    {
+      "ntrend": "PYR",
+      "schneider": "PyrMXD",
+      "first_diff_r": 0.946,
+      "relation": "shared MXD site (Pyrenees)"
+    },
+    {
+      "ntrend": "JAEM",
+      "schneider": "JaeMXD",
+      "first_diff_r": 0.771,
+      "relation": "shared MXD site (Jamtland)"
+    },
+    {
+      "ntrend": "Efmean",
+      "schneider": "NscMXD",
+      "first_diff_r": 0.968,
+      "relation": "overlapping Northern Fennoscandia MXD (also TorMXD)"
+    },
+    {
+      "ntrend": "POLx",
+      "schneider": "PolMXD",
+      "first_diff_r": 1.0,
+      "relation": "shared Schneider 2015 MXD chronology (Polar Urals)"
+    },
+    {
+      "ntrend": "MANx",
+      "schneider": "ManMXD",
+      "first_diff_r": 0.97,
+      "relation": "shared/closely related Mangazeja MXD chronology"
+    },
+    {
+      "ntrend": "ALT",
+      "schneider": "AltMXD",
+      "first_diff_r": 1.0,
+      "relation": "shared Schneider 2015 MXD chronology (Altai)"
+    },
+    {
+      "ntrend": "QUEx",
+      "schneider": "QueMXD",
+      "first_diff_r": 1.0,
+      "relation": "shared Schneider 2015 MXD chronology (Quebec)"
+    },
+    {
+      "ntrend": "FIRT",
+      "schneider": "AlaMXD",
+      "first_diff_r": 0.958,
+      "relation": "probable shared measurements / geographic pair (Alaska/Firth)"
+    },
+    {
+      "ntrend": "ICE",
+      "schneider": "AthMXD",
+      "first_diff_r": 0.891,
+      "relation": "probable shared MXD component / geographic pair (Icefields/Athabasca)"
+    }
+  ],
+  "ntrend_non_volcanic_interregional_mean_r": 0.03,
+  "positive_controls": {
+    "1258_Samalas_p1": {
+      "year": 1258,
+      "ntrend_z_cov": -1.776,
+      "ntrend_stouffer_z": -1.879,
+      "ntrend_hom_p_all": 1.0,
+      "ntrend_het_p_all": 1.0,
+      "schneider_z_cov": -3.054,
+      "schneider_stouffer_z": -3.219,
+      "ntrend_raw_sites_neg": 12,
+      "ntrend_raw_sites_tot": 19
+    },
+    "1259_Samalas_p2": {
+      "year": 1259,
+      "ntrend_z_cov": -3.447,
+      "ntrend_stouffer_z": -3.648,
+      "ntrend_hom_p_all": 0.2743,
+      "ntrend_het_p_all": 0.7845,
+      "schneider_z_cov": -1.345,
+      "schneider_stouffer_z": -1.417,
+      "ntrend_raw_sites_neg": 13,
+      "ntrend_raw_sites_tot": 19
+    },
+    "1453_Unknown": {
+      "year": 1453,
+      "ntrend_z_cov": -3.629,
+      "ntrend_stouffer_z": -3.84,
+      "ntrend_hom_p_all": 0.1497,
+      "ntrend_het_p_all": 0.6609,
+      "schneider_z_cov": -4.202,
+      "schneider_stouffer_z": -4.373,
+      "ntrend_raw_sites_neg": 19,
+      "ntrend_raw_sites_tot": 23
+    },
+    "1601_Huaynaputina": {
+      "year": 1601,
+      "ntrend_z_cov": -3.449,
+      "ntrend_stouffer_z": -3.65,
+      "ntrend_hom_p_all": 0.2727,
+      "ntrend_het_p_all": 0.783,
+      "schneider_z_cov": -3.637,
+      "schneider_stouffer_z": -3.784,
+      "ntrend_raw_sites_neg": 23,
+      "ntrend_raw_sites_tot": 27
+    },
+    "1783_Laki": {
+      "year": 1783,
+      "ntrend_z_cov": -3.296,
+      "ntrend_stouffer_z": -3.488,
+      "ntrend_hom_p_all": 0.4279,
+      "ntrend_het_p_all": 0.8733,
+      "schneider_z_cov": -3.046,
+      "schneider_stouffer_z": -3.169,
+      "ntrend_raw_sites_neg": 28,
+      "ntrend_raw_sites_tot": 35
+    },
+    "1816_Tambora": {
+      "year": 1816,
+      "ntrend_z_cov": -3.188,
+      "ntrend_stouffer_z": -3.373,
+      "ntrend_hom_p_all": 0.5595,
+      "ntrend_het_p_all": 0.9222,
+      "schneider_z_cov": -3.046,
+      "schneider_stouffer_z": -3.17,
+      "ntrend_raw_sites_neg": 25,
+      "ntrend_raw_sites_tot": 35
+    }
+  },
+  "completeness_750_1898": {
+    "ntrend_zcov": {
+      "n_eligible_years": 1144,
+      "volc_base_rate_m3p2": 0.5804,
+      "volc_base_rate_m5p2": 0.701,
+      "thresholds": {
+        "z_le_-2.5": {
+          "total": 21,
+          "volcanic_m3p2": 17,
+          "orphan_m3p2": 4,
+          "orphan_m5p2_all_vssi": 2,
+          "orphan_m5p2_vssi_ge3": 7,
+          "orphan_years_m5p2_vssi_ge3": [
+            772,
+            773,
+            800,
+            853,
+            854,
+            884,
+            1542
+          ],
+          "volcanic_frac_m3p2": 0.8095,
+          "fisher_odds_ratio": 3.13,
+          "fisher_p_greater": 0.02373,
+          "circular_reest_p": 0.01741,
+          "circular_fixed_p": 0.03307,
+          "reest_total_exceedances_med_iqr": [
+            17,
+            16,
+            19
+          ],
+          "orphan_years_m3p2": [
+            772,
+            773,
+            884,
+            1699
+          ],
+          "circular_reest_holm_p": 0.05222
+        },
+        "z_le_-3.0": {
+          "total": 12,
+          "volcanic_m3p2": 10,
+          "orphan_m3p2": 2,
+          "orphan_m5p2_all_vssi": 0,
+          "orphan_m5p2_vssi_ge3": 4,
+          "orphan_years_m5p2_vssi_ge3": [
+            800,
+            853,
+            854,
+            884
+          ],
+          "volcanic_frac_m3p2": 0.8333,
+          "fisher_odds_ratio": 3.65,
+          "fisher_p_greater": 0.06357,
+          "circular_reest_p": 0.06092,
+          "circular_fixed_p": 0.09312,
+          "reest_total_exceedances_med_iqr": [
+            11,
+            9,
+            11
+          ],
+          "orphan_years_m3p2": [
+            884,
+            1699
+          ],
+          "circular_reest_holm_p": 0.12185
+        },
+        "z_le_-3.5": {
+          "total": 4,
+          "volcanic_m3p2": 3,
+          "orphan_m3p2": 1,
+          "orphan_m5p2_all_vssi": 0,
+          "orphan_m5p2_vssi_ge3": 2,
+          "orphan_years_m5p2_vssi_ge3": [
+            800,
+            853
+          ],
+          "volcanic_frac_m3p2": 0.75,
+          "fisher_odds_ratio": 2.17,
+          "fisher_p_greater": 0.44147,
+          "circular_reest_p": 0.12359,
+          "circular_fixed_p": 0.42385,
+          "reest_total_exceedances_med_iqr": [
+            2,
+            1,
+            3
+          ],
+          "orphan_years_m3p2": [
+            1699
+          ],
+          "circular_reest_holm_p": 0.12359
+        }
+      }
+    },
+    "schneider_zcov": {
+      "n_eligible_years": 1149,
+      "volc_base_rate_m3p2": 0.5822,
+      "volc_base_rate_m5p2": 0.7023,
+      "thresholds": {
+        "z_le_-2.5": {
+          "total": 21,
+          "volcanic_m3p2": 19,
+          "orphan_m3p2": 2,
+          "orphan_m5p2_all_vssi": 0,
+          "orphan_m5p2_vssi_ge3": 6,
+          "orphan_years_m5p2_vssi_ge3": [
+            800,
+            852,
+            853,
+            985,
+            1068,
+            1542
+          ],
+          "volcanic_frac_m3p2": 0.9048,
+          "fisher_odds_ratio": 6.99,
+          "fisher_p_greater": 0.00134,
+          "circular_reest_p": 0.00261,
+          "circular_fixed_p": 0.00435,
+          "reest_total_exceedances_med_iqr": [
+            16,
+            16,
+            17
+          ],
+          "orphan_years_m3p2": [
+            1032,
+            1699
+          ],
+          "circular_reest_holm_p": 0.01567
+        },
+        "z_le_-3.0": {
+          "total": 10,
+          "volcanic_m3p2": 9,
+          "orphan_m3p2": 1,
+          "orphan_m5p2_all_vssi": 0,
+          "orphan_m5p2_vssi_ge3": 2,
+          "orphan_years_m5p2_vssi_ge3": [
+            800,
+            1542
+          ],
+          "volcanic_frac_m3p2": 0.9,
+          "fisher_odds_ratio": 6.53,
+          "fisher_p_greater": 0.03601,
+          "circular_reest_p": 0.00435,
+          "circular_fixed_p": 0.02785,
+          "reest_total_exceedances_med_iqr": [
+            5,
+            5,
+            5
+          ],
+          "orphan_years_m3p2": [
+            1699
+          ],
+          "circular_reest_holm_p": 0.02176
+        },
+        "z_le_-3.5": {
+          "total": 4,
+          "volcanic_m3p2": 4,
+          "orphan_m3p2": 0,
+          "orphan_m5p2_all_vssi": 0,
+          "orphan_m5p2_vssi_ge3": 1,
+          "orphan_years_m5p2_vssi_ge3": [
+            800
+          ],
+          "volcanic_frac_m3p2": 1.0,
+          "fisher_odds_ratio": "inf",
+          "fisher_p_greater": 0.1145,
+          "circular_reest_p": 0.00696,
+          "circular_fixed_p": 0.08442,
+          "reest_total_exceedances_med_iqr": [
+            2,
+            2,
+            2
+          ],
+          "orphan_years_m3p2": [],
+          "circular_reest_holm_p": 0.02785
+        }
+      }
+    }
+  },
+  "specification_fwer_1699": {
+    "NTREND_M1_5reg": {
+      "z_cov_1699": -3.996,
+      "rank_1699": 1,
+      "top_orphan_year": 1699,
+      "top_orphan_z_cov": -3.996,
+      "min_orphan_het_p": 0.1764,
+      "hom_p_all": 0.0372,
+      "hom_se_all": 0.0013,
+      "hom_p_orph": 0.0156,
+      "hom_se_orph": 0.0009,
+      "het_p_all": 0.4099,
+      "het_se_all": 0.0035,
+      "het_p_orph": 0.1764,
+      "het_se_orph": 0.0027,
+      "phi_nv": [
+        0.474,
+        0.18,
+        0.148,
+        0.182,
+        0.323
+      ]
+    },
+    "NTREND_M2_5reg": {
+      "z_cov_1699": -3.53,
+      "rank_1699": 8,
+      "top_orphan_year": 1699,
+      "top_orphan_z_cov": -3.53,
+      "min_orphan_het_p": 0.3457,
+      "hom_p_all": 0.2109,
+      "hom_se_all": 0.0029,
+      "hom_p_orph": 0.0945,
+      "hom_se_orph": 0.0021,
+      "het_p_all": 0.6764,
+      "het_se_all": 0.0033,
+      "het_p_orph": 0.3457,
+      "het_se_orph": 0.0034,
+      "phi_nv": [
+        0.364,
+        0.245,
+        0.106,
+        0.116,
+        0.291
+      ]
+    },
+    "NTREND_M3_5reg": {
+      "z_cov_1699": -3.784,
+      "rank_1699": 2,
+      "top_orphan_year": 1699,
+      "top_orphan_z_cov": -3.784,
+      "min_orphan_het_p": 0.2361,
+      "hom_p_all": 0.0816,
+      "hom_se_all": 0.0019,
+      "hom_p_orph": 0.0346,
+      "hom_se_orph": 0.0013,
+      "het_p_all": 0.5047,
+      "het_se_all": 0.0035,
+      "het_p_orph": 0.2361,
+      "het_se_orph": 0.003,
+      "phi_nv": [
+        0.492,
+        0.307,
+        0.188,
+        0.207,
+        0.345
+      ]
+    },
+    "NTREND_M1_6reg": {
+      "z_cov_1699": -3.864,
+      "rank_1699": 3,
+      "top_orphan_year": 1699,
+      "top_orphan_z_cov": -3.864,
+      "min_orphan_het_p": 0.2334,
+      "hom_p_all": 0.0589,
+      "hom_se_all": 0.0017,
+      "hom_p_orph": 0.024,
+      "hom_se_orph": 0.0011,
+      "het_p_all": 0.5098,
+      "het_se_all": 0.0035,
+      "het_p_orph": 0.2334,
+      "het_se_orph": 0.003,
+      "phi_nv": [
+        0.474,
+        0.18,
+        0.14,
+        0.132,
+        0.182,
+        0.323
+      ]
+    },
+    "Schneider_M1_5reg": {
+      "z_cov_1699": -3.173,
+      "rank_1699": 6,
+      "top_orphan_year": 1699,
+      "top_orphan_z_cov": -3.173,
+      "min_orphan_het_p": 0.3906,
+      "hom_p_all": 0.5761,
+      "hom_se_all": 0.0035,
+      "hom_p_orph": 0.2985,
+      "hom_se_orph": 0.0032,
+      "het_p_all": 0.7365,
+      "het_se_all": 0.0031,
+      "het_p_orph": 0.3906,
+      "het_se_orph": 0.0034,
+      "phi_nv": [
+        0.066,
+        0.027,
+        0.102,
+        0.112,
+        0.283
+      ]
+    }
+  },
+  "anomaly_1699_extra": {
+    "ntrend_raw_sites_neg": 30,
+    "ntrend_raw_sites_tot": 33,
+    "ntrend_pure_mxd_neg_m1": 17,
+    "ntrend_pure_mxd_tot": 17,
+    "ntrend_pure_mxd_neg_pre1693": 14,
+    "mxd_100pct_negative_years_ge10sites": [
+      1230,
+      1542,
+      1699
+    ],
+    "guillet2017_shock_z": -3.625,
+    "buentgen2021_shock_z": -2.933,
+    "prev_evolv2k_eruption_yr": 1695,
+    "next_evolv2k_eruption_yr": 1707,
+    "pre1693_nh_mean_c": -0.392,
+    "pre1693_1699_mxd_sd_norm_med": -1.755
+  },
+  "major_eruptions_no_subsequent_ge3tgs_n": 16,
+  "major_eruptions_mean_ntrend_zcov_lags": [
+    -0.439,
+    -1.386,
+    -0.796,
+    -1.009,
+    -0.877
+  ],
+  "major_eruptions_mean_schneider_zcov_lags": [
+    -0.683,
+    -1.633,
+    -0.602,
+    -0.687,
+    -0.539
+  ],
+  "pages2k_sh_dedup_check": {
+    "1695": {
+      "n_sites": 10,
+      "mean_z": -0.199,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": -0.858,
+        "Aus-CTPWestTasmania.Allen.2001": -0.106,
+        "Aus-MtRead.Cook.2006": -0.971,
+        "Aus-Oroko.Cook.2002": -1.254,
+        "Aus-PinkPine.Duncan.2010": -1.258,
+        "Aus-TakapariCedar.Xiong.2000": 0.225,
+        "SAm-CentralAndes11.PAGES2k.2011": -0.826,
+        "SAm-CentralAndes15.Neukom.2014": 1.453,
+        "SAm-CentralAndes6.Villalba.2014": 0.134,
+        "SAm-CentralAndes9.Mundo.2014": 1.476
+      }
+    },
+    "1696": {
+      "n_sites": 10,
+      "mean_z": -0.539,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": -0.692,
+        "Aus-CTPWestTasmania.Allen.2001": -1.678,
+        "Aus-MtRead.Cook.2006": 0.581,
+        "Aus-Oroko.Cook.2002": 0.187,
+        "Aus-PinkPine.Duncan.2010": 0.273,
+        "Aus-TakapariCedar.Xiong.2000": -0.546,
+        "SAm-CentralAndes11.PAGES2k.2011": -0.967,
+        "SAm-CentralAndes15.Neukom.2014": -0.767,
+        "SAm-CentralAndes6.Villalba.2014": -1.499,
+        "SAm-CentralAndes9.Mundo.2014": -0.28
+      }
+    },
+    "1698": {
+      "n_sites": 10,
+      "mean_z": -0.248,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": 1.676,
+        "Aus-CTPWestTasmania.Allen.2001": 0.696,
+        "Aus-MtRead.Cook.2006": -0.476,
+        "Aus-Oroko.Cook.2002": 1.58,
+        "Aus-PinkPine.Duncan.2010": 0.238,
+        "Aus-TakapariCedar.Xiong.2000": -0.268,
+        "SAm-CentralAndes11.PAGES2k.2011": -2.723,
+        "SAm-CentralAndes15.Neukom.2014": -2.104,
+        "SAm-CentralAndes6.Villalba.2014": -0.737,
+        "SAm-CentralAndes9.Mundo.2014": -0.364
+      }
+    },
+    "1699": {
+      "n_sites": 10,
+      "mean_z": -0.383,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": 0.427,
+        "Aus-CTPWestTasmania.Allen.2001": 1.357,
+        "Aus-MtRead.Cook.2006": -0.618,
+        "Aus-Oroko.Cook.2002": 0.715,
+        "Aus-PinkPine.Duncan.2010": 0.247,
+        "Aus-TakapariCedar.Xiong.2000": -0.631,
+        "SAm-CentralAndes11.PAGES2k.2011": -2.638,
+        "SAm-CentralAndes15.Neukom.2014": -1.304,
+        "SAm-CentralAndes6.Villalba.2014": -0.821,
+        "SAm-CentralAndes9.Mundo.2014": -0.561
+      }
+    },
+    "1700": {
+      "n_sites": 10,
+      "mean_z": 0.163,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": 1.233,
+        "Aus-CTPWestTasmania.Allen.2001": 0.283,
+        "Aus-MtRead.Cook.2006": -0.519,
+        "Aus-Oroko.Cook.2002": -0.349,
+        "Aus-PinkPine.Duncan.2010": -1.179,
+        "Aus-TakapariCedar.Xiong.2000": -0.349,
+        "SAm-CentralAndes11.PAGES2k.2011": -0.672,
+        "SAm-CentralAndes15.Neukom.2014": 1.919,
+        "SAm-CentralAndes6.Villalba.2014": 0.379,
+        "SAm-CentralAndes9.Mundo.2014": 0.883
+      }
+    },
+    "1816": {
+      "n_sites": 11,
+      "mean_z": -0.499,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": -2.359,
+        "Aus-CTPWestTasmania.Allen.2001": -2.249,
+        "Aus-MtRead.Cook.2006": -2.367,
+        "Aus-Oroko.Cook.2002": 1.108,
+        "Aus-PinkPine.Duncan.2010": 0.373,
+        "Aus-StewartIsland.DArrigo.1996": -2.177,
+        "Aus-TakapariCedar.Xiong.2000": 0.533,
+        "SAm-CentralAndes11.PAGES2k.2011": -0.181,
+        "SAm-CentralAndes15.Neukom.2014": 0.162,
+        "SAm-CentralAndes6.Villalba.2014": 0.527,
+        "SAm-CentralAndes9.Mundo.2014": 1.143
+      }
+    },
+    "1601": {
+      "n_sites": 9,
+      "mean_z": 0.144,
+      "sites": {
+        "Aus-CTPEastTasmania.Allen.2001": 0.495,
+        "Aus-CTPWestTasmania.Allen.2001": 1.21,
+        "Aus-MtRead.Cook.2006": 0.322,
+        "Aus-Oroko.Cook.2002": -0.541,
+        "Aus-PinkPine.Duncan.2010": 0.906,
+        "Aus-TakapariCedar.Xiong.2000": 0.16,
+        "SAm-CentralAndes11.PAGES2k.2011": -0.094,
+        "SAm-CentralAndes15.Neukom.2014": -2.27,
+        "SAm-CentralAndes6.Villalba.2014": 1.107
+      }
+    }
+  }
+}
