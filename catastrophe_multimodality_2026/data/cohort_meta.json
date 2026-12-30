@@ -1,0 +1,12 @@
+{
+  "hurdat2_file": "hurdat2-1851-2024-040425.txt",
+  "hurdat2_sha256": "d595ada8aaa64e402c26eeb80efb344b52ef420b1627d8c0ee6ee65f0729923b",
+  "n_fixes": 1406,
+  "n_storms": 91,
+  "n_ri30_fixes": 103,
+  "n_ri30_storms": 29,
+  "n_unique_prev_dates_oisst": 320,
+  "n_unique_synoptic_timestamps": 1109,
+  "n_missing_dv12": 28,
+  "n_missing_dv6": 8
+}

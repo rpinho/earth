@@ -1,0 +1,109 @@
+{
+  "pre_t24_selection": {
+    "pre_t24_fov_fixes": 1698,
+    "excluded_no_t24_record": 96,
+    "excluded_nontropical_t24": 196,
+    "kept_tropical_t24": 1406
+  },
+  "ri_onset_only": {
+    "n_fixes": 1266,
+    "n_onset_ri": 29,
+    "B0_Track": 0.628,
+    "M1_GLM_only": 0.5418,
+    "M2_ABI_only": 0.4731,
+    "M3_OISST_only": 0.5713,
+    "Sensors_3mod_only": 0.6052,
+    "B0_plus_GLM": 0.6874,
+    "B0_plus_ABI": 0.647,
+    "B0_plus_OISST": 0.6071,
+    "FULL_Fusion": 0.6633
+  },
+  "b0_plus_glm_loso_coefs": {
+    "vmax_kt": -0.1329,
+    "dv12_kt": 0.572,
+    "lat": -0.6674,
+    "lon": -0.5487,
+    "trans_spd_kt": 0.1812,
+    "doy_sin": -0.3136,
+    "doy_cos": 0.1136,
+    "glm_log_rate_inner": -0.0016,
+    "glm_log_rate_outer": -0.3338,
+    "glm_log_io_ratio": -0.267,
+    "glm_log_energy_inner": -0.6045,
+    "glm_mean_area_inner_km2": 0.0343
+  },
+  "holdout_2023_2024_realized_fpr_at_train10pct": {
+    "B0_Track": 0.0697,
+    "B0_plus_GLM": 0.0677,
+    "FULL_Fusion": 0.1892
+  },
+  "major_5_hurricanes_2024_holdout": {
+    "BERYL_2024": {
+      "n_ri_fixes": 7,
+      "B0_Track": 0,
+      "B0_plus_GLM": 0,
+      "FULL_Fusion": 4
+    },
+    "HELENE_2024": {
+      "n_ri_fixes": 2,
+      "B0_Track": 0,
+      "B0_plus_GLM": 1,
+      "FULL_Fusion": 1
+    },
+    "KIRK_2024": {
+      "n_ri_fixes": 4,
+      "B0_Track": 0,
+      "B0_plus_GLM": 1,
+      "FULL_Fusion": 1
+    },
+    "MILTON_2024": {
+      "n_ri_fixes": 7,
+      "B0_Track": 4,
+      "B0_plus_GLM": 6,
+      "FULL_Fusion": 7
+    },
+    "RAFAEL_2024": {
+      "n_ri_fixes": 4,
+      "B0_Track": 4,
+      "B0_plus_GLM": 4,
+      "FULL_Fusion": 4
+    },
+    "TOTAL_5_MAJOR_2024": {
+      "n_ri_fixes": 24,
+      "B0_Track": 8,
+      "B0_plus_GLM": 12,
+      "FULL_Fusion": 17
+    }
+  },
+  "matched_control_dv12_imbalance": {
+    "dv12_ri_mean_kt": 10.0,
+    "dv12_ctrl_mean_kt": 5.57
+  },
+  "manifest_summary": {
+    "hurdat2_files": 1,
+    "hurdat2_bytes": 7034638,
+    "oisst_files": 320,
+    "oisst_total_bytes": 502833699,
+    "abi_rrqpe_files": 1098,
+    "abi_rrqpe_total_bytes": 1808111166,
+    "glm_lcfa_files": 16533,
+    "glm_lcfa_total_bytes": 7480054431,
+    "total_primary_files": 17952,
+    "total_bytes": 9798033934,
+    "total_gb_decimal": 9.8,
+    "causality_and_staleness_audit": {
+      "oisst_obs_date_ge_fix_date": 0,
+      "abi_end_gt_0s_after_t": 0,
+      "abi_end_gt_0p5s_after_t": 0,
+      "abi_max_overshoot_sec": 0.0,
+      "abi_stale_gt20m_before_t": 1,
+      "glm_end_gt_0s_after_t": 63,
+      "glm_end_gt_0p5s_after_t": 0,
+      "glm_max_overshoot_sec": 0.5,
+      "glm_stale_files_start_gt5m_before_t": 80,
+      "glm_stale_timestamps": 9,
+      "glm_stale_analyzed_fixes": 5,
+      "glm_stale_analyzed_ri_fixes": 0
+    }
+  }
+}
