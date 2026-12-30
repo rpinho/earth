@@ -1,8 +1,8 @@
 {
-  "asset": "kilauea_ep59_9x16_v2.mp4",
+  "asset": "kilauea_ep59_9x16_v3.mp4",
   "ai_broll": false,
   "ai_broll_used": false,
-  "cross_lab_referee": "Claude Opus 5.6 + GPT-6.3 Astra (dual blind scientific ACCEPT + blind editorial EDITORIAL_PASS)",
+  "cross_lab_referee": "Claude Opus 5.6 + GPT-6.3 Astra (dual blind scientific ACCEPT + blind editorial v3 EDITORIAL_PASS)",
   "sources": [
     {
       "type": "primary_usgs_notices",

@@ -6,4 +6,4 @@ Why it matters: many active volcanoes have a single public ground sensor and sat
 
 I set the alert rule on Kilauea's first 15 tall fountains and 15 calm days of 2026, then replayed the final 5 tall fountains (including Monday's) and 5 separate calm days it had never seen. It flagged all 5 fountains at least 1 hour 45 minutes early and stayed silent on all 5 calm days. Measuring how hard the ground shakes alone gave no early warning.
 
-USGS scientists issued a human watch hours earlier than my rule at Kilauea, and five selected calm days cannot prove how often a nonstop alarm would cry wolf. This five-fountain replay is promising early evidence; the real test is running it live and at other volcanoes.
+USGS geologists warned even earlier at Kilauea using crater webcams and ground-tilt sensors, and five selected calm days at one volcano cannot prove how often an always-on alarm would cry wolf. This replay simply shows what free satellite and ground sensors alone caught here.
