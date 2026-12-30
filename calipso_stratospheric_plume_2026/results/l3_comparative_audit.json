@@ -1,0 +1,774 @@
+{
+  "dataset": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00",
+  "doi": "10.5067/CALIOP/CALIPSO/LID_L3_STRATOSPHERIC_APRO-STANDARD-V2-00",
+  "n_months_available": 100,
+  "n_calendar_months_span": 102,
+  "date_range": [
+    "2015-01",
+    "2023-06"
+  ],
+  "missing_calendar_months": [
+    "2016-02",
+    "2022-11"
+  ],
+  "calipso_science_operations_end": "2023-08-01 (2023-06 is the final monthly L3 granule)",
+  "reference_baselines": {
+    "sh_and_tropics": "2016-07..2018-03 (21 pre-Ambae months; avoids Calbuco and 2018 Ambae)",
+    "nh": "2016-01..2017-07 & 2018-07..2019-05 (29 months; excludes Aug 2017 BC pyroCb)",
+    "hunga_tonga_2021_pre_eruption_mean_saod_35S_5N": 0.00817
+  },
+  "hunga_tonga_l3_coverage_audit_18_27km": [
+    {
+      "ym": "2021-10",
+      "saod_35S_5N": 0.00859,
+      "valid_bin_frac_18_27km": 0.824,
+      "rejected_sample_frac_18_27km": 0.122
+    },
+    {
+      "ym": "2021-11",
+      "saod_35S_5N": 0.00812,
+      "valid_bin_frac_18_27km": 0.826,
+      "rejected_sample_frac_18_27km": 0.122
+    },
+    {
+      "ym": "2021-12",
+      "saod_35S_5N": 0.00711,
+      "valid_bin_frac_18_27km": 0.826,
+      "rejected_sample_frac_18_27km": 0.124
+    },
+    {
+      "ym": "2022-01",
+      "saod_35S_5N": 0.01179,
+      "valid_bin_frac_18_27km": 0.826,
+      "rejected_sample_frac_18_27km": 0.132
+    },
+    {
+      "ym": "2022-02",
+      "saod_35S_5N": 0.03031,
+      "valid_bin_frac_18_27km": 0.821,
+      "rejected_sample_frac_18_27km": 0.187
+    },
+    {
+      "ym": "2022-03",
+      "saod_35S_5N": 0.02888,
+      "valid_bin_frac_18_27km": 0.796,
+      "rejected_sample_frac_18_27km": 0.422
+    },
+    {
+      "ym": "2022-04",
+      "saod_35S_5N": 0.01416,
+      "valid_bin_frac_18_27km": 0.532,
+      "rejected_sample_frac_18_27km": 0.391
+    },
+    {
+      "ym": "2022-05",
+      "saod_35S_5N": 0.00738,
+      "valid_bin_frac_18_27km": 0.482,
+      "rejected_sample_frac_18_27km": 0.332
+    },
+    {
+      "ym": "2022-06",
+      "saod_35S_5N": 0.01093,
+      "valid_bin_frac_18_27km": 0.651,
+      "rejected_sample_frac_18_27km": 0.426
+    },
+    {
+      "ym": "2022-07",
+      "saod_35S_5N": 0.01268,
+      "valid_bin_frac_18_27km": 0.723,
+      "rejected_sample_frac_18_27km": 0.396
+    },
+    {
+      "ym": "2022-08",
+      "saod_35S_5N": 0.01168,
+      "valid_bin_frac_18_27km": 0.699,
+      "rejected_sample_frac_18_27km": 0.371
+    },
+    {
+      "ym": "2022-09",
+      "saod_35S_5N": 0.01591,
+      "valid_bin_frac_18_27km": 0.809,
+      "rejected_sample_frac_18_27km": 0.366
+    },
+    {
+      "ym": "2022-10",
+      "saod_35S_5N": 0.0171,
+      "valid_bin_frac_18_27km": 0.811,
+      "rejected_sample_frac_18_27km": 0.256
+    },
+    {
+      "ym": "2022-12",
+      "saod_35S_5N": 0.01744,
+      "valid_bin_frac_18_27km": 0.818,
+      "rejected_sample_frac_18_27km": 0.168
+    },
+    {
+      "ym": "2023-01",
+      "saod_35S_5N": 0.01717,
+      "valid_bin_frac_18_27km": 0.826,
+      "rejected_sample_frac_18_27km": 0.153
+    },
+    {
+      "ym": "2023-02",
+      "saod_35S_5N": 0.0161,
+      "valid_bin_frac_18_27km": 0.823,
+      "rejected_sample_frac_18_27km": 0.143
+    },
+    {
+      "ym": "2023-03",
+      "saod_35S_5N": 0.01587,
+      "valid_bin_frac_18_27km": 0.821,
+      "rejected_sample_frac_18_27km": 0.14
+    },
+    {
+      "ym": "2023-04",
+      "saod_35S_5N": 0.01592,
+      "valid_bin_frac_18_27km": 0.821,
+      "rejected_sample_frac_18_27km": 0.14
+    },
+    {
+      "ym": "2023-05",
+      "saod_35S_5N": 0.01506,
+      "valid_bin_frac_18_27km": 0.826,
+      "rejected_sample_frac_18_27km": 0.139
+    },
+    {
+      "ym": "2023-06",
+      "saod_35S_5N": 0.01468,
+      "valid_bin_frac_18_27km": 0.825,
+      "rejected_sample_frac_18_27km": 0.15
+    }
+  ],
+  "canada_2023_right_censored": {
+    "nh_30N_70N_saod_2023_05": 0.01195,
+    "nh_30N_70N_saod_2023_06": 0.00989,
+    "note": "Right-censored prior to CALIPSO science operations end (Aug 1, 2023); excluded from lifetime comparison."
+  },
+  "events": [
+    {
+      "id": "hunga_tonga_2022",
+      "name": "Hunga Tonga-Hunga Ha'apai (Jan 2022)",
+      "type": "Submarine volcano",
+      "lat_band": [
+        -35.0,
+        5.0
+      ],
+      "reference_baseline_window": "2016-07..2018-03 (21 pre-Ambae months)",
+      "reference_baseline_n_months": 21,
+      "reference_baseline_saod_mean": 0.00555,
+      "reference_baseline_saod_sd": 0.00046,
+      "peak_saod_month": "2022-02",
+      "peak_band_saod_532": 0.03031,
+      "peak_excess_saod_532": 0.02477,
+      "peak_ratio_vs_baseline": 5.46,
+      "peak_z_score": 54.1,
+      "peak_zonal_asr_532": 3.83,
+      "peak_zonal_asr_anom_532": 2.731,
+      "peak_zonal_anom_alt_km": 24.68,
+      "peak_zonal_anom_month": "2022-02",
+      "max_zonal_asr_z_score": 370.82,
+      "detection_height_5sig_0.10_km": 29.71,
+      "detection_height_5sig_0.10_month": "2022-01",
+      "detection_height_5sig_0.15_km": 29.35,
+      "detection_height_5sig_0.15_month": "2022-01",
+      "decay_fit_calendar_all_obs": {
+        "tau_months": 27.52,
+        "half_life_months": 19.07,
+        "half_life_95ci_months": [
+          7.49,
+          83.18
+        ],
+        "ci_bound_limited": true,
+        "r_squared": 0.0926,
+        "n_months_fitted": 16
+      },
+      "decay_fit_posthoc_dropout_screened": {
+        "tau_months": 14.37,
+        "half_life_months": 9.96,
+        "half_life_95ci_months": [
+          8.38,
+          12.49
+        ],
+        "ci_bound_limited": false,
+        "r_squared": 0.8999,
+        "n_months_fitted": 11
+      },
+      "end_month": "2023-06",
+      "end_month_calendar_months_post_peak": 16,
+      "end_month_saod_ratio_vs_baseline": 2.65,
+      "monthly_series": [
+        {
+          "ym": "2022-01",
+          "cal_months_post_peak": -1,
+          "saod": 0.01179
+        },
+        {
+          "ym": "2022-02",
+          "cal_months_post_peak": 0,
+          "saod": 0.03031
+        },
+        {
+          "ym": "2022-03",
+          "cal_months_post_peak": 1,
+          "saod": 0.02888
+        },
+        {
+          "ym": "2022-04",
+          "cal_months_post_peak": 2,
+          "saod": 0.01416
+        },
+        {
+          "ym": "2022-05",
+          "cal_months_post_peak": 3,
+          "saod": 0.00738
+        },
+        {
+          "ym": "2022-06",
+          "cal_months_post_peak": 4,
+          "saod": 0.01093
+        },
+        {
+          "ym": "2022-07",
+          "cal_months_post_peak": 5,
+          "saod": 0.01268
+        },
+        {
+          "ym": "2022-08",
+          "cal_months_post_peak": 6,
+          "saod": 0.01168
+        },
+        {
+          "ym": "2022-09",
+          "cal_months_post_peak": 7,
+          "saod": 0.01591
+        },
+        {
+          "ym": "2022-10",
+          "cal_months_post_peak": 8,
+          "saod": 0.0171
+        },
+        {
+          "ym": "2022-12",
+          "cal_months_post_peak": 10,
+          "saod": 0.01744
+        },
+        {
+          "ym": "2023-01",
+          "cal_months_post_peak": 11,
+          "saod": 0.01717
+        },
+        {
+          "ym": "2023-02",
+          "cal_months_post_peak": 12,
+          "saod": 0.0161
+        },
+        {
+          "ym": "2023-03",
+          "cal_months_post_peak": 13,
+          "saod": 0.01587
+        },
+        {
+          "ym": "2023-04",
+          "cal_months_post_peak": 14,
+          "saod": 0.01592
+        },
+        {
+          "ym": "2023-05",
+          "cal_months_post_peak": 15,
+          "saod": 0.01506
+        },
+        {
+          "ym": "2023-06",
+          "cal_months_post_peak": 16,
+          "saod": 0.01468
+        }
+      ]
+    },
+    {
+      "id": "aus_black_summer_2020",
+      "name": "Australian Black Summer pyroCb (Jan 2020)",
+      "type": "Wildfire pyroCb",
+      "lat_band": [
+        -65.0,
+        -20.0
+      ],
+      "reference_baseline_window": "2016-07..2018-03 (21 pre-Ambae months)",
+      "reference_baseline_n_months": 21,
+      "reference_baseline_saod_mean": 0.01077,
+      "reference_baseline_saod_sd": 0.00136,
+      "peak_saod_month": "2020-01",
+      "peak_band_saod_532": 0.02861,
+      "peak_excess_saod_532": 0.01784,
+      "peak_ratio_vs_baseline": 2.66,
+      "peak_z_score": 13.2,
+      "peak_zonal_asr_532": 1.343,
+      "peak_zonal_asr_anom_532": 0.266,
+      "peak_zonal_anom_alt_km": 16.41,
+      "peak_zonal_anom_month": "2020-01",
+      "max_zonal_asr_z_score": 24.43,
+      "detection_height_5sig_0.10_km": 20.37,
+      "detection_height_5sig_0.10_month": "2020-01",
+      "detection_height_5sig_0.15_km": 18.93,
+      "detection_height_5sig_0.15_month": "2020-02",
+      "decay_fit_calendar_all_obs": {
+        "tau_months": 6.14,
+        "half_life_months": 4.26,
+        "half_life_95ci_months": [
+          3.54,
+          4.96
+        ],
+        "ci_bound_limited": false,
+        "r_squared": 0.9344,
+        "n_months_fitted": 18
+      },
+      "decay_fit_posthoc_dropout_screened": null,
+      "end_month": "2021-06",
+      "end_month_calendar_months_post_peak": 17,
+      "end_month_saod_ratio_vs_baseline": 1.18,
+      "monthly_series": [
+        {
+          "ym": "2020-01",
+          "cal_months_post_peak": 0,
+          "saod": 0.02861
+        },
+        {
+          "ym": "2020-02",
+          "cal_months_post_peak": 1,
+          "saod": 0.02642
+        },
+        {
+          "ym": "2020-03",
+          "cal_months_post_peak": 2,
+          "saod": 0.02347
+        },
+        {
+          "ym": "2020-04",
+          "cal_months_post_peak": 3,
+          "saod": 0.02089
+        },
+        {
+          "ym": "2020-05",
+          "cal_months_post_peak": 4,
+          "saod": 0.02026
+        },
+        {
+          "ym": "2020-06",
+          "cal_months_post_peak": 5,
+          "saod": 0.01899
+        },
+        {
+          "ym": "2020-07",
+          "cal_months_post_peak": 6,
+          "saod": 0.01939
+        },
+        {
+          "ym": "2020-08",
+          "cal_months_post_peak": 7,
+          "saod": 0.01899
+        },
+        {
+          "ym": "2020-09",
+          "cal_months_post_peak": 8,
+          "saod": 0.01773
+        },
+        {
+          "ym": "2020-10",
+          "cal_months_post_peak": 9,
+          "saod": 0.01588
+        },
+        {
+          "ym": "2020-11",
+          "cal_months_post_peak": 10,
+          "saod": 0.01448
+        },
+        {
+          "ym": "2020-12",
+          "cal_months_post_peak": 11,
+          "saod": 0.0129
+        },
+        {
+          "ym": "2021-01",
+          "cal_months_post_peak": 12,
+          "saod": 0.01176
+        },
+        {
+          "ym": "2021-02",
+          "cal_months_post_peak": 13,
+          "saod": 0.01068
+        },
+        {
+          "ym": "2021-03",
+          "cal_months_post_peak": 14,
+          "saod": 0.01007
+        },
+        {
+          "ym": "2021-04",
+          "cal_months_post_peak": 15,
+          "saod": 0.01037
+        },
+        {
+          "ym": "2021-05",
+          "cal_months_post_peak": 16,
+          "saod": 0.01192
+        },
+        {
+          "ym": "2021-06",
+          "cal_months_post_peak": 17,
+          "saod": 0.0127
+        }
+      ]
+    },
+    {
+      "id": "raikoke_2019",
+      "name": "Raikoke eruption (Jun 2019)",
+      "type": "Volcano",
+      "lat_band": [
+        30.0,
+        70.0
+      ],
+      "reference_baseline_window": "2016-01..2017-07 & 2018-07..2019-05 (29 months)",
+      "reference_baseline_n_months": 29,
+      "reference_baseline_saod_mean": 0.01251,
+      "reference_baseline_saod_sd": 0.00158,
+      "peak_saod_month": "2019-09",
+      "peak_band_saod_532": 0.03547,
+      "peak_excess_saod_532": 0.02295,
+      "peak_ratio_vs_baseline": 2.83,
+      "peak_z_score": 14.5,
+      "peak_zonal_asr_532": 1.574,
+      "peak_zonal_asr_anom_532": 0.504,
+      "peak_zonal_anom_alt_km": 13.18,
+      "peak_zonal_anom_month": "2019-08",
+      "max_zonal_asr_z_score": 105.42,
+      "detection_height_5sig_0.10_km": 18.57,
+      "detection_height_5sig_0.10_month": "2019-09",
+      "detection_height_5sig_0.15_km": 17.49,
+      "detection_height_5sig_0.15_month": "2019-08",
+      "decay_fit_calendar_all_obs": {
+        "tau_months": 4.8,
+        "half_life_months": 3.33,
+        "half_life_95ci_months": [
+          2.71,
+          4.05
+        ],
+        "ci_bound_limited": false,
+        "r_squared": 0.9236,
+        "n_months_fitted": 16
+      },
+      "decay_fit_posthoc_dropout_screened": null,
+      "end_month": "2020-12",
+      "end_month_calendar_months_post_peak": 15,
+      "end_month_saod_ratio_vs_baseline": 1.27,
+      "monthly_series": [
+        {
+          "ym": "2019-06",
+          "cal_months_post_peak": -3,
+          "saod": 0.0124
+        },
+        {
+          "ym": "2019-07",
+          "cal_months_post_peak": -2,
+          "saod": 0.02219
+        },
+        {
+          "ym": "2019-08",
+          "cal_months_post_peak": -1,
+          "saod": 0.03503
+        },
+        {
+          "ym": "2019-09",
+          "cal_months_post_peak": 0,
+          "saod": 0.03547
+        },
+        {
+          "ym": "2019-10",
+          "cal_months_post_peak": 1,
+          "saod": 0.03148
+        },
+        {
+          "ym": "2019-11",
+          "cal_months_post_peak": 2,
+          "saod": 0.02772
+        },
+        {
+          "ym": "2019-12",
+          "cal_months_post_peak": 3,
+          "saod": 0.02508
+        },
+        {
+          "ym": "2020-01",
+          "cal_months_post_peak": 4,
+          "saod": 0.02238
+        },
+        {
+          "ym": "2020-02",
+          "cal_months_post_peak": 5,
+          "saod": 0.02133
+        },
+        {
+          "ym": "2020-03",
+          "cal_months_post_peak": 6,
+          "saod": 0.0218
+        },
+        {
+          "ym": "2020-04",
+          "cal_months_post_peak": 7,
+          "saod": 0.02027
+        },
+        {
+          "ym": "2020-05",
+          "cal_months_post_peak": 8,
+          "saod": 0.0168
+        },
+        {
+          "ym": "2020-06",
+          "cal_months_post_peak": 9,
+          "saod": 0.01299
+        },
+        {
+          "ym": "2020-07",
+          "cal_months_post_peak": 10,
+          "saod": 0.01148
+        },
+        {
+          "ym": "2020-08",
+          "cal_months_post_peak": 11,
+          "saod": 0.01208
+        },
+        {
+          "ym": "2020-09",
+          "cal_months_post_peak": 12,
+          "saod": 0.01417
+        },
+        {
+          "ym": "2020-10",
+          "cal_months_post_peak": 13,
+          "saod": 0.01439
+        },
+        {
+          "ym": "2020-11",
+          "cal_months_post_peak": 14,
+          "saod": 0.01631
+        },
+        {
+          "ym": "2020-12",
+          "cal_months_post_peak": 15,
+          "saod": 0.01589
+        }
+      ]
+    },
+    {
+      "id": "calbuco_2015",
+      "name": "Calbuco eruption (Apr 2015)",
+      "type": "Volcano",
+      "lat_band": [
+        -65.0,
+        -20.0
+      ],
+      "reference_baseline_window": "2016-07..2018-03 (21 pre-Ambae months)",
+      "reference_baseline_n_months": 21,
+      "reference_baseline_saod_mean": 0.01077,
+      "reference_baseline_saod_sd": 0.00136,
+      "peak_saod_month": "2015-09",
+      "peak_band_saod_532": 0.024,
+      "peak_excess_saod_532": 0.01323,
+      "peak_ratio_vs_baseline": 2.23,
+      "peak_z_score": 9.8,
+      "peak_zonal_asr_532": 1.285,
+      "peak_zonal_asr_anom_532": 0.206,
+      "peak_zonal_anom_alt_km": 16.77,
+      "peak_zonal_anom_month": "2015-07",
+      "max_zonal_asr_z_score": 19.26,
+      "detection_height_5sig_0.10_km": 19.29,
+      "detection_height_5sig_0.10_month": "2015-06",
+      "detection_height_5sig_0.15_km": 18.57,
+      "detection_height_5sig_0.15_month": "2015-06",
+      "decay_fit_calendar_all_obs": {
+        "tau_months": 4.14,
+        "half_life_months": 2.87,
+        "half_life_95ci_months": [
+          2.35,
+          3.44
+        ],
+        "ci_bound_limited": false,
+        "r_squared": 0.9558,
+        "n_months_fitted": 9
+      },
+      "decay_fit_posthoc_dropout_screened": null,
+      "end_month": "2016-06",
+      "end_month_calendar_months_post_peak": 9,
+      "end_month_saod_ratio_vs_baseline": 1.22,
+      "monthly_series": [
+        {
+          "ym": "2015-04",
+          "cal_months_post_peak": -5,
+          "saod": 0.01028
+        },
+        {
+          "ym": "2015-05",
+          "cal_months_post_peak": -4,
+          "saod": 0.01383
+        },
+        {
+          "ym": "2015-06",
+          "cal_months_post_peak": -3,
+          "saod": 0.01767
+        },
+        {
+          "ym": "2015-07",
+          "cal_months_post_peak": -2,
+          "saod": 0.02183
+        },
+        {
+          "ym": "2015-08",
+          "cal_months_post_peak": -1,
+          "saod": 0.02272
+        },
+        {
+          "ym": "2015-09",
+          "cal_months_post_peak": 0,
+          "saod": 0.024
+        },
+        {
+          "ym": "2015-10",
+          "cal_months_post_peak": 1,
+          "saod": 0.02255
+        },
+        {
+          "ym": "2015-11",
+          "cal_months_post_peak": 2,
+          "saod": 0.02074
+        },
+        {
+          "ym": "2015-12",
+          "cal_months_post_peak": 3,
+          "saod": 0.01829
+        },
+        {
+          "ym": "2016-01",
+          "cal_months_post_peak": 4,
+          "saod": 0.0166
+        },
+        {
+          "ym": "2016-03",
+          "cal_months_post_peak": 6,
+          "saod": 0.01259
+        },
+        {
+          "ym": "2016-04",
+          "cal_months_post_peak": 7,
+          "saod": 0.01224
+        },
+        {
+          "ym": "2016-05",
+          "cal_months_post_peak": 8,
+          "saod": 0.01246
+        },
+        {
+          "ym": "2016-06",
+          "cal_months_post_peak": 9,
+          "saod": 0.01311
+        }
+      ]
+    },
+    {
+      "id": "pnw_bc_pyrocb_2017",
+      "name": "Pacific NW / BC wildfire pyroCb (Aug 2017)",
+      "type": "Wildfire pyroCb",
+      "lat_band": [
+        30.0,
+        70.0
+      ],
+      "reference_baseline_window": "2016-01..2017-07 & 2018-07..2019-05 (29 months)",
+      "reference_baseline_n_months": 29,
+      "reference_baseline_saod_mean": 0.01251,
+      "reference_baseline_saod_sd": 0.00158,
+      "peak_saod_month": "2017-09",
+      "peak_band_saod_532": 0.01618,
+      "peak_excess_saod_532": 0.00367,
+      "peak_ratio_vs_baseline": 1.29,
+      "peak_z_score": 2.3,
+      "peak_zonal_asr_532": 1.143,
+      "peak_zonal_asr_anom_532": 0.072,
+      "peak_zonal_anom_alt_km": 12.46,
+      "peak_zonal_anom_month": "2017-08",
+      "max_zonal_asr_z_score": 13.43,
+      "detection_height_5sig_0.10_km": null,
+      "detection_height_5sig_0.10_month": null,
+      "detection_height_5sig_0.15_km": null,
+      "detection_height_5sig_0.15_month": null,
+      "decay_fit_calendar_all_obs": {
+        "tau_months": 6.59,
+        "half_life_months": 4.57,
+        "half_life_95ci_months": [
+          2.14,
+          15.98
+        ],
+        "ci_bound_limited": false,
+        "r_squared": 0.4955,
+        "n_months_fitted": 10
+      },
+      "decay_fit_posthoc_dropout_screened": null,
+      "end_month": "2018-06",
+      "end_month_calendar_months_post_peak": 9,
+      "end_month_saod_ratio_vs_baseline": 0.87,
+      "monthly_series": [
+        {
+          "ym": "2017-08",
+          "cal_months_post_peak": -1,
+          "saod": 0.01472
+        },
+        {
+          "ym": "2017-09",
+          "cal_months_post_peak": 0,
+          "saod": 0.01618
+        },
+        {
+          "ym": "2017-10",
+          "cal_months_post_peak": 1,
+          "saod": 0.01569
+        },
+        {
+          "ym": "2017-11",
+          "cal_months_post_peak": 2,
+          "saod": 0.01557
+        },
+        {
+          "ym": "2017-12",
+          "cal_months_post_peak": 3,
+          "saod": 0.0155
+        },
+        {
+          "ym": "2018-01",
+          "cal_months_post_peak": 4,
+          "saod": 0.01525
+        },
+        {
+          "ym": "2018-02",
+          "cal_months_post_peak": 5,
+          "saod": 0.01433
+        },
+        {
+          "ym": "2018-03",
+          "cal_months_post_peak": 6,
+          "saod": 0.01558
+        },
+        {
+          "ym": "2018-04",
+          "cal_months_post_peak": 7,
+          "saod": 0.01507
+        },
+        {
+          "ym": "2018-05",
+          "cal_months_post_peak": 8,
+          "saod": 0.01302
+        },
+        {
+          "ym": "2018-06",
+          "cal_months_post_peak": 9,
+          "saod": 0.01084
+        }
+      ]
+    }
+  ]
+}

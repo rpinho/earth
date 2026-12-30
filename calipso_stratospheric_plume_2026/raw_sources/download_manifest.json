@@ -1,0 +1,2073 @@
+{
+  "l3_collection": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00",
+  "l3_doi": "10.5067/CALIOP/CALIPSO/LID_L3_STRATOSPHERIC_APRO-STANDARD-V2-00",
+  "l3_requested": 100,
+  "l3_downloaded": 100,
+  "l3_failed": [],
+  "l2_collection": "CAL_LID_L2_05kmAPro-Standard-V5-00",
+  "l2_doi": "10.5067/CALIOP/CALIPSO/CAL_LID_L2_05kmAPro-Standard-V5-00",
+  "l2_window_counts": {
+    "control": 74,
+    "plume": 43,
+    "circumnav": 76
+  },
+  "l2_requested": 193,
+  "l2_downloaded": 193,
+  "l2_failed": [],
+  "elapsed_sec": 1.7,
+  "l3_files": [
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-01N.hdf",
+      "bytes": 3608300,
+      "sha256": "bcdbae3130a517e6604b30ae9108758bd4df8ef09caec2f3aa7633741604924f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-02N.hdf",
+      "bytes": 3860484,
+      "sha256": "18a07d4ab8fe46d99387ab1f284ffebfa852bfd887a04215f7c3cab8e36b702f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-03N.hdf",
+      "bytes": 3999347,
+      "sha256": "9b0de94bf7731a576ac943b64169aeefbeac8c8dc5c656b6b32c9edc1b7ef21f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-04N.hdf",
+      "bytes": 3752074,
+      "sha256": "936da1e8de195bf6326b563c5926afab2810b4a4790fb11323c1efda1f821ede",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-05N.hdf",
+      "bytes": 3502434,
+      "sha256": "1ec72ea4606b78711450de02f01f592e305e842ca64e523ea96290b65cdc0d26",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-06N.hdf",
+      "bytes": 3366795,
+      "sha256": "ebabce71499439f6f46f775dce48099f95981953b659f9196edc78d6218ba092",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-07N.hdf",
+      "bytes": 3471024,
+      "sha256": "3e407a154150285af9d52607d3fc7bb385af8f9bd68877e8cab029640a8524ca",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-08N.hdf",
+      "bytes": 3615044,
+      "sha256": "c558ff80a3ff66217230a1d2823bbf88a3eab413e75d335e1ca5ce8ecf795089",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-09N.hdf",
+      "bytes": 3880274,
+      "sha256": "bebc0002c60e4ac54c46cbdcc79d7e3c0aaca4c559fd93e38b4d2fcceca48e92",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-10N.hdf",
+      "bytes": 3939146,
+      "sha256": "3ec84518187be69df3fd7f3992b5fa4468e7180dba0f0473f3a3f3738d348f08",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-11N.hdf",
+      "bytes": 3639893,
+      "sha256": "5073e42739f3b1380a2628d2a49af76acbf9c98712c4358c749de840600a0d6a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-12N.hdf",
+      "bytes": 3500508,
+      "sha256": "06ef09fdc99cb15ad37aaeae35db6a94613f21dcc3157b2ac9421b0a3b06d4bf",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2015-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-01N.hdf",
+      "bytes": 3572056,
+      "sha256": "d8fef1cc4528ce064929160b0bc72aa1bd7e5ae0b0929a025111594ed84f849a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-03N.hdf",
+      "bytes": 3850316,
+      "sha256": "40bd196d2f81986276ee148f0c4aa399811ec13be30edf6a3b54adae1e0cf3d1",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-04N.hdf",
+      "bytes": 3738636,
+      "sha256": "9ca572983512fb5abda2adad8e0b2e8d224b0cb3210ec0491ff6d1bc2bfe2c4f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-05N.hdf",
+      "bytes": 3491546,
+      "sha256": "e10b8dd794a02b3014feb899428ae843c475c3a0cd2daadc1eeeedae62fac8dd",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-06N.hdf",
+      "bytes": 3360259,
+      "sha256": "fc95e5f56005629b00fb3102665bdda54692f11aafefab1c4be9303bd3d2fcb2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-07N.hdf",
+      "bytes": 3468760,
+      "sha256": "4878c4f66481beb0186e1dd07361c5613d83ded9d49a6d0312090d89f60919a3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-08N.hdf",
+      "bytes": 3605719,
+      "sha256": "9666bbc33c39a9feeba874acd8a5f9ad7d85b8ec7d4aa0d933fbe5ad6264d8c8",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-09N.hdf",
+      "bytes": 3870427,
+      "sha256": "26823e9254906a53468ae1053d4fab4b6e8bae982a076c783ebcabcf44009429",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-10N.hdf",
+      "bytes": 3942657,
+      "sha256": "51f5b4767abe580552e9ceaa28a01ef6d9ae2f91207847e1971f0b78d77277d6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-11N.hdf",
+      "bytes": 3615199,
+      "sha256": "ee6535517d87544e6044950f15b3f70d2b1b234e414bb8275e997760fdc839ca",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-12N.hdf",
+      "bytes": 3484069,
+      "sha256": "d15b24cb4336f34b5c7bdcdeeb5bc5c5e2c493af1842678811eba0edc81f3327",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2016-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-01N.hdf",
+      "bytes": 3619749,
+      "sha256": "1bffad57fef25f439fef4ece1aa8574abfbe86e6be0efc644465fd91b5fb83e2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-02N.hdf",
+      "bytes": 3855197,
+      "sha256": "9809cafb5c99350aa7486403ea81c5dd3af4b00b583a1b6c38a20314f26b028a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-03N.hdf",
+      "bytes": 3997570,
+      "sha256": "f47960e8eb21e2e8a482f54430d88c0a3ee4efce90042e7a8139b93f05c0c85f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-04N.hdf",
+      "bytes": 3748946,
+      "sha256": "a03132dd14a785190af90f35f2478fba9d48a0f79b063c525794330c3f1a72bf",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-05N.hdf",
+      "bytes": 3500940,
+      "sha256": "c65bb4c4bb4ec74fe9e444333669c044cdfa7417dfb98ec96e8073a839311cd7",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-06N.hdf",
+      "bytes": 3376720,
+      "sha256": "6f97b5fd8184c08d87245a942a9bd78122b00218e5e7af0505e5b66eebfc13a1",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-07N.hdf",
+      "bytes": 3346363,
+      "sha256": "ff8b3d9c8cd0e13915032931a43bb0138e98042367088e0108f3ddc8322c7c5b",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-08N.hdf",
+      "bytes": 3603432,
+      "sha256": "51e3f034a5fb26ed30902c6241c30ff7f77971675ac4eef62022fe572bd9cfc1",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-09N.hdf",
+      "bytes": 3869393,
+      "sha256": "f1d8b5a59e5779fa16a441dcab215dddb259f0c61950d941d5ccb82c53054ce6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-10N.hdf",
+      "bytes": 3952540,
+      "sha256": "6cbcbb6204ff2dd3eceb4703b7fd57d5d4914d767de6305404597cc95528cd66",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-11N.hdf",
+      "bytes": 3664450,
+      "sha256": "85b0961d3f358d93ba82c6845c4efa5bf2c5b17c65edf7d764c3c37e85e72b0a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-12N.hdf",
+      "bytes": 3498213,
+      "sha256": "16799ebf45fc958efa6e64529ce14fa01bdf43af6114cd50d4b9e474432a493c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2017-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-01N.hdf",
+      "bytes": 3627567,
+      "sha256": "af3ab0f23aa9d24067e24639ac85b0695d692e8960783aed0dd0d02ced377024",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-02N.hdf",
+      "bytes": 3862922,
+      "sha256": "43d1d969825dac36a3858c58143cf9ff1ff602447b931eb0d7ee348a007cd8b2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-03N.hdf",
+      "bytes": 4000172,
+      "sha256": "9c9441e9eba4cd50d79c1e43e7dae1aa2be3baa534838e7f4ecb68ad727d51f3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-04N.hdf",
+      "bytes": 3760390,
+      "sha256": "82f4fb56aa0e1429b0a7d284dda6feecfec9e3e635417fd0f825a4026db16dd9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-05N.hdf",
+      "bytes": 3508880,
+      "sha256": "986909a79bec98129d7388c1475849bacf3eee10b6f4439e579e61377ea49fab",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-06N.hdf",
+      "bytes": 3376460,
+      "sha256": "d14944ccdb1eb37d77fc946967e17b013edacde6e71e150b8c8cd41e23ad1da6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-07N.hdf",
+      "bytes": 3466999,
+      "sha256": "65b0b332f65e0ac6c93a152910f9694e851d4536f6ac547110057291669efc09",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-08N.hdf",
+      "bytes": 3613987,
+      "sha256": "aa37f07de5467f1de0d466f1f84afa527db9ddec6d188a968de40fac37b9b0aa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-09N.hdf",
+      "bytes": 3873677,
+      "sha256": "1afd256967ae23a67559eb4a4ecf99bc4fcd039e9f95162d7f00d8152be64e39",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-10N.hdf",
+      "bytes": 3967562,
+      "sha256": "bd8a52d6fab682d59e53ba45a02507dbdb214311e055aefaadf55ab055606360",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-11N.hdf",
+      "bytes": 3708611,
+      "sha256": "683d36aa5b2f01ed4c87d9e28bdd74b5e2722dad457df3212c976ec315ef4644",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-12N.hdf",
+      "bytes": 3504805,
+      "sha256": "198db00a03589ccffe869ca7177ca9c633b3bca3621cc1fd6145b895139a7a1f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2018-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-01N.hdf",
+      "bytes": 3610471,
+      "sha256": "6363a6631f64f80cb48422f5158b399982b12330d7b3b57de19586187a860e79",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-02N.hdf",
+      "bytes": 3861456,
+      "sha256": "16a1b28b4539a611db8bfdb18f2f9879d6f8a9c86e5c52afa125311d5b70333e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-03N.hdf",
+      "bytes": 4000549,
+      "sha256": "5f03436f0b17b9bbe433f6466eb455854dbb7444dc1b5b3285126b9350ad9c0d",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-04N.hdf",
+      "bytes": 3755471,
+      "sha256": "4e36a81ac9c62904dd33ea36e7f9c19b794410cdfd194dc43a20e75718586ba6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-05N.hdf",
+      "bytes": 3504694,
+      "sha256": "d8df306f221c7740dce3c665a3fabf31802b23af6ce21268a960eadd3623d035",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-06N.hdf",
+      "bytes": 3372990,
+      "sha256": "b7bc626c45884fbd655ccc0b0210a6ec49868bf183497ff08cf6d1db725242f1",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-07N.hdf",
+      "bytes": 3431383,
+      "sha256": "ba77b4c82e80dc6aaf435dab953876d91f8df97a11c24e8b27ff95ec33b871a2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-08N.hdf",
+      "bytes": 3614875,
+      "sha256": "f2656b6926e2557ceed2ab2eaddab2898327fcc804503edd63f81166ac04e96d",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-09N.hdf",
+      "bytes": 3883559,
+      "sha256": "084b704f4f06d48f035b8a90efbb1975daa29984aa129fbf85382b8455b34e53",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-10N.hdf",
+      "bytes": 3998566,
+      "sha256": "21546d27d8039baa160ae96e66e82001e89a18edb81530b179d9edd99d85f0f0",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-11N.hdf",
+      "bytes": 3680404,
+      "sha256": "4216c1a5ccc423bd9bbdbef33d2dc4e198cd480efadc8d03f0fc89a3ba5d4609",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-12N.hdf",
+      "bytes": 3510615,
+      "sha256": "09b1ddc8216ae2fe96891046a2e1c1a3eae3290a6438d23f9efe07e9ba80dce3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2019-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-01N.hdf",
+      "bytes": 3647006,
+      "sha256": "54e287363c94ac799db8b83b18d13ee99b9ff215e86035e3b50ca39f78141ee2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-02N.hdf",
+      "bytes": 3886266,
+      "sha256": "0fb04db7b0f54f91f6d3053e90dbdf748d72f14144376016008acf2247bfd53c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-03N.hdf",
+      "bytes": 4038651,
+      "sha256": "28dabaf0338d6453a6daadaedd58537e0f723a395badd3944a486e1f48ee9a25",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-04N.hdf",
+      "bytes": 3780672,
+      "sha256": "74179e5409547310d8cab80573d756150501706778e3d85afe668cf1311e3648",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-05N.hdf",
+      "bytes": 3509030,
+      "sha256": "bf15dbabf1ac2c6f31f7f06d60bbcf8634cb2ef75163051b47e36d357ec4f3d6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-06N.hdf",
+      "bytes": 3260784,
+      "sha256": "28939a2ab565ab924cfc57848c522a9bc832e12948e5052c35a87e03a4d54bb2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-07N.hdf",
+      "bytes": 3361414,
+      "sha256": "c7d67090b13a80c4eb5dc0b886c80cc43ef88aa91fda3e460df79a8c204d3bb7",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-08N.hdf",
+      "bytes": 3613412,
+      "sha256": "ec9c177a50742d4982ce5329ba13098f477213b4b44fe03b97fa99485fab6ae8",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-09N.hdf",
+      "bytes": 3875250,
+      "sha256": "436b7460cce3111b8a727e059f0ce5d447bd5bc534933472fd11b0553b30918f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-10N.hdf",
+      "bytes": 3968473,
+      "sha256": "97f29743d4ae5c4d9f24088b0cc84bef55bc9aa5c3dc1c4a534582bfdd710e1e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-11N.hdf",
+      "bytes": 3646192,
+      "sha256": "9937459cf5fce31183be241763beafdecc09f674f957c0331048026b9addb582",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-12N.hdf",
+      "bytes": 3522736,
+      "sha256": "97302797e19489c35b3f0b3849632dcb7d44e1bf35ad48a02b3b44dbfbaba886",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2020-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-01N.hdf",
+      "bytes": 3622521,
+      "sha256": "df77e9286495ebfb9a7fdc2006fac843d50210edf53733f2e1a2be80b8b2a14e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-02N.hdf",
+      "bytes": 3864980,
+      "sha256": "ebe7ffce58348343ba000940568c050c572e47de6a84ec7d2d4ada99ca7ea842",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-03N.hdf",
+      "bytes": 4016207,
+      "sha256": "d008355a45c8d36485fc6bd8e952a0104c72cad370665645c841861cae0e3eea",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-04N.hdf",
+      "bytes": 3753576,
+      "sha256": "67417018cb6ce5f59eabc5590ed3811e2addabad7c7cb646ccff3a5949714eef",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-05N.hdf",
+      "bytes": 3410934,
+      "sha256": "fba87e58679cacc67f9476da83297c2075f124bf8e986e8a80e1372b11571579",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-06N.hdf",
+      "bytes": 3262718,
+      "sha256": "b18f78358d3de80272f57306d1cb13891da61210af990b74d670b2720f12f159",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-07N.hdf",
+      "bytes": 3381637,
+      "sha256": "6c1996cce01d9f8cf42fed705dd948a01fa18f8c50d04fc9b97547d6a2790776",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-08N.hdf",
+      "bytes": 3611357,
+      "sha256": "8fb7b0062c3d9e1e11b0e47a967505bcf596224638a7cee7c93748753e0eeaa2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-09N.hdf",
+      "bytes": 3882328,
+      "sha256": "a0caf7759536f01c25665f649f8f78c01b86e7641f10fd7f2c77fea630198cfc",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-10N.hdf",
+      "bytes": 3994467,
+      "sha256": "cf760c3089974027c67ac81983f8f6993e782efc2550f642986c9ee05dee694f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-11N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-11N.hdf",
+      "bytes": 3656062,
+      "sha256": "b9342c577ff99aa52eb87de422ef6f0d9e61b58231df75c3ba3cf4049f634670",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-11N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-12N.hdf",
+      "bytes": 3471629,
+      "sha256": "583c3dd7f4964fc7304df0c05af119434a5ea606315f5dee824e7eab9458c356",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2021-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-01N.hdf",
+      "bytes": 3634396,
+      "sha256": "43db99eb64028ebf1297acdce22dd400d36285450ebdba090eb4e0ef18a0a81f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-02N.hdf",
+      "bytes": 3897157,
+      "sha256": "ab9a691b90b031ce394d983258d25a3e2bf5f3b23df6cf3acaa537cee50868d6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-03N.hdf",
+      "bytes": 3996858,
+      "sha256": "67da74699b9f07b931cf45cd3f70190e67cadbc50fb217d06dae3989f8878b02",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-04N.hdf",
+      "bytes": 3509959,
+      "sha256": "45d544f90cb3f94513151715202a3db0658b4f56959d84b0269226a1efae6f39",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-05N.hdf",
+      "bytes": 3245459,
+      "sha256": "9d8d2ef695559228444741b0bc0422bc0a8a5116fc25fce2c303c7e69d7f7eda",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-06N.hdf",
+      "bytes": 3087810,
+      "sha256": "c8f409a34d2a0a43e308752fda6637715e21a60df0e574c905923590246a22e9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-06N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-07N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-07N.hdf",
+      "bytes": 3218645,
+      "sha256": "3fb8f943439ad9823364fd8577fc4b729010ed70dda3a40467a428e56af4d4ec",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-07N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-08N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-08N.hdf",
+      "bytes": 3423542,
+      "sha256": "93289dc978ffed39c55ddd1127b5c815f647b77fe0d8ffa9891689011e6d49bf",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-08N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-09N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-09N.hdf",
+      "bytes": 3822129,
+      "sha256": "385aedbb5d34b41e4fcae9d9c4d700dbd3c7849593e35192cab67c3efc945f39",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-09N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-10N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-10N.hdf",
+      "bytes": 4006116,
+      "sha256": "ab2f3d8d60e5ba6c70d26617571de73de9eecef4aa1bb750f1b94a95f90a89cd",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-10N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-12N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-12N.hdf",
+      "bytes": 3397102,
+      "sha256": "c1d8c60f7eaa63cbbe3f508a90ae5ebbab06587716033600ff67b9d1517bb107",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2022-12N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-01N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-01N.hdf",
+      "bytes": 3519555,
+      "sha256": "fb45b8661f3463b67f463662efc578323aa58a2819d02e93849a92f442827178",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-01N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-02N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-02N.hdf",
+      "bytes": 3854671,
+      "sha256": "fa8ae5567bf04cef37a3c18e8aac5f1774aa146555cebf274160cfdfb106f6b3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-02N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-03N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-03N.hdf",
+      "bytes": 3947077,
+      "sha256": "a058b05c5a0121f00849dd1251ddf21de67115b964ecc608ec62d65451219342",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-03N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-04N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-04N.hdf",
+      "bytes": 3567311,
+      "sha256": "e97a67e94c8ac1b813f8d2beb83c47108378a8549103d337c08fcbf472e041c2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-04N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-05N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-05N.hdf",
+      "bytes": 3237920,
+      "sha256": "ce19f079acb07d38affd2197db2b8644cca1b54f5ca5cac027debb91185d68bb",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-05N.hdf.dap.nc4"
+    },
+    {
+      "file": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-06N.hdf.nc4",
+      "granule": "CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-06N.hdf",
+      "bytes": 3011054,
+      "sha256": "c8bf85b44d16cb2288f0af3a846d7999ce9d6bbb6bec5588c8040fb3e5c4551f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3964849308-LARC_CLOUD/granules/CAL_LID_L3_Stratospheric_APro-Standard-V2-00.2023-06N.hdf.dap.nc4"
+    }
+  ],
+  "l2_files": [
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-09T23-52-34ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-09T23-52-34ZN.hdf",
+      "bytes": 695673,
+      "sha256": "e50bb64fcd474b41803d9d0d043ea719d2b0f0371843ce0cfda72225530527fa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-09T23-52-34ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T01-31-04ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T01-31-04ZN.hdf",
+      "bytes": 653742,
+      "sha256": "64d7a8806c885c675e38dc39be1e1e45300221f99dbd827ed6b82cf74eead09e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T01-31-04ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T03-09-34ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T03-09-34ZN.hdf",
+      "bytes": 603872,
+      "sha256": "168d30a1891e2bb3a01929061e2371066154995b0651fa2c346901baf00e29ea",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T03-09-34ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T04-48-04ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T04-48-04ZN.hdf",
+      "bytes": 620175,
+      "sha256": "9b612c5d684ee43ef17cd3de8b9eef70ec4e4ca68811684599fb000fff7addc4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T04-48-04ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T06-26-34ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T06-26-34ZN.hdf",
+      "bytes": 627439,
+      "sha256": "d8094c96aaa7edea17f6b6da66ca25ac82045d8d5863960aa8d8e66974993d47",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T06-26-34ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T08-05-05ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T08-05-05ZN.hdf",
+      "bytes": 644208,
+      "sha256": "a02b413ab93edc2711dee44bb342c67bd423ceab5d5b2c9a4349d60ebbd3cdbf",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T08-05-05ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T09-43-35ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T09-43-35ZN.hdf",
+      "bytes": 718167,
+      "sha256": "6a9a50bc2e2da9a5a0c532e59128b6fd840782a11c3885237338feb50c9d648d",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T09-43-35ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T11-22-05ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T11-22-05ZN.hdf",
+      "bytes": 694494,
+      "sha256": "7feb240ddecab56da55d63b310bb49eb1687bece05342727263a10410a7080af",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T11-22-05ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T13-00-35ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T13-00-35ZN.hdf",
+      "bytes": 647492,
+      "sha256": "2a927c958b8e2ed3d8cd7f6f88b747bea35168b53c2d676d59b5aa80c31ea322",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T13-00-35ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T14-39-05ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T14-39-05ZN.hdf",
+      "bytes": 828573,
+      "sha256": "efe04041da8c35f67b4f365c43aa913f88c6bab0881674e10c6abcf7b8338daa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T14-39-05ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T16-17-36ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T16-17-36ZN.hdf",
+      "bytes": 619822,
+      "sha256": "c6a428ba652900dcfc2b5b21d06e3a0ac17ab366a4c3a5d2b474cf122560a65d",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T16-17-36ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T17-56-11ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T17-56-11ZN.hdf",
+      "bytes": 646695,
+      "sha256": "177102f21662ec613ca0a0fe28032afc5ebe720bbd265ad72b0d843515c5eaa6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T17-56-11ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T19-34-41ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T19-34-41ZN.hdf",
+      "bytes": 837990,
+      "sha256": "321504d2ac8e876576d100ab44f5af7c139515837d52745f8abce830e83ba95d",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T19-34-41ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T21-13-11ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T21-13-11ZN.hdf",
+      "bytes": 793475,
+      "sha256": "62e0e956b498362004f1468cb731922427449fd73d0485e966725143a301578c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T21-13-11ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T22-51-41ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T22-51-41ZN.hdf",
+      "bytes": 811100,
+      "sha256": "30067bb55a7b871be97c36d8ace41be0a395b663a884884881637925561e1ab3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-10T22-51-41ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T00-30-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T00-30-12ZN.hdf",
+      "bytes": 723342,
+      "sha256": "47f36eee48539dd891ce82cb6c1033af18efd5e693de6ab2b35e96833f747dcd",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T00-30-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T02-08-42ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T02-08-42ZN.hdf",
+      "bytes": 750414,
+      "sha256": "62d1df0d945281c4e7644305645c38fe024bdcfdcc76ed71ea8a66a2e1332ca2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T02-08-42ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T03-47-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T03-47-12ZN.hdf",
+      "bytes": 723480,
+      "sha256": "e4b9a57c8cfef9e271bef58ef5124ee35bd889014a57a51ee58d2c586f2824da",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T03-47-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T05-25-42ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T05-25-42ZN.hdf",
+      "bytes": 624435,
+      "sha256": "d4ceb310d4fbdc92bc8ac5f26c9c9eb543a092ba6f268ded79787ad6d9c57228",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T05-25-42ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T07-04-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T07-04-12ZN.hdf",
+      "bytes": 632581,
+      "sha256": "5f208e3fdac600699f3bae2faf697318f12da99e7725b0f5db477ebc8e2e682e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T07-04-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T08-42-43ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T08-42-43ZN.hdf",
+      "bytes": 677598,
+      "sha256": "4321f036f4a694142596037fe184c8874c0b3649f8c4d8f15f03f0d9cbbbea97",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T08-42-43ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T10-21-13ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T10-21-13ZN.hdf",
+      "bytes": 651026,
+      "sha256": "f7aecbe9b8c648d5dacb76617bacc002c4b9fa3d717cc571c2baf695987253d6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T10-21-13ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T11-59-48ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T11-59-48ZN.hdf",
+      "bytes": 708013,
+      "sha256": "b96536062e5441bc9a3594f4396376b0eaa95326aaf90f14f14f2fc2be426609",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T11-59-48ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T13-38-18ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T13-38-18ZN.hdf",
+      "bytes": 747144,
+      "sha256": "cf043ef44e010ff2883c258935e52f0687df45b8b365d3558d1e88f0013780f5",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T13-38-18ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T15-16-49ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T15-16-49ZN.hdf",
+      "bytes": 783157,
+      "sha256": "efa5909283d5f6c1ed2e3a79a695918ef820bd3edb6ee1b2fb51e76988096c4c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T15-16-49ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T16-55-19ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T16-55-19ZN.hdf",
+      "bytes": 472021,
+      "sha256": "570760559516fe29f8093a86e693638002edcc28903a0648939248ff46c4542b",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T16-55-19ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T18-33-49ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T18-33-49ZN.hdf",
+      "bytes": 772603,
+      "sha256": "bb2816e6229815e3a2f8fd7e01ac0e8cd22ff12115a46607874768f9c992e89c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T18-33-49ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T20-12-19ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T20-12-19ZN.hdf",
+      "bytes": 678877,
+      "sha256": "b7c0c2e77947ef3ee121e505236d1dbb18783e12b2c4587b98dd5c5031240737",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T20-12-19ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T21-50-49ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T21-50-49ZN.hdf",
+      "bytes": 684243,
+      "sha256": "bbe8bc82dc923e3538eba0e6be7e49f1628a03d1fda507248a6142a07f8e65c4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T21-50-49ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T23-29-20ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T23-29-20ZN.hdf",
+      "bytes": 751673,
+      "sha256": "9c229b24cbcfa7d5a0560f481cc917f024cf5fd35a9649fe1a6ac309b6883695",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-11T23-29-20ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T01-07-55ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T01-07-55ZN.hdf",
+      "bytes": 674841,
+      "sha256": "fd05b30e1339a4ff92e55dc53de6efe5e9d3e4651ddc0b0d6dd8a22471ea420e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T01-07-55ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T02-46-25ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T02-46-25ZN.hdf",
+      "bytes": 561756,
+      "sha256": "f58d3c9d42797703e638e3ea9e7919732f39b070ded279462e0e683789e58397",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T02-46-25ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T04-24-55ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T04-24-55ZN.hdf",
+      "bytes": 681392,
+      "sha256": "6f666fd28dc0e38aa1ffd2862f8e8ff1f5aac43c81fe423792502da0deccb1c6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T04-24-55ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T06-03-25ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T06-03-25ZN.hdf",
+      "bytes": 603556,
+      "sha256": "bc73276149e139ee9e04c3e806d667c66920fcb7666c9b0970fa81fd84eadc6b",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T06-03-25ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T07-41-56ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T07-41-56ZN.hdf",
+      "bytes": 696808,
+      "sha256": "cc52298b3d4a5e01db7050006aaec469b7eb309cc162239083a8162b876d69ff",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T07-41-56ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T09-20-26ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T09-20-26ZN.hdf",
+      "bytes": 707180,
+      "sha256": "60feac50a36604ada0155da3c126704739a1c656dc2a0324a949999b8c69a598",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T09-20-26ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T10-58-56ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T10-58-56ZN.hdf",
+      "bytes": 680005,
+      "sha256": "cc4174c596e7a907a153ac07cff17dafd50279d4c5506f8f3fe07fa6058d1f13",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T10-58-56ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T12-37-26ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T12-37-26ZN.hdf",
+      "bytes": 765978,
+      "sha256": "4825e40584199d2e979d90000b79fca9dfad29ecea1bbdfcf5f46a22e6159b23",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T12-37-26ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T14-15-56ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T14-15-56ZN.hdf",
+      "bytes": 739929,
+      "sha256": "7fcf4dd216610b0c3f8c0e5bd9dd5859e37e2e0c0f3aa8c08bef1ebd34c3f766",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T14-15-56ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T15-54-27ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T15-54-27ZN.hdf",
+      "bytes": 608158,
+      "sha256": "46a65ae229062cc911c0a01ecf524419e53d8b94f2bb942ecfee7e2a1aac1d9e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T15-54-27ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T17-33-02ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T17-33-02ZN.hdf",
+      "bytes": 627981,
+      "sha256": "f8b3f2d3e11d194b02902b57071d51142424dee3f5037a11f3bc25277d952318",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T17-33-02ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T19-11-32ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T19-11-32ZN.hdf",
+      "bytes": 603012,
+      "sha256": "48084031edb720710069ade2f27c9d3fd585a8426e2aafb66320785bf7e0efb9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T19-11-32ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T20-50-02ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T20-50-02ZN.hdf",
+      "bytes": 716460,
+      "sha256": "caac314083ef09a19e73258116e87657314ac5d7273752a14997d75086fe3c00",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T20-50-02ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T22-28-32ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T22-28-32ZN.hdf",
+      "bytes": 613755,
+      "sha256": "856ee6d54a9bf0b4814a1e0d48196c0dcb733c7b57aa0c3dbb0b6dd069a1fb4c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-12T22-28-32ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T00-07-03ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T00-07-03ZN.hdf",
+      "bytes": 756025,
+      "sha256": "1a8c8082eb6754b145924a9b40c809eec81dab4b02149f5feccf623152120cc9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T00-07-03ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T01-45-33ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T01-45-33ZN.hdf",
+      "bytes": 722493,
+      "sha256": "e893130e464f835f7220a16810e9b5da2a83ed364b5ec7ed22a4d735ee251cac",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T01-45-33ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T03-24-03ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T03-24-03ZN.hdf",
+      "bytes": 783996,
+      "sha256": "33fa2bd8650ff3a51b454925d3e39c42cd6ec2345de0efcaf9b916bd74061f63",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T03-24-03ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T05-02-33ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T05-02-33ZN.hdf",
+      "bytes": 698167,
+      "sha256": "ae504064427e5df946e0c2e00b1503728dd4ecaedbe69529296b92be4dc996aa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T05-02-33ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T06-41-03ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T06-41-03ZN.hdf",
+      "bytes": 573785,
+      "sha256": "c57067f9b390a77b984a1ef0074c2a40e15771b4f20e9aff9a242fa681adcc54",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T06-41-03ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T08-19-34ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T08-19-34ZN.hdf",
+      "bytes": 643664,
+      "sha256": "4fdd846678ca9e057f3da6392827e3662c90ed0fabc290b54349831df85a9ba4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T08-19-34ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T09-58-04ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T09-58-04ZN.hdf",
+      "bytes": 718668,
+      "sha256": "fcd9779bb23743cb283a0d1c16fd422ea67894b9af545add5df93bae77384083",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T09-58-04ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T11-36-39ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T11-36-39ZN.hdf",
+      "bytes": 614620,
+      "sha256": "d1b782ac407a2a34e21bf4085c7daccca10efa0574c973522086dfef32983dea",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T11-36-39ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T13-15-09ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T13-15-09ZN.hdf",
+      "bytes": 723986,
+      "sha256": "49e641c2459eb637b28306fb61cef56f2cdc8e39449c03fa5a917351f657fe48",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T13-15-09ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T14-53-40ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T14-53-40ZN.hdf",
+      "bytes": 697347,
+      "sha256": "f5de9bd7789a4b01cad859dedca0f45114c451c359af343a4a53f679193b0bb8",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T14-53-40ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T16-32-10ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T16-32-10ZN.hdf",
+      "bytes": 602806,
+      "sha256": "2faf7c44f3dc2d87e6c5ca1254cd09d3034f827ff1b4780912aec356b9014e8f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T16-32-10ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T18-10-40ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T18-10-40ZN.hdf",
+      "bytes": 628079,
+      "sha256": "6d0e5942be7327d29287eec9a637bdcc8c04869794faae69708b9754f6d2edf3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T18-10-40ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T19-49-10ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T19-49-10ZN.hdf",
+      "bytes": 759016,
+      "sha256": "fca2a50afe100fe308fb435002ca0e1433e7e4ed1de3acb5a681c26fe2cb3241",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T19-49-10ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T21-27-40ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T21-27-40ZN.hdf",
+      "bytes": 760423,
+      "sha256": "70297569aa980a7f4d1904980368ae29f6035e27440ea7e9bf7835adbd4eed68",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T21-27-40ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T23-06-11ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T23-06-11ZN.hdf",
+      "bytes": 706680,
+      "sha256": "de9a814a35fcfed43ae500378c63f40aa0945e73d1d34e7794e99cdb5fc0dce2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-13T23-06-11ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T00-44-46ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T00-44-46ZN.hdf",
+      "bytes": 726559,
+      "sha256": "b68940eea408e0307195ab235dde75d084f9621d08157a3e599a848f2dc11c37",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T00-44-46ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T02-23-11ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T02-23-11ZN.hdf",
+      "bytes": 740287,
+      "sha256": "0bf999dd91eb8b0298d85be074aa0c884272efd3639645657607700f7b139df5",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T02-23-11ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T04-01-46ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T04-01-46ZN.hdf",
+      "bytes": 727419,
+      "sha256": "e488eff71ca2f5595e7d669814f0265dd17fd552c9f851683bab79d3d7b71044",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T04-01-46ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T05-40-16ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T05-40-16ZN.hdf",
+      "bytes": 506022,
+      "sha256": "7910f4171e9717b49f676e5cef1ac9ceae640c4a62f21037f756b1af937cfc10",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T05-40-16ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T07-18-47ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T07-18-47ZN.hdf",
+      "bytes": 594944,
+      "sha256": "b3975ad6b333b52c7231ee52c99768dfb698821b5d886599d4af03abbf2d80e0",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T07-18-47ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T08-57-17ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T08-57-17ZN.hdf",
+      "bytes": 569424,
+      "sha256": "d5f9a75856282819dc51c6d3f4cbe22918e3bbd7d053eb124e1f4567cffbdc88",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T08-57-17ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T10-35-47ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T10-35-47ZN.hdf",
+      "bytes": 681285,
+      "sha256": "f6debf98ab838372c909fd4f1def7860690e0f24cdb4bfa79d380292c5dc8c42",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T10-35-47ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T12-14-17ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T12-14-17ZN.hdf",
+      "bytes": 809957,
+      "sha256": "92c2765065f456d2dbd59db6d34d38f3a5343f788709e853212e17f93ee5aeaa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T12-14-17ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T13-52-47ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T13-52-47ZN.hdf",
+      "bytes": 647312,
+      "sha256": "f33df1d5b1ca517186af5edfbf43eb57795b9a23d69b9486dffaeb5beabb357b",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T13-52-47ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T15-31-18ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T15-31-18ZN.hdf",
+      "bytes": 631089,
+      "sha256": "1e27aa05d954f56a7265a5df8451480d1aea912ed57dfa654960d3bb01ba35c6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T15-31-18ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T17-09-53ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T17-09-53ZN.hdf",
+      "bytes": 642326,
+      "sha256": "fce8c9176a02723f5ebfb56e6861c65e6e90c5840565b25daeafd2dc571e6f75",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T17-09-53ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T18-48-23ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T18-48-23ZN.hdf",
+      "bytes": 754652,
+      "sha256": "2c10f6d20038ada0a7ecf325ae7f727370e7f8e66d91ab45fad66db7193868d4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T18-48-23ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T20-26-53ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T20-26-53ZN.hdf",
+      "bytes": 593130,
+      "sha256": "4422b51c7be3e0e8d1c005e61df7548d28a9ac6e1318d89ce5bdb0bbf51f658e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T20-26-53ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T22-05-23ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T22-05-23ZN.hdf",
+      "bytes": 642354,
+      "sha256": "d5af6108981365685e6bdfa2ba432ffd4c1d7dccf2986ce87dec76abdb09b4c7",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T22-05-23ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "control__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T23-43-54ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T23-43-54ZN.hdf",
+      "bytes": 625558,
+      "sha256": "872d772a011843c828b6124c95c07b0d0eb9895b9dccf54bbb25ee6ca3e0d2ba",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-14T23-43-54ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T00-21-37ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T00-21-37ZN.hdf",
+      "bytes": 619614,
+      "sha256": "b3882132408644679390d7a47183b8133970a4536eb27b62e6711ed98a9ce522",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T00-21-37ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T02-00-02ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T02-00-02ZN.hdf",
+      "bytes": 697576,
+      "sha256": "26a9576f8dbe40b57274701f52610a5ea54f07d983ab65ae954811f83b035358",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T02-00-02ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T03-38-37ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T03-38-37ZN.hdf",
+      "bytes": 868677,
+      "sha256": "f0b49059d474c364e818b44addc4dac5a83986c1a01ce5efde0ede6ef6a830c9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T03-38-37ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T05-17-07ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T05-17-07ZN.hdf",
+      "bytes": 568655,
+      "sha256": "08066175f2f704e71903bd5a5217a78eaa721efa16ba060221b0d1397f5a436c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T05-17-07ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T06-55-38ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T06-55-38ZN.hdf",
+      "bytes": 591010,
+      "sha256": "c4aebfa290fdbca71715107167d8fc1ca033d3bd39cfd63ae1dd188a364e6c91",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T06-55-38ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T08-34-08ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T08-34-08ZN.hdf",
+      "bytes": 588540,
+      "sha256": "cf8c5ec2ae5de46f94bd23e30bcc81d486e2d0bddba8320f82cee0fa5a613293",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T08-34-08ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T10-12-38ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T10-12-38ZN.hdf",
+      "bytes": 755096,
+      "sha256": "0ba6883590de53ef2eae8f38b74622a0b4157b2d58bc4c92bfd59127dcde9730",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T10-12-38ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T11-51-08ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T11-51-08ZN.hdf",
+      "bytes": 642587,
+      "sha256": "d157a7b384f7881d2f8b491c29c50c54af7783a5161f4f40c80247ffb4b9031c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T11-51-08ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T13-29-38ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T13-29-38ZN.hdf",
+      "bytes": 654782,
+      "sha256": "fc9bf72aea98997286c8417fa170fab29feae879de480883c1ec69e84f9aa303",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T13-29-38ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T15-08-09ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T15-08-09ZN.hdf",
+      "bytes": 739813,
+      "sha256": "ad5782578b69e61a1c10d23d8df1ae194b9e76dd0492610838bfaf67a9bd9b09",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T15-08-09ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T16-46-44ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T16-46-44ZN.hdf",
+      "bytes": 554931,
+      "sha256": "93414c412c2659c45130e11e59d966cbdb2d2ae3d5ff032183e0fdba3f06b867",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T16-46-44ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T18-25-14ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T18-25-14ZN.hdf",
+      "bytes": 682219,
+      "sha256": "6fed3dc7070e7ae373fc177f5ef76f995ad5d73dbe033c2fa69f1434666b681e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T18-25-14ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T20-03-44ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T20-03-44ZN.hdf",
+      "bytes": 730889,
+      "sha256": "61edbbe8b4f04591154e97b06cf37d6e830b25b3229f68dec423383feac4aef9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T20-03-44ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T21-42-14ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T21-42-14ZN.hdf",
+      "bytes": 709371,
+      "sha256": "fb7cf4671135283297ceeb826e9b6b16f99af54cc82581441ee5debeac5bd4d4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T21-42-14ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T23-20-45ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T23-20-45ZN.hdf",
+      "bytes": 818389,
+      "sha256": "6947d8bc7426b501215097b3b3914a36994bce626a068a68ea4cb78b183781a7",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-16T23-20-45ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T00-59-15ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T00-59-15ZN.hdf",
+      "bytes": 615797,
+      "sha256": "3f3772c7922cedc6dcd7903a5e53568e5b01b87ea5abc894fddcc657ee233ca4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T00-59-15ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T02-37-45ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T02-37-45ZN.hdf",
+      "bytes": 714086,
+      "sha256": "f755654c61b0ada65e07f461f8a090d0bef12329c200717283a253414a949d3a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T02-37-45ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T04-16-15ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T04-16-15ZN.hdf",
+      "bytes": 493148,
+      "sha256": "bc50fc9e925689dfe6cc4e9cacf595c246adb86836231923792c3931d80dacfa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T04-16-15ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T05-54-46ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T05-54-46ZN.hdf",
+      "bytes": 557415,
+      "sha256": "a8ee9a628548cab084514d6d551f9ac2ae3ebef6abd61a0d45bfa2be21802107",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T05-54-46ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T07-33-16ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T07-33-16ZN.hdf",
+      "bytes": 648540,
+      "sha256": "c0712e87703938d47326a2b17ae1cef443d316f2e17fa673bd2cc64b4cf191e5",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T07-33-16ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T09-11-46ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T09-11-46ZN.hdf",
+      "bytes": 671400,
+      "sha256": "e34661490af421e716164874537271b805156ddcd1094e37bafd78dfb2dbcddb",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T09-11-46ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T10-50-21ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T10-50-21ZN.hdf",
+      "bytes": 642080,
+      "sha256": "13f801bc0c50385684cb350eb62181d3796ec86abccb06b08ef6e42cccbf3157",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T10-50-21ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T12-28-51ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T12-28-51ZN.hdf",
+      "bytes": 640917,
+      "sha256": "2bd7514abd242842303019f9e56610e05ca25f884789ef45f7605a45a72bc731",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T12-28-51ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T14-07-22ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T14-07-22ZN.hdf",
+      "bytes": 725993,
+      "sha256": "b0c3c406d207cd19bdb23bcd76fbdddd0ce59c8184887f3cba5154244b0c0475",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T14-07-22ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T15-45-52ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T15-45-52ZN.hdf",
+      "bytes": 643804,
+      "sha256": "26e839716f22d3c7ec8392f31c375ff3bb55d3f21c440dd815ca28df7379a95c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T15-45-52ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T17-24-22ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T17-24-22ZN.hdf",
+      "bytes": 588428,
+      "sha256": "d54a207aa449d45c73d53d8b436830e4ce5bdff21a46c78170c890cd6ab7a6d9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T17-24-22ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T19-02-52ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T19-02-52ZN.hdf",
+      "bytes": 747474,
+      "sha256": "fbca1042d366fe696324f1f28ae9c001c35fcfb4ec54ec17ee4c56d4e697a9e4",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T19-02-52ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T20-41-22ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T20-41-22ZN.hdf",
+      "bytes": 663864,
+      "sha256": "c078deedfe8e9ded063984d32965f6cff72a1d821a365b5a9bf26f96b2117891",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T20-41-22ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T22-19-53ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T22-19-53ZN.hdf",
+      "bytes": 737249,
+      "sha256": "213bb0be5b3ef98503445067e090437a83d5e34b6b29e293025f9e5f1924c5c1",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-17T22-19-53ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-18T22-57-36ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-18T22-57-36ZN.hdf",
+      "bytes": 267469,
+      "sha256": "f5485336cb468c02186147a26d40db0cc9bb22ee425354cb610687811101d49b",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-18T22-57-36ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T00-36-06ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T00-36-06ZN.hdf",
+      "bytes": 689489,
+      "sha256": "72b5add6d20108461f9b744b4bbb496a1d32cca8a21d61b9602b8fe1aadfc022",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T00-36-06ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T02-14-36ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T02-14-36ZN.hdf",
+      "bytes": 807384,
+      "sha256": "113bc408155cfb035ccf56a948b1433a1ec1b3ec0db6fbc6894067eb8c80b359",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T02-14-36ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T03-53-06ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T03-53-06ZN.hdf",
+      "bytes": 757938,
+      "sha256": "aab2a462d59a36eed91b69835112ddae8c68833646252a63e55c34a4686aa276",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T03-53-06ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T05-31-37ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T05-31-37ZN.hdf",
+      "bytes": 559848,
+      "sha256": "cf679bfe71e71a2e852e406c6dbb48af177348fee3affb26564fd8ebef21f552",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T05-31-37ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T07-10-07ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T07-10-07ZN.hdf",
+      "bytes": 572884,
+      "sha256": "51e32f5cd3c4b0b8359c6b5cea9d653301be581c098ea4cc760bf5b8d1595ad8",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T07-10-07ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T08-48-42ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T08-48-42ZN.hdf",
+      "bytes": 800761,
+      "sha256": "4b1932e6c0a8cc1ed0e4ba4b6db894e96dcab0f84f6e580ba50ae09cb8fbb13c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T08-48-42ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T10-27-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T10-27-12ZN.hdf",
+      "bytes": 623828,
+      "sha256": "158f75fb276b14aaa3279ff8f3404e8ea5f37c298ef00a0f755971728bbfc499",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T10-27-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T12-05-42ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T12-05-42ZN.hdf",
+      "bytes": 674384,
+      "sha256": "c3eb32fa51970d5a205354f09ef4cda1a3403d97ea78f1d03454603d7db6d41b",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T12-05-42ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T13-44-13ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T13-44-13ZN.hdf",
+      "bytes": 681820,
+      "sha256": "4ba0832a4fed08c87e7d080c380796a8bef4b8558247b833ec3d15631ff240be",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T13-44-13ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T15-22-43ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T15-22-43ZN.hdf",
+      "bytes": 801837,
+      "sha256": "9f2f08f48af97b9ec3131550955b02f9c0568c4a0b879a680a8b07ad69029703",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T15-22-43ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T17-01-13ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T17-01-13ZN.hdf",
+      "bytes": 617842,
+      "sha256": "740e3bbc98b0eaf951393aee8fe772507a3ae534df27a75fa5b4ad9fe4e078b6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T17-01-13ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T18-39-43ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T18-39-43ZN.hdf",
+      "bytes": 754995,
+      "sha256": "8901317dc7406909ac85905134a966564a6e5ffd350a2ec1f729ed2ad51c1fb0",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T18-39-43ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "plume__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T20-18-13ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T20-18-13ZN.hdf",
+      "bytes": 732720,
+      "sha256": "e965a2034420742727f7957b8140392410311fc1196662088482ec2a07803897",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-19T20-18-13ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T19-46-32ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T19-46-32ZN.hdf",
+      "bytes": 744897,
+      "sha256": "30ef69d7b6df929a4751d78579e7a0b87062a34ecda923dfd3c2c9560a57da42",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T19-46-32ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T21-25-02ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T21-25-02ZN.hdf",
+      "bytes": 978620,
+      "sha256": "855830e90c4acfe3cac77ed90d39edd3d1a2b892bee4b9a6b99fd3a0970ac545",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T21-25-02ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T23-03-33ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T23-03-33ZN.hdf",
+      "bytes": 992950,
+      "sha256": "67ce9138bff14e38edbd04dc96e896c28812d8aa6cb2dad66376ade69040b0d8",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-26T23-03-33ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T00-42-03ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T00-42-03ZN.hdf",
+      "bytes": 635195,
+      "sha256": "de5a0a654d45e5bdca1e1aba9aabebc08e0aaa71810fdbd5955313e9a8d249ed",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T00-42-03ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T02-20-38ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T02-20-38ZN.hdf",
+      "bytes": 875965,
+      "sha256": "099dd848f1948d63070b7258432d615d6c8872e158ac5ddd3f0726d2b796c18c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T02-20-38ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T03-59-08ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T03-59-08ZN.hdf",
+      "bytes": 721980,
+      "sha256": "6a51f5ab564eb1eca0b67100057adab8212dfedd627bd1e45243c8a77844ed74",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T03-59-08ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T05-37-38ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T05-37-38ZN.hdf",
+      "bytes": 641619,
+      "sha256": "e18b0743f834409941a4a0f4cae9674494eae8d16be24711b607edb76f419f03",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T05-37-38ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T07-16-09ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T07-16-09ZN.hdf",
+      "bytes": 603141,
+      "sha256": "00e48a20806f09027c73f4f7b7b61c7cb9323119d872794443383fe98a81d0fa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T07-16-09ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T08-54-39ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T08-54-39ZN.hdf",
+      "bytes": 744013,
+      "sha256": "bbd31f6280d0b52c1fd693c598662c7bf457f3d04373b5101ff0c81ec338842f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T08-54-39ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T10-33-09ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T10-33-09ZN.hdf",
+      "bytes": 687341,
+      "sha256": "5cb875bbb09641b6f434e00b4c73f7f9b15cc124f0a8a4fd9402ce6b89aa222e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T10-33-09ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T12-11-39ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T12-11-39ZN.hdf",
+      "bytes": 800627,
+      "sha256": "d17ea5f0ca747c3c5b197d878025d10070f7589ff9251ed97392773800aed6f8",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T12-11-39ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T13-50-09ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T13-50-09ZN.hdf",
+      "bytes": 729343,
+      "sha256": "ec2a639143d65d842ed008947c9c1161411a09626205521d4908e5be39a754a2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T13-50-09ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T15-28-45ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T15-28-45ZN.hdf",
+      "bytes": 740125,
+      "sha256": "22f34bc571d9d79e5a355504fe8e5afca92da7dd53dc5ff32825a79336ef159f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T15-28-45ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T17-07-15ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T17-07-15ZN.hdf",
+      "bytes": 693527,
+      "sha256": "644ef33be7094be6907688c96d308c01eae44e2b4fa88e1f1f45632e11c4bfab",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T17-07-15ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T18-45-45ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T18-45-45ZN.hdf",
+      "bytes": 661920,
+      "sha256": "24d916b5c073e59e4699921e73dd26eecb048e92b9f116dceb9d57718f4e561f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T18-45-45ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T20-24-15ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T20-24-15ZN.hdf",
+      "bytes": 702069,
+      "sha256": "d96ba8edfdfdf248d6c45b83685035c552ce14775ac871181131bb21664bf501",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T20-24-15ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T22-02-45ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T22-02-45ZN.hdf",
+      "bytes": 651148,
+      "sha256": "127a3f68eaa3204e0f14eb534d65e4382e0efb3e806fe664a60c9d274384b2b3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T22-02-45ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T23-41-16ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T23-41-16ZN.hdf",
+      "bytes": 935209,
+      "sha256": "30cdbb314c2a0b910a65bf95d496ef5dc406a99f6cdd4fb62e78bf577b4b8aec",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-27T23-41-16ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T01-19-46ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T01-19-46ZN.hdf",
+      "bytes": 729005,
+      "sha256": "ac9b4f782c631e710febacbbf82c0dd9c5d3f58d9373cac2a7cf935b0cf625ef",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T01-19-46ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T02-58-16ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T02-58-16ZN.hdf",
+      "bytes": 897784,
+      "sha256": "6202d760b3aaad4b778ad936fce018ba61fa4502c8e176434239495033687bac",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T02-58-16ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T04-36-46ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T04-36-46ZN.hdf",
+      "bytes": 616877,
+      "sha256": "cb21b6386cb2d0d24f7e40274b6a9a02ceb30904d385cfe8ba28730989bc7eee",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T04-36-46ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T06-15-21ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T06-15-21ZN.hdf",
+      "bytes": 520230,
+      "sha256": "4ad41c94191a4187e800491f06e87d1b07b3c882a6b39eb126bd575192c7fc9a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T06-15-21ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T07-53-52ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T07-53-52ZN.hdf",
+      "bytes": 678493,
+      "sha256": "081b60ff9f540fa2924786f22cdd207565836ee8f6309b93c345f3ef3d2fd1aa",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T07-53-52ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T09-32-22ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T09-32-22ZN.hdf",
+      "bytes": 616000,
+      "sha256": "a929a7d8ca6c4d1ee7e47e2dffc542d5779901eccbf0ad5b46a66b08347472b5",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T09-32-22ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T11-10-52ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T11-10-52ZN.hdf",
+      "bytes": 639478,
+      "sha256": "59d190058056b66fc13a3ff025552e5fe2b6131d69ae6ef447bd21db7a416d42",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T11-10-52ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T12-49-22ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T12-49-22ZN.hdf",
+      "bytes": 814570,
+      "sha256": "3862be1fb07efe2f91cae4b00212fa2e7824b3fc372015f138bdb860ed71e436",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T12-49-22ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T14-27-52ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T14-27-52ZN.hdf",
+      "bytes": 637842,
+      "sha256": "6255d1c380a18261f387f0d1fc45fdc01f66f7b21c7ee62e4807db7bb02610fe",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T14-27-52ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T16-06-23ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T16-06-23ZN.hdf",
+      "bytes": 704388,
+      "sha256": "a93b5521bce4874254517390e87ad22e78defb330ad2085a7d4f76ae3995b192",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T16-06-23ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T17-44-53ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T17-44-53ZN.hdf",
+      "bytes": 670456,
+      "sha256": "4d70267316ca0ea0823c747d37f423411c69f94b6be77f6e6d229be73f1a7a77",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T17-44-53ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T19-23-23ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T19-23-23ZN.hdf",
+      "bytes": 764408,
+      "sha256": "510f4b4867145b10cbf265d08268022f93e9a1b3e394ac6f582c15fa99acc9bb",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T19-23-23ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T21-01-58ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T21-01-58ZN.hdf",
+      "bytes": 682987,
+      "sha256": "357fe9a171414dd08fc9dcbd45b855c69ee8b156dd3ee253ef482ab1e4e26ed3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T21-01-58ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T22-40-29ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T22-40-29ZN.hdf",
+      "bytes": 853514,
+      "sha256": "5caa5bf2301a974944c1a54726cc5bf9a9afaf4312543dce6946f934b88ecafe",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-28T22-40-29ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T00-18-59ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T00-18-59ZN.hdf",
+      "bytes": 752496,
+      "sha256": "78ede48b563467faa1f67af135dd64d70d87f65da7d6d1a1ceea8f9d53d92b39",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T00-18-59ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T01-57-29ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T01-57-29ZN.hdf",
+      "bytes": 801218,
+      "sha256": "d67358e8501d73a70c869ed63a165d9b749a456699b668b8271e569f59c98926",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T01-57-29ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T03-35-59ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T03-35-59ZN.hdf",
+      "bytes": 762749,
+      "sha256": "60edd09dfced739a621c29437090c7b08247bd6e03c30fa8a15bef352d8c884c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T03-35-59ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T05-14-29ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T05-14-29ZN.hdf",
+      "bytes": 559464,
+      "sha256": "c78cb974c6dc0626a69baed55b51734fbf56b6107c8bc887fb58151328433725",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T05-14-29ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T06-53-00ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T06-53-00ZN.hdf",
+      "bytes": 555686,
+      "sha256": "9104e7484de90b2b47113d038dffa59a4fa8db4b2b4793549670e53a8924b1d2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T06-53-00ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T08-31-30ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T08-31-30ZN.hdf",
+      "bytes": 606898,
+      "sha256": "d642e54500fee2225967a3f665ff33f67cf1a66a04d3ced92f6336a60b9245c2",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T08-31-30ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T10-10-00ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T10-10-00ZN.hdf",
+      "bytes": 673875,
+      "sha256": "b53516f1615e25ee321c260fe2ee71545cd602c875147e43b2b239760fa10800",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T10-10-00ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T11-48-35ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T11-48-35ZN.hdf",
+      "bytes": 762866,
+      "sha256": "39c41c0cfe32f9e01771e229c4d66d25781d91782b438a6622d06ea06f643849",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T11-48-35ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T13-27-05ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T13-27-05ZN.hdf",
+      "bytes": 854996,
+      "sha256": "1e8da861980dd5123eeee8d4f4f21ede05f1256aa9834a302fa1a39d6f4d5657",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T13-27-05ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T15-05-36ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T15-05-36ZN.hdf",
+      "bytes": 853921,
+      "sha256": "3f925fd9ec1be4e27168e4143250428b7bd96ccf5eccd0647b7cad39a27f9692",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T15-05-36ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T16-44-06ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T16-44-06ZN.hdf",
+      "bytes": 669278,
+      "sha256": "eb33673541a888b83a056f8a9048090be2641806a480493c767560c33b6fce76",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T16-44-06ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T18-22-36ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T18-22-36ZN.hdf",
+      "bytes": 775279,
+      "sha256": "fe49ef3f09710839181a35a14abd0a801429e324f5f428f1a2b746e59640d247",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T18-22-36ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T20-01-06ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T20-01-06ZN.hdf",
+      "bytes": 751306,
+      "sha256": "abbffdfde87141a6098044db256bf44c3ca4e9f5d39b6160306e94a3550658b5",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T20-01-06ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T21-39-36ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T21-39-36ZN.hdf",
+      "bytes": 824356,
+      "sha256": "69985ba6f93d3de8442741614274e9c7f177a15232c7942f6f1705c03d98e9f6",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T21-39-36ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T23-18-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T23-18-12ZN.hdf",
+      "bytes": 963786,
+      "sha256": "355931804a45e42bee3485fbbd0ab7af2ae20d78b3ce4a07452199af97d2a2cb",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-29T23-18-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T00-56-42ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T00-56-42ZN.hdf",
+      "bytes": 684870,
+      "sha256": "bbe16b2890371f6a94fad58fb7d324f1604cec3d4b4d9aa9f2b23fd088b70675",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T00-56-42ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T02-35-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T02-35-12ZN.hdf",
+      "bytes": 867420,
+      "sha256": "74ff418004c806f36e5cf57440a657cf65977647b229b9690051d28389931da9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T02-35-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T04-13-42ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T04-13-42ZN.hdf",
+      "bytes": 589228,
+      "sha256": "76abaaef4998f17249aafb9689c45a4197d843cf6a6e0158c840fc9494088677",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T04-13-42ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T05-52-12ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T05-52-12ZN.hdf",
+      "bytes": 641191,
+      "sha256": "f2b9967407a9ce220d1c0b8b13ba111ef9163673a3bfe1373fc954a275e1c2b9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T05-52-12ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T07-30-43ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T07-30-43ZN.hdf",
+      "bytes": 548183,
+      "sha256": "d48f2d08de2bb6ed92f0c037f740b921fd8b0620a3cb7fd7bfc3fb74d6db4e5e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T07-30-43ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T09-09-13ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T09-09-13ZN.hdf",
+      "bytes": 773240,
+      "sha256": "c982669279bd616e70a823b7a1b38069b292b55a3f68d7670512cba9d8845fa1",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T09-09-13ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T10-47-43ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T10-47-43ZN.hdf",
+      "bytes": 694712,
+      "sha256": "ef5ab971826aef6738bc1a2cfb9d220453e469bdb3083f4463643a4455a68e6e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T10-47-43ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T12-26-13ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T12-26-13ZN.hdf",
+      "bytes": 786073,
+      "sha256": "1ddd45479b7b9961a938ac8726763e3d2aec37a57d4b296cc903bcdac9bf7585",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T12-26-13ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T14-04-48ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T14-04-48ZN.hdf",
+      "bytes": 785558,
+      "sha256": "818175d6d285ab5a3a68087511f963af561d6adb20b78b5cf43fc0cadbeb1f2e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T14-04-48ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T15-43-14ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T15-43-14ZN.hdf",
+      "bytes": 723509,
+      "sha256": "bf3128bdb062bb8583e0cfcefbdc4391606071a1f373f02684292aa00af40add",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T15-43-14ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T17-21-49ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T17-21-49ZN.hdf",
+      "bytes": 679664,
+      "sha256": "57dede45884a74ce7fb73a730d61806522db6e6b7350e70dd17b0e5b260821ed",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T17-21-49ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T19-00-19ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T19-00-19ZN.hdf",
+      "bytes": 745069,
+      "sha256": "ab42458210d4bb96edadaaa4815a703cd3137f0df4a2cd2ab9c571544b0b7ee9",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T19-00-19ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T20-38-49ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T20-38-49ZN.hdf",
+      "bytes": 768763,
+      "sha256": "4d88b47e85ee7885f9e15533ba7d9c0ec6968952ebb0588171e10be22154036c",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T20-38-49ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T22-17-20ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T22-17-20ZN.hdf",
+      "bytes": 946600,
+      "sha256": "82c77e991002ef8495a83499f6331f785093ac2ae3747637eb1ee17f7537d48e",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T22-17-20ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T23-55-50ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T23-55-50ZN.hdf",
+      "bytes": 808703,
+      "sha256": "7fc5186ff45a03e1601c015cabdb71379a1b03a3418c4350964da2f12d6eff52",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-30T23-55-50ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T01-34-20ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T01-34-20ZN.hdf",
+      "bytes": 789597,
+      "sha256": "0edcbf0750517d5ea47322382bdbadf33441b9dfb53ed3b67360ec7995029be7",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T01-34-20ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T03-12-50ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T03-12-50ZN.hdf",
+      "bytes": 918032,
+      "sha256": "1770d2100bfb602a36f66f60170371e99303d5b1ef879bb05ff1a4f2b7ee4296",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T03-12-50ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T04-51-25ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T04-51-25ZN.hdf",
+      "bytes": 647802,
+      "sha256": "50196b6efbc1d1d6db0bbf28329646a2e612eb7ee34d69dc4f3932af2403ab59",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T04-51-25ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T06-29-56ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T06-29-56ZN.hdf",
+      "bytes": 553701,
+      "sha256": "c1f331628ceff1aa198494fc569578fb23850ea8f0618e4286d75e1147807762",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T06-29-56ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T08-08-26ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T08-08-26ZN.hdf",
+      "bytes": 691768,
+      "sha256": "9310596f121972f07aaad0be4ebee7c274df14e60d1237317755cbf4199a290a",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T08-08-26ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T09-46-56ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T09-46-56ZN.hdf",
+      "bytes": 794795,
+      "sha256": "8e72ba4bd93b5d0ae3efa262d8cca021ff83910bed20a7cc367c72fe8b10565f",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T09-46-56ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T11-25-26ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T11-25-26ZN.hdf",
+      "bytes": 726579,
+      "sha256": "6df068355b405f4cc736dabc7c109fad3f02d9e940e834893111daf7a7336513",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T11-25-26ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T13-03-56ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T13-03-56ZN.hdf",
+      "bytes": 784968,
+      "sha256": "ac7291831d05d2c37b5ae15e567d6c8ac57c9f6a352c6b9c39d2fdedaada330d",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T13-03-56ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T14-42-27ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T14-42-27ZN.hdf",
+      "bytes": 717932,
+      "sha256": "eaee75890bf8a16e1ab03152a2ee3e19c576589232a042bfe77005e1c9d6ffd5",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T14-42-27ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T16-20-57ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T16-20-57ZN.hdf",
+      "bytes": 759254,
+      "sha256": "4b707174ab656830b26ae0b2b7dff635526071cd99f4ad3674b8b68296d69fa3",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T16-20-57ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T17-59-27ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T17-59-27ZN.hdf",
+      "bytes": 714582,
+      "sha256": "17fdcc5122188f30848fbf97701393a28fe446c1aff930b6dcbce8b6f054df54",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T17-59-27ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T19-38-02ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T19-38-02ZN.hdf",
+      "bytes": 823216,
+      "sha256": "3c6feeac503d5904e1e3c20541c496148db6eac0d20a07b0af778296dc0b5c37",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T19-38-02ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T21-16-32ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T21-16-32ZN.hdf",
+      "bytes": 916123,
+      "sha256": "6735e0316ee503270375f8a163bcce52fa6ea60b495579a1005a32d6299e5309",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T21-16-32ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    },
+    {
+      "file": "circumnav__CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T22-55-03ZN.hdf.nc4",
+      "granule": "CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T22-55-03ZN.hdf",
+      "bytes": 907355,
+      "sha256": "eabad53e8729204980e4bd98c24c808cb3f336789b3a2df1ff387a091f992938",
+      "url": "https://opendap.earthdata.nasa.gov/collections/C3551627908-LARC_CLOUD/granules/CAL_LID_L2_05kmAPro-Standard-V5-00.2022-01-31T22-55-03ZN.hdf.dap.nc4?dap4.ce=Lidar_Data_Altitudes;Latitude;Longitude;Profile_UTC_Time;Tropopause_Height;Column_Optical_Depth_Stratospheric_Aerosols_532;Total_Backscatter_Coefficient_532;Particulate_Depolarization_Ratio_Profile_532;Extinction_Coefficient_532;Backscatter_Coefficient_1064"
+    }
+  ]
+}
