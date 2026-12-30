@@ -1,0 +1,237 @@
+{
+  "cohort": {
+    "n_windows": 40,
+    "n_episodes": 20,
+    "episodes": "EP40-EP59 (Jan-Dec 2026)",
+    "n_controls": 20
+  },
+  "goes_scan_buffer_min": 15,
+  "lopo_cv_metrics": [
+    {
+      "modality": "Seismic Spectral (HV.RIMD HF/LF)",
+      "auroc": 0.9875,
+      "pr_auc": 0.9875,
+      "window_tp_at_0pct_train_far": 16,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": 16,
+      "online_replay_fp": 1,
+      "median_lead_min": 590.0,
+      "iqr_lead_min": [
+        86.2,
+        705.0
+      ],
+      "ep59_lead_min": null
+    },
+    {
+      "modality": "Seismic Naive RSAM (1-5 Hz)",
+      "auroc": 0.525,
+      "pr_auc": 0.5155,
+      "window_tp_at_0pct_train_far": 0,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": 0,
+      "online_replay_fp": 1,
+      "median_lead_min": null,
+      "iqr_lead_min": null,
+      "ep59_lead_min": null
+    },
+    {
+      "modality": "Infrasound (HV.AHUD 0.5-10 Hz)",
+      "auroc": 0.5025,
+      "pr_auc": 0.5244,
+      "window_tp_at_0pct_train_far": 0,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": 0,
+      "online_replay_fp": 1,
+      "median_lead_min": null,
+      "iqr_lead_min": null,
+      "ep59_lead_min": null
+    },
+    {
+      "modality": "Orbital Thermal (GOES-18 FRP)",
+      "auroc": 0.89,
+      "pr_auc": 0.9,
+      "window_tp_at_0pct_train_far": 16,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": 16,
+      "online_replay_fp": 1,
+      "median_lead_min": 105.0,
+      "iqr_lead_min": [
+        105.0,
+        105.0
+      ],
+      "ep59_lead_min": 165
+    },
+    {
+      "modality": "Primary 2-Sensor Real-Time Fusion (Seis HF/LF + GOES-18)",
+      "auroc": 1.0,
+      "pr_auc": 1.0,
+      "window_tp_at_0pct_train_far": 20,
+      "window_fp_at_0pct_train_far": 0,
+      "online_replay_tp": 20,
+      "online_replay_fp": 0,
+      "median_lead_min": 205.0,
+      "iqr_lead_min": [
+        105.0,
+        678.8
+      ],
+      "ep59_lead_min": 165
+    },
+    {
+      "modality": "3-Sensor Real-Time Fusion (Seis HF/LF + Infra + GOES-18)",
+      "auroc": 0.9525,
+      "pr_auc": 0.9495,
+      "window_tp_at_0pct_train_far": 11,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": 11,
+      "online_replay_fp": 1,
+      "median_lead_min": 105.0,
+      "iqr_lead_min": [
+        45.0,
+        105.0
+      ],
+      "ep59_lead_min": 165
+    },
+    {
+      "modality": "2-Sensor Window-Level Fusion (Logistic L2)",
+      "auroc": 1.0,
+      "pr_auc": 1.0,
+      "window_tp_at_0pct_train_far": 20,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": null,
+      "online_replay_fp": null,
+      "median_lead_min": null,
+      "iqr_lead_min": null,
+      "ep59_lead_min": null
+    },
+    {
+      "modality": "Geodesy (UNR GPS 3d Rate)",
+      "auroc": 0.325,
+      "pr_auc": 0.4314,
+      "window_tp_at_0pct_train_far": 0,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": null,
+      "online_replay_fp": null,
+      "median_lead_min": null,
+      "iqr_lead_min": null,
+      "ep59_lead_min": null
+    },
+    {
+      "modality": "Geodesy (UNR GPS 10d, Deflation-Confounded)",
+      "auroc": 0.8825,
+      "pr_auc": 0.8281,
+      "window_tp_at_0pct_train_far": 2,
+      "window_fp_at_0pct_train_far": 1,
+      "online_replay_tp": null,
+      "online_replay_fp": null,
+      "median_lead_min": null,
+      "iqr_lead_min": null,
+      "ep59_lead_min": null
+    }
+  ],
+  "co_eruptive_auroc": {
+    "seismic_rsam_1_5_hz": 0.9775,
+    "infrasound_pa": 0.9,
+    "goes18_frp_mw": 0.9213
+  },
+  "chronological_split_ep55_59": {
+    "model": "Primary 2-Sensor Real-Time Fusion (Seis HF/LF + GOES-18)",
+    "train": "EP40-EP54 + CTRL40-54 (N=30)",
+    "test": "EP55-EP59 + CTRL55-59 (N=10)",
+    "auroc": 1.0,
+    "tp": 5,
+    "fp": 0,
+    "tp_clopper_pearson_95ci": [
+      0.478,
+      1.0
+    ],
+    "fp_clopper_pearson_95ci": [
+      0.0,
+      0.522
+    ]
+  },
+  "byl_second_station_ep59": {
+    "EP59": {
+      "hflf_ratio": 0.0857,
+      "rsam_1_5_um_s": 0.402
+    },
+    "CTRL59": {
+      "hflf_ratio": 0.0369,
+      "rsam_1_5_um_s": 0.548
+    }
+  },
+  "episode_59": {
+    "t0_utc": "2026-12-28T16:15:00+00:00",
+    "t0_hst": "2026-12-28 06:15 AM HST",
+    "hvo_precursory_van_lead_min": 576,
+    "features": {
+      "window_id": "EP59",
+      "ep": 59,
+      "label": 1,
+      "t0_utc": "2026-12-28T16:15:00+00:00",
+      "seis_hflf_pre_max": 0.25530456297734583,
+      "seis_rsam_pre_max": 0.7602461438618188,
+      "seis_rsam_post_max": 7.013002683018297,
+      "infra_pre_max": 0.9423081981060828,
+      "infra_pre_log": 2.34402276812593,
+      "infra_post_max": 4.01572808546588,
+      "gps_rad_d3_mm": 4.3606096804142,
+      "gps_rad_d10_confounded_mm": 19.959280163049698,
+      "gps_date_used": "2026-12-27",
+      "goes_pre_max_mw": 8873.529235839844,
+      "goes_pre_log": 9.09094056908771,
+      "goes_post_max_mw": 16381.119842529297
+    },
+    "control_features": {
+      "window_id": "CTRL59",
+      "ep": 59,
+      "label": 0,
+      "t0_utc": "2026-12-21T16:15:00+00:00",
+      "seis_hflf_pre_max": 0.13173398716293555,
+      "seis_rsam_pre_max": 0.9672935346150388,
+      "seis_rsam_post_max": 0.8269307449906728,
+      "infra_pre_max": 0.19055169229464194,
+      "infra_pre_log": 1.0666113169684512,
+      "infra_post_max": 0.1924972996726858,
+      "gps_rad_d3_mm": 7.856614917516708,
+      "gps_rad_d10_confounded_mm": -10.758256956934929,
+      "gps_date_used": "2026-12-20",
+      "goes_pre_max_mw": 37.56241989135742,
+      "goes_pre_log": 3.6522782242918423,
+      "goes_post_max_mw": 50.311038970947266
+    },
+    "goes_first_pre_sample": {
+      "rel_min": -180,
+      "frp_mw": 2929.2
+    },
+    "goes_peak_pre_sample": {
+      "rel_min": -20,
+      "frp_mw": 8873.5
+    },
+    "leads_min": {
+      "Seismic Spectral (HV.RIMD HF/LF)": null,
+      "Seismic Naive RSAM (1-5 Hz)": null,
+      "Infrasound (HV.AHUD 0.5-10 Hz)": null,
+      "Orbital Thermal (GOES-18 FRP)": 165,
+      "Primary 2-Sensor Real-Time Fusion (Seis HF/LF + GOES-18)": 165,
+      "3-Sensor Real-Time Fusion (Seis HF/LF + Infra + GOES-18)": 165
+    },
+    "nexrad_phwa": {
+      "pre_max_dbz": 51.0,
+      "during_max_dbz": 68.5,
+      "during_echo_top_20dbz_ft": 17917.0,
+      "during_echo_top_35dbz_ft": 17917.0,
+      "ctrl_max_dbz": 35.5
+    }
+  },
+  "etna_case_study": {
+    "event": "Mount Etna June 2, 2025 (INGV IV.ECPN..HHZ)",
+    "control": "2025-05-26 09:40 UTC",
+    "trigger_utc": "01:35 UTC",
+    "lead_min_before_0152_strombolian": 17,
+    "lead_min_before_0805_fountaining": 390,
+    "lead_min_before_0923_pyroclastic_flow": 468,
+    "pre_max_persist_ratio": 23.4,
+    "ctrl_max_persist_ratio": 1.1,
+    "ctrl_false_alarm_bins": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "notices": [
+    {
+      "id": "DOI-USGS-HVO-2026-12-28T06:23:32+00:00",
+      "type": "VAN",
+      "notice_number": "2026/H594",
+      "issued_hst": "2026-12-27 8:39 PM HST",
+      "alert_level": "WATCH",
+      "color_code": "ORANGE",
+      "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-28T06:23:32+00:00",
+      "summary": "Precursory low-level eruptive activity before episode 59 began around 8:14 p.m. HST on December 27, 2026."
+    },
+    {
+      "id": "DOI-USGS-HVO-2026-12-28T18:46:03+00:00",
+      "type": "SR",
+      "issued_hst": "2026-12-28 10:38 AM HST",
+      "alert_level": "ADVISORY",
+      "color_code": "YELLOW",
+      "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-28T18:46:03+00:00",
+      "summary": "Episode 59 ran 6:15-8:15 a.m. HST (2h, SW vent only). Preliminary peak fountain 650 ft (200 m), peak effusion 1,580 m3/s, avg 460 m3/s, volume 6.2M m3, plume 23,000 ft (7,000 m) a.s.l."
+    },
+    {
+      "id": "DOI-USGS-HVO-2026-12-29T18:43:47+00:00",
+      "type": "DU",
+      "issued_hst": "2026-12-29 9:05 AM HST",
+      "alert_level": "ADVISORY",
+      "color_code": "YELLOW",
+      "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-HVO-2026-12-29T18:43:47+00:00",
+      "summary": "Explicitly revises Episode 59 maximum fountain height UP to 885 ft (270 m) and average eruption rate UP to 550 m3/s; peak nearly 1,600 m3/s (2,000 yd3/s); 6.2M m3 tiltmeter-derived; shortest fountain duration of ongoing eruptions."
+    }
+  ],
+  "chronology_table_url": "https://www.usgs.gov/volcanoes/kilauea/science/eruption-information"
+}
