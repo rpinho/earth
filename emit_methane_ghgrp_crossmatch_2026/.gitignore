@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/raw/ghgrp/summary/
+data/raw/ghgrp/*.zip
+results/held/
+crosscheck/tiers_independent.csv
+data/raw/ne/

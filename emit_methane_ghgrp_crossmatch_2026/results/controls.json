@@ -1,0 +1,63 @@
+{
+ "n_plumes_all": 663,
+ "plumes_by_country": {
+  "USA": 560,
+  "MEX": 87,
+  "OTHER": 8,
+  "CAN": 8
+ },
+ "n_us": 560,
+ "n_us_with_rate": 305,
+ "n_us_rate_by_year": {
+  "2022": 1,
+  "2023": 64,
+  "2024": 52,
+  "2025": 114,
+  "2026": 74
+ },
+ "P2": {
+  "B_rate_at_40x": 0.852,
+  "B_rate_at_1x": 0.0,
+  "A_rate_at_zero": 0.402,
+  "n_zero_fac": 89,
+  "note": "40x and 1x central rate; tier uses Q_lo=0.5Q; other facilities within 2 km of the injected one add to r_sum",
+  "pass": false
+ },
+ "fast_vs_reference": "identical tiers at R=1,2,3",
+ "N3": {
+  "n_nonus": 95,
+  "n_with_rate": 38,
+  "n_matched_any": 0,
+  "n_within_2km_of_us_fac": 0,
+  "min_dist_to_us_fac_km": 18.080877920812807,
+  "pass_": true
+ },
+ "N1": {
+  "real_match_rate": 0.2,
+  "null_match_mean": 0.030094024165622058,
+  "null_match_p95": 0.04667447045707915,
+  "real_hits": 39,
+  "null_hits_mean": 7.462368389361801,
+  "null_hits_p95": 12.161495016611292,
+  "real_hits_same_year": 6,
+  "null_hits_same_year_mean": 1.4119413788634534,
+  "chance_fraction_of_hits": 0.19134277921440515,
+  "pass": true
+ },
+ "N2": {
+  "null_match_mean": 0.20250163934426235,
+  "null_match_p95": 0.2098360655737705,
+  "null_hits_mean": 49.688,
+  "null_hits_p95": 55.0,
+  "real_hits": 39,
+  "pass": false
+ },
+ "P1": {
+  "n_plumes": 0,
+  "n_with_rate": 0,
+  "plumes": [],
+  "attrib_ok": true,
+  "big_plume_tierB": null,
+  "status": "UNINFORMATIVE"
+ }
+}

@@ -1,0 +1,116 @@
+{
+    "crs": {
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        },
+        "type": "name"
+    },
+    "features": [
+        {
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -103.92348,
+                            31.80432
+                        ],
+                        [
+                            -103.92348,
+                            31.80378
+                        ],
+                        [
+                            -103.92619,
+                            31.80378
+                        ],
+                        [
+                            -103.92619,
+                            31.80324
+                        ],
+                        [
+                            -103.92727,
+                            31.8027
+                        ],
+                        [
+                            -103.92781,
+                            31.80053
+                        ],
+                        [
+                            -103.92836,
+                            31.80053
+                        ],
+                        [
+                            -103.92836,
+                            31.7989
+                        ],
+                        [
+                            -103.92781,
+                            31.7989
+                        ],
+                        [
+                            -103.92781,
+                            31.79836
+                        ],
+                        [
+                            -103.92402,
+                            31.79836
+                        ],
+                        [
+                            -103.92402,
+                            31.7989
+                        ],
+                        [
+                            -103.92293,
+                            31.7989
+                        ],
+                        [
+                            -103.92293,
+                            31.79944
+                        ],
+                        [
+                            -103.92185,
+                            31.79944
+                        ],
+                        [
+                            -103.92185,
+                            31.80378
+                        ],
+                        [
+                            -103.92293,
+                            31.80378
+                        ],
+                        [
+                            -103.92293,
+                            31.80432
+                        ],
+                        [
+                            -103.92348,
+                            31.80432
+                        ]
+                    ]
+                ]
+            },
+            "type": "Feature",
+            "properties": {
+                "Plume ID": "CH4_PlumeComplex-5133",
+                "Orbit": "2604912",
+                "DCID": "1454722407",
+                "UTC Time Observed": "2026-02-18T18:08:59Z",
+                "Max Plume Concentration (ppm m)": 8009.0,
+                "Latitude of max concentration": 31.80026,
+                "Longitude of max concentration": -103.92537,
+                "Wind Speed (m/s)": 8.9642,
+                "Wind Speed Std (m/s)": 0.2565,
+                "Wind Speed Source": "HRRR",
+                "Emissions Rate Estimate (kg/hr)": 12215.9428,
+                "Emissions Rate Estimate Uncertainty (kg/hr)": 457.4164,
+                "Fetch Length (m)": 529.9591,
+                "DAAC Scene Names": [
+                    "EMIT_L2B_CH4ENH_V002_20260218T180859_2604912_001"
+                ]
+            }
+        }
+    ],
+    "name": "methane_metadata",
+    "type": "FeatureCollection"
+}

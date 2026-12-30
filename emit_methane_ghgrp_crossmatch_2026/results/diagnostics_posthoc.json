@@ -1,0 +1,79 @@
+{
+ "D1": {
+  "pos_isolated=True": {
+   "n_fac": 4845,
+   "B": 0.994,
+   "A": 0.0,
+   "U": 0.0
+  },
+  "pos_isolated=False": {
+   "n_fac": 1536,
+   "B": 0.394,
+   "A": 0.0,
+   "U": 0.0
+  },
+  "zero_isolated=True": {
+   "n_fac": 34,
+   "B": 0.011,
+   "A": 0.989,
+   "U": 0.0
+  },
+  "zero_isolated=False": {
+   "n_fac": 55,
+   "B": 0.799,
+   "A": 0.037,
+   "U": 0.0
+  },
+  "n_2023_fac": 6470,
+  "frac_isolated": 0.754095826893354
+ },
+ "D2": [
+  {
+   "plume_id": "CH4_PlumeComplex-3488",
+   "time": "2024-08-25T17:31:39Z",
+   "dist_km": 2.928108566401978,
+   "Q": null
+  },
+  {
+   "plume_id": "CH4_PlumeComplex-4014",
+   "time": "2025-02-19T19:03:56Z",
+   "dist_km": 53.157218294976325,
+   "Q": null
+  },
+  {
+   "plume_id": "CH4_PlumeComplex-869",
+   "time": "2023-04-26T18:22:39Z",
+   "dist_km": 53.96684257575186,
+   "Q": null
+  }
+ ],
+ "D3": {
+  "hits_by_tier_stale": [
+   {
+    "tier": "A",
+    "stale": false,
+    "n": 1
+   },
+   {
+    "tier": "A",
+    "stale": true,
+    "n": 7
+   },
+   {
+    "tier": "B",
+    "stale": false,
+    "n": 5
+   },
+   {
+    "tier": "B",
+    "stale": true,
+    "n": 26
+   }
+  ],
+  "hits_with_HH": 0,
+  "hits_with_W": 26,
+  "hits_with_FF": 0,
+  "tierA_with_no_RY_facility": 8,
+  "hits_multi_fac": 3
+ }
+}

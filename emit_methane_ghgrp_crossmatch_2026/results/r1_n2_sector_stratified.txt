@@ -1,0 +1,2 @@
+['ry', 'state'] null hits mean 49.9  p5 43.0  p95 56.0  P(null<=39) 0.000
+['ry', 'state', 'sector'] null hits mean 44.3  p5 40.0  p95 49.0  P(null<=39) 0.050

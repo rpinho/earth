@@ -1,0 +1,132 @@
+{
+    "crs": {
+        "properties": {
+            "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+        },
+        "type": "name"
+    },
+    "features": [
+        {
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            -100.07363,
+                            28.40995
+                        ],
+                        [
+                            -100.07363,
+                            28.40941
+                        ],
+                        [
+                            -100.07417,
+                            28.40941
+                        ],
+                        [
+                            -100.07417,
+                            28.40832
+                        ],
+                        [
+                            -100.07525,
+                            28.40778
+                        ],
+                        [
+                            -100.07525,
+                            28.40561
+                        ],
+                        [
+                            -100.07579,
+                            28.40561
+                        ],
+                        [
+                            -100.07579,
+                            28.40398
+                        ],
+                        [
+                            -100.07525,
+                            28.40398
+                        ],
+                        [
+                            -100.07525,
+                            28.40344
+                        ],
+                        [
+                            -100.07417,
+                            28.4029
+                        ],
+                        [
+                            -100.07417,
+                            28.40236
+                        ],
+                        [
+                            -100.07146,
+                            28.40236
+                        ],
+                        [
+                            -100.07146,
+                            28.4029
+                        ],
+                        [
+                            -100.07037,
+                            28.4029
+                        ],
+                        [
+                            -100.07037,
+                            28.40344
+                        ],
+                        [
+                            -100.06929,
+                            28.40398
+                        ],
+                        [
+                            -100.06929,
+                            28.40561
+                        ],
+                        [
+                            -100.06875,
+                            28.40561
+                        ],
+                        [
+                            -100.06875,
+                            28.40886
+                        ],
+                        [
+                            -100.06929,
+                            28.40886
+                        ],
+                        [
+                            -100.06983,
+                            28.40995
+                        ],
+                        [
+                            -100.07363,
+                            28.40995
+                        ]
+                    ]
+                ]
+            },
+            "type": "Feature",
+            "properties": {
+                "Plume ID": "CH4_PlumeComplex-4391",
+                "Orbit": "2508712",
+                "DCID": "1426925522",
+                "UTC Time Observed": "2025-03-28T18:57:55Z",
+                "Max Plume Concentration (ppm m)": 2278.0,
+                "Latitude of max concentration": 28.40534,
+                "Longitude of max concentration": -100.07335,
+                "Wind Speed (m/s)": 2.8361,
+                "Wind Speed Std (m/s)": 0.1539,
+                "Wind Speed Source": "HRRR",
+                "Emissions Rate Estimate (kg/hr)": 1484.4483,
+                "Emissions Rate Estimate Uncertainty (kg/hr)": 131.4942,
+                "Fetch Length (m)": 868.1964,
+                "DAAC Scene Names": [
+                    "EMIT_L2B_CH4ENH_V002_20250328T185755_2508712_008"
+                ]
+            }
+        }
+    ],
+    "name": "methane_metadata",
+    "type": "FeatureCollection"
+}

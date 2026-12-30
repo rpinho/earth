@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below."
+title: "Which EMIT methane plumes sit on US facilities that report little or no methane to EPA? An open cross-match of EMIT L2B plumes with GHGRP"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+license: CC-BY-4.0
+date-released: 2026-12-15
+version: "1.0"
+doi: "10.5281/zenodo.25244657"
+repository-code: "https://github.com/rpinho/emit-methane-ghgrp-crossmatch-2026"
+keywords: [methane, EMIT, GHGRP, super-emitters, Subpart W, satellite, pre-registration]

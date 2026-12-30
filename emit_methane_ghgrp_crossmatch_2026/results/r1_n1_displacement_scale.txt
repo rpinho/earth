@@ -1,0 +1,5 @@
+real hits 39 same-year 6
+displace  2.5-5   km: match rate 0.068  null hits mean  15.0 (p95  21.1)  -> chance frac 0.38;  same-year null hits 2.56 of 6
+displace    5-10  km: match rate 0.050  null hits mean  11.6 (p95  16.2)  -> chance frac 0.30;  same-year null hits 2.34 of 6
+displace   10-20  km: match rate 0.038  null hits mean   9.1 (p95  14.1)  -> chance frac 0.23;  same-year null hits 1.49 of 6
+displace   20-60  km: match rate 0.031  null hits mean   7.6 (p95  12.2)  -> chance frac 0.19;  same-year null hits 1.46 of 6
