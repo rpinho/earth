@@ -1,7 +1,7 @@
 # Multi-Modality Pre-Eruption Detection and Primary Fact-Check of Kilauea Episode 59 (December 28, 2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://img.shields.io/badge/Zenodo-Pending_DOI-blue.svg)](https://zenodo.org)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25775700.svg)](https://doi.org/10.5281/zenodo.25775700)
 
 **Author:** Ricardo Pinho, PhD (ORCID: `0009-0006-2744-2599`)  
 **Study Date:** December 29-30, 2026  
