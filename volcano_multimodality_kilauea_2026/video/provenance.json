@@ -1,0 +1,48 @@
+{
+  "asset": "kilauea_ep59_9x16_v1.mp4",
+  "ai_broll": false,
+  "ai_broll_used": false,
+  "cross_lab_referee": "Claude Opus 5.6 + GPT-6.3 Astra (dual blind ACCEPT)",
+  "sources": [
+    {
+      "type": "primary_usgs_notices",
+      "provider": "USGS Hawaiian Volcano Observatory (HVO)",
+      "notices": [
+        "DOI-USGS-HVO-2026-12-28T06:23:32+00:00 (Precursory VAN 2026/H594)",
+        "DOI-USGS-HVO-2026-12-28T18:46:03+00:00 (Episode 59 Status Report)",
+        "DOI-USGS-HVO-2026-12-29T18:43:47+00:00 (Daily Update revising fountains 650 -> 885 ft)"
+      ]
+    },
+    {
+      "type": "primary_seismic_infrasound",
+      "provider": "EarthScope FDSN",
+      "stations": ["HV.RIMD..HHZ", "HV.BYL..HHZ", "HV.AHUD.01.HDF"],
+      "data_file": "results/waveforms_5min_40windows.csv"
+    },
+    {
+      "type": "primary_satellite_thermal",
+      "provider": "NOAA GOES-18 ABI-L2-FDCF (AWS S3 noaa-goes18)",
+      "data_file": "results/goes18_fdcf_40windows.csv"
+    },
+    {
+      "type": "primary_doppler_radar",
+      "provider": "NOAA NEXRAD Level-II PHWA (AWS S3 noaa-nexrad-level2)",
+      "data_file": "results/nexrad_phwa_ep59.csv"
+    },
+    {
+      "type": "primary_cross_volcano_seismic",
+      "provider": "INGV FDSN (Mount Etna IV.ECPN..HHZ, June 2, 2025)",
+      "data_file": "results/etna_generalization.csv"
+    },
+    {
+      "type": "procedural_visualization",
+      "engine": "Python 3 + numpy + pandas + matplotlib + PIL + ffmpeg",
+      "description": "100% procedural 1080x1920 30fps dark-blueprint wireframe-blue 3D caldera/plume geometry and real-data GOES-18, HV.RIMD, and NEXRAD PHWA time-series plots; zero generative AI b-roll"
+    },
+    {
+      "type": "narration_tts",
+      "provider": "Gemini TTS (plain deadpan Charon, no --style override, -16 LUFS)",
+      "script": "video/script.md"
+    }
+  ]
+}

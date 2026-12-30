@@ -1,0 +1,5 @@
+A viral post claimed Kilauea shot 650-foot lava fountains on Dec 28. I checked USGS updates and they revised them up 36% to 885 feet.
+
+I also tested whether open public sensors can catch Kilauea eruptions hours before they blow across 20 eruptions and 20 quiet days in 2026:
+
+Naive shaking loudness and infrasound fail before onset (coin flips). Pairing one summit seismometer's frequency ratio with NOAA's weather satellite heat sensor caught 20 of 20 eruptions with zero false alarms and a 3.4-hour median warning, catching Episode 59 two hours and 45 minutes early.

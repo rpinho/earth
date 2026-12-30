@@ -1,0 +1,4 @@
+Code, primary data, and Zenodo DOI (10.5281/zenodo.25775700):
+https://github.com/rpinho/earth/tree/main/volcano_multimodality_kilauea_2026
+
+Causal LOPO-CV AUROC: 2-sensor 1.000 vs RSAM 0.525, infrasound 0.503. NEXRAD 68.5 dBZ. Etna ramp: 6.5h early.

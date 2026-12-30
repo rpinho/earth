@@ -1,0 +1,32 @@
+{
+  "topic": "Kilauea volcano Episode 59 lava fountains and USGS eruption sensor monitoring",
+  "scraped_via": "grok-ask (Dec 30, 2026)",
+  "tone_notes": "Viral Kilauea posts lead immediately with concrete eruption measurements (fountain height in feet, plume altitude, duration, effusion rate) and USGS primary figures; USGS official posts are crisp, factual, and matter-of-fact without hype.",
+  "draft_slop_score": 1.0,
+  "vo_slop_score": 1.0,
+  "reply_slop_scores": [
+    1.0
+  ],
+  "visual_slop_score": 1.0,
+  "visual_readability_pass": true,
+  "benchmarks": [
+    {
+      "handle": "@KaptanHindustan",
+      "url": "https://x.com/KaptanHindustan/status/2137893343564792129",
+      "text": "650 FOOT WALLS OF MOLTEN LAVA! Kilauea just unleashed its most powerful fountaining episode yet! Hawaii's Kilauea Volcano erupted spectacularly on December 28, as Episode 59 sent enormous fountains of glowing molten lava approximately 650 feet (200 metres) into the sky! And the latest USGS figures are extraordinary: 650 feet max fountain height, 1,580 cubic metres per second peak lava output, 23,000 feet plume, 6.2 million cubic metres total lava, 2 hours duration.",
+      "slop_score": 6.5
+    },
+    {
+      "handle": "@USGSVolcanoes",
+      "url": "https://x.com/USGSVolcanoes/status/2137671838670999653",
+      "text": "Kilauea summit eruption episode 59 summary: Episode 59 lava fountaining began at 6:15 a.m. HST on December 28 after about 12 hours of intermittent overflows from the southwest vent. The episode ended after only 2 hours, with the lava fountain reaching a maximum height of about 660 feet (200 meters) at around 7:45 a.m. An estimated 8.1 million cubic yards (6.2 million cubic meters) of lava erupted in total.",
+      "slop_score": 1.0
+    },
+    {
+      "handle": "@USGSVolcanoes",
+      "url": "https://x.com/USGSVolcanoes/status/2124976228629385330",
+      "text": "Another lava fountaining episode at the summit of Kilauea, in Hawai'i Volcanoes National Park: Lava fountained from the north vent for six hours on November 23, 2026, between 12:15 and 6:00 a.m. Hawaii Standard Time. The fountain reached about 650 feet (200 meters) high. The eruptive plume rose to 16,500 feet (5,000 meters) above sea level.",
+      "slop_score": 1.0
+    }
+  ]
+}
