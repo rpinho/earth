@@ -1,8 +1,8 @@
 {
-  "asset": "kilauea_ep59_9x16_v1.mp4",
+  "asset": "kilauea_ep59_9x16_v2.mp4",
   "ai_broll": false,
   "ai_broll_used": false,
-  "cross_lab_referee": "Claude Opus 5.6 + GPT-6.3 Astra (dual blind ACCEPT)",
+  "cross_lab_referee": "Claude Opus 5.6 + GPT-6.3 Astra (dual blind scientific ACCEPT + blind editorial EDITORIAL_PASS)",
   "sources": [
     {
       "type": "primary_usgs_notices",
@@ -10,7 +10,7 @@
       "notices": [
         "DOI-USGS-HVO-2026-12-28T06:23:32+00:00 (Precursory VAN 2026/H594)",
         "DOI-USGS-HVO-2026-12-28T18:46:03+00:00 (Episode 59 Status Report)",
-        "DOI-USGS-HVO-2026-12-29T18:43:47+00:00 (Daily Update revising fountains 650 -> 885 ft)"
+        "DOI-USGS-HVO-2026-12-29T18:43:47+00:00 (Daily Update revising fountains to 885 ft / 270 m; verified latest via live HANS API Dec 30, 2026)"
       ]
     },
     {
@@ -30,14 +30,9 @@
       "data_file": "results/nexrad_phwa_ep59.csv"
     },
     {
-      "type": "primary_cross_volcano_seismic",
-      "provider": "INGV FDSN (Mount Etna IV.ECPN..HHZ, June 2, 2025)",
-      "data_file": "results/etna_generalization.csv"
-    },
-    {
       "type": "procedural_visualization",
-      "engine": "Python 3 + numpy + pandas + matplotlib + PIL + ffmpeg",
-      "description": "100% procedural 1080x1920 30fps dark-blueprint wireframe-blue 3D caldera/plume geometry and real-data GOES-18, HV.RIMD, and NEXRAD PHWA time-series plots; zero generative AI b-roll"
+      "engine": "Python 3 + numpy + pandas + PIL + ffmpeg",
+      "description": "100% procedural 1080x1920 30fps dark-blueprint wireframe-blue 3D caldera/fountain geometry and real-data ELI5 plain-English telemetry plots; zero generative AI b-roll"
     },
     {
       "type": "narration_tts",

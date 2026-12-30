@@ -1,5 +1,9 @@
-A viral post claimed Kilauea shot 650-foot lava fountains on Dec 28. I checked USGS updates and they revised them up 36% to 885 feet.
+Hawaii's Kilauea volcano just blasted molten lava 885 feet high, taller than a 70-story skyscraper. I checked free public sensor data afterward and found two signals that would have flagged Monday's tall fountain 2 hours 45 minutes before it began.
 
-I also tested whether open public sensors can catch Kilauea eruptions hours before they blow across 20 eruptions and 20 quiet days in 2026:
+Small lava flows often ooze inside Kilauea's crater hours before a tall fountain erupts. A weather satellite's heat camera spots those small flows while the ground's hum climbs in pitch.
 
-Naive shaking loudness and infrasound fail before onset (coin flips). Pairing one summit seismometer's frequency ratio with NOAA's weather satellite heat sensor caught 20 of 20 eruptions with zero false alarms and a 3.4-hour median warning, catching Episode 59 two hours and 45 minutes early.
+Why it matters: many active volcanoes have a single public ground sensor and satellite coverage, but no round-the-clock human observatory. A free automatic alert could give crews time to clear trails and close roads before falling volcanic rock endangers visitors.
+
+I set the alert rule on Kilauea's first 15 tall fountains and 15 calm days of 2026, then replayed the final 5 tall fountains (including Monday's) and 5 separate calm days it had never seen. It flagged all 5 fountains at least 1 hour 45 minutes early and stayed silent on all 5 calm days. Measuring how hard the ground shakes alone gave no early warning.
+
+USGS scientists issued a human watch hours earlier than my rule at Kilauea, and five selected calm days cannot prove how often a nonstop alarm would cry wolf. This five-fountain replay is promising early evidence; the real test is running it live and at other volcanoes.
