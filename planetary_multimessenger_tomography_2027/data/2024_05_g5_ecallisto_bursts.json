@@ -1,0 +1,129 @@
+{
+  "storm_id": "2024_05_g5",
+  "flare_hint_utc": "2024-05-10T06:54:00Z",
+  "burst_slot_utc": "2024-05-10T06:45:00Z",
+  "baseline_slot_utc": "2024-05-10T06:00:00Z",
+  "stations_evaluated": 12,
+  "detections": [
+    {
+      "station_key": "AUSTRIA-UNIGRAZ_01",
+      "instrument": "AUSTRIA-UNIGRAZ",
+      "burst_file": "AUSTRIA-UNIGRAZ_20240510_064502_01.fit.gz",
+      "baseline_file": "AUSTRIA-UNIGRAZ_20240510_060001_01.fit.gz",
+      "n_valid_channels": 186,
+      "peak_snr_sigma": 310.13,
+      "peak_utc": "2024-05-10T06:45:22Z",
+      "offset_from_flare_hint_min": -8.63
+    },
+    {
+      "station_key": "GLASGOW_01",
+      "instrument": "GLASGOW",
+      "burst_file": "GLASGOW_20240510_064500_01.fit.gz",
+      "baseline_file": "GLASGOW_20240510_060000_01.fit.gz",
+      "n_valid_channels": 54,
+      "peak_snr_sigma": 147.44,
+      "peak_utc": "2024-05-10T06:45:57Z",
+      "offset_from_flare_hint_min": -8.04
+    },
+    {
+      "station_key": "HUMAIN_59",
+      "instrument": "HUMAIN",
+      "burst_file": "HUMAIN_20240510_064500_59.fit.gz",
+      "baseline_file": "HUMAIN_20240510_060000_59.fit.gz",
+      "n_valid_channels": 53,
+      "peak_snr_sigma": 114.07,
+      "peak_utc": "2024-05-10T06:45:15Z",
+      "offset_from_flare_hint_min": -8.74
+    },
+    {
+      "station_key": "KASI_59",
+      "instrument": "KASI",
+      "burst_file": "KASI_20240510_064507_59.fit.gz",
+      "baseline_file": "KASI_20240510_060007_59.fit.gz",
+      "n_valid_channels": 68,
+      "peak_snr_sigma": 114.0,
+      "peak_utc": "2024-05-10T06:45:09Z",
+      "offset_from_flare_hint_min": -8.85
+    },
+    {
+      "station_key": "AUSTRIA-OE3FLB_55",
+      "instrument": "AUSTRIA-OE3FLB",
+      "burst_file": "AUSTRIA-OE3FLB_20240510_064500_55.fit.gz",
+      "baseline_file": "AUSTRIA-OE3FLB_20240510_060000_55.fit.gz",
+      "n_valid_channels": 125,
+      "peak_snr_sigma": 56.44,
+      "peak_utc": "2024-05-10T06:49:05Z",
+      "offset_from_flare_hint_min": -4.91
+    },
+    {
+      "station_key": "MRO_61",
+      "instrument": "MRO",
+      "burst_file": "MRO_20240510_064500_61.fit.gz",
+      "baseline_file": "MRO_20240510_060000_61.fit.gz",
+      "n_valid_channels": 200,
+      "peak_snr_sigma": 51.56,
+      "peak_utc": "2024-05-10T06:45:14Z",
+      "offset_from_flare_hint_min": -8.75
+    },
+    {
+      "station_key": "AUSTRIA-OE3FLB_57",
+      "instrument": "AUSTRIA-OE3FLB",
+      "burst_file": "AUSTRIA-OE3FLB_20240510_064502_57.fit.gz",
+      "baseline_file": "AUSTRIA-OE3FLB_20240510_060001_57.fit.gz",
+      "n_valid_channels": 155,
+      "peak_snr_sigma": 43.99,
+      "peak_utc": "2024-05-10T06:49:03Z",
+      "offset_from_flare_hint_min": -4.94
+    },
+    {
+      "station_key": "MRO_59",
+      "instrument": "MRO",
+      "burst_file": "MRO_20240510_064500_59.fit.gz",
+      "baseline_file": "MRO_20240510_060000_59.fit.gz",
+      "n_valid_channels": 164,
+      "peak_snr_sigma": 21.52,
+      "peak_utc": "2024-05-10T06:45:02Z",
+      "offset_from_flare_hint_min": -8.97
+    },
+    {
+      "station_key": "AUSTRIA-UNIGRAZ_02",
+      "instrument": "AUSTRIA-UNIGRAZ",
+      "burst_file": "AUSTRIA-UNIGRAZ_20240510_064502_02.fit.gz",
+      "baseline_file": "AUSTRIA-UNIGRAZ_20240510_060001_02.fit.gz",
+      "n_valid_channels": 193,
+      "peak_snr_sigma": 13.59,
+      "peak_utc": "2024-05-10T06:45:22Z",
+      "offset_from_flare_hint_min": -8.62
+    },
+    {
+      "station_key": "ALMATY_58",
+      "instrument": "ALMATY",
+      "burst_file": "ALMATY_20240510_064500_58.fit.gz",
+      "baseline_file": "ALMATY_20240510_060000_58.fit.gz",
+      "n_valid_channels": 200,
+      "peak_snr_sigma": 13.0,
+      "peak_utc": "2024-05-10T06:45:02Z",
+      "offset_from_flare_hint_min": -8.97
+    },
+    {
+      "station_key": "ALMATY_59",
+      "instrument": "ALMATY",
+      "burst_file": "ALMATY_20240510_064500_59.fit.gz",
+      "baseline_file": "ALMATY_20240510_060000_59.fit.gz",
+      "n_valid_channels": 57,
+      "peak_snr_sigma": 5.94,
+      "peak_utc": "2024-05-10T06:52:16Z",
+      "offset_from_flare_hint_min": -1.73
+    },
+    {
+      "station_key": "MRO_60",
+      "instrument": "MRO",
+      "burst_file": "MRO_20240510_064500_60.fit.gz",
+      "baseline_file": "MRO_20240510_060000_60.fit.gz",
+      "n_valid_channels": 163,
+      "peak_snr_sigma": 3.8,
+      "peak_utc": "2024-05-10T06:45:15Z",
+      "offset_from_flare_hint_min": -8.75
+    }
+  ]
+}

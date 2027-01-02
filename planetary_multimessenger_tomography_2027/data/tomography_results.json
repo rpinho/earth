@@ -1,0 +1,1687 @@
+{
+  "study": "Planetary Multi-Messenger Solar-Ionosphere-Ground Tomography (2024-2025)",
+  "networks": [
+    "NOAA GOES-16 XRS L2 (1-min solar X-ray irradiance)",
+    "e-CALLISTO Global Solar Radio Spectrometer Network (raw FITS)",
+    "NASA SPDF High-Resolution OMNI 1-min (L1 solar wind, IMF Bz, SYM-H)",
+    "NMDB Neutron Monitor Database (10-min cosmic rays, 6 rigidity stations)",
+    "INTERMAGNET HAPI 3.1 (1-min vector magnetometers, 12 global observatories)"
+  ],
+  "n_storms": 4,
+  "cross_storm_summary": {
+    "median_Ey_to_SYMH_lag_min": 100.0,
+    "median_SYMH_to_FD_lag_min": 165.0,
+    "median_Eq_dH_to_FD_lag_min": 215.0,
+    "mean_apparent_rigidity_gamma": 0.17,
+    "mean_icme_drag_ratio": 1.439
+  },
+  "storms": [
+    {
+      "storm_id": "2024_03_g4",
+      "name": "March 2024 G4 Storm",
+      "season": "Vernal Equinox",
+      "baseline_window_utc": [
+        "2024-03-23T19:11:00Z",
+        "2024-03-24T13:11:00Z"
+      ],
+      "baseline_min_symh_nT": -92.0,
+      "parent_flare_utc": "2024-03-23T01:33:00Z",
+      "parent_flare_xrsb_wm2": 0.0001102,
+      "parent_flare_class": "X1.1",
+      "photon_sync_flare_utc": "2024-03-23T01:33:00Z",
+      "photon_sync_flare_class": "X1.1",
+      "ecallisto_top_station": "ALASKA-ANCHORAGE",
+      "ecallisto_top_snr_sigma": 11.65,
+      "ecallisto_peak_utc": "2024-03-23T01:44:41Z",
+      "ecallisto_minus_goes_min": 11.68,
+      "l1_shock_utc": "2024-03-24T15:11:00Z",
+      "icme_transit_hours": 37.63,
+      "ballistic_transit_speed_kms": 1104.2,
+      "l1_peak_vsw_kms": 870.8,
+      "icme_drag_ratio_vtransit_over_v1au": 1.268,
+      "l1_peak_bmag_nT": 33.9,
+      "l1_min_bz_gsm_nT": -26.3,
+      "sym_h_min_nT": -174.0,
+      "sym_h_min_utc": "2024-03-24T16:21:00Z",
+      "nmdb_fd_by_station": {
+        "SOPO": {
+          "rc_gv": 0.1,
+          "baseline_cps": 268.72,
+          "peak_fd_pct": 23.87,
+          "peak_fd_utc": "2024-03-25T01:00:00Z"
+        },
+        "OULU": {
+          "rc_gv": 0.81,
+          "baseline_cps": 99.34,
+          "peak_fd_pct": 14.82,
+          "peak_fd_utc": "2024-03-24T22:50:00Z"
+        },
+        "KERG": {
+          "rc_gv": 1.14,
+          "baseline_cps": 209.15,
+          "peak_fd_pct": 13.47,
+          "peak_fd_utc": "2024-03-24T23:10:00Z"
+        },
+        "NEWK": {
+          "rc_gv": 2.4,
+          "baseline_cps": 89.97,
+          "peak_fd_pct": 14.27,
+          "peak_fd_utc": "2024-03-25T00:50:00Z"
+        },
+        "JUNG": {
+          "rc_gv": 4.49,
+          "baseline_cps": 152.59,
+          "peak_fd_pct": 11.84,
+          "peak_fd_utc": "2024-03-24T23:20:00Z"
+        },
+        "MXCO": {
+          "rc_gv": 8.28,
+          "baseline_cps": 222.26,
+          "peak_fd_pct": 11.18,
+          "peak_fd_utc": "2024-03-25T00:20:00Z"
+        }
+      },
+      "nmdb_rigidity_fit": {
+        "gamma_apparent": 0.113,
+        "r_squared": 0.8006,
+        "p_value": 0.04034,
+        "n_stations_ge_0p8gv": 5,
+        "sopo_0p10gv_fd_pct": 23.87,
+        "oulu_0p81gv_fd_pct": 14.82
+      },
+      "intermagnet_band_summary": {
+        "high_north": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 70.3,
+          "mean_min_dH_nT": -920.1,
+          "mean_max_abs_dH_nT": 932.6,
+          "mean_rms_dHdt_nT_min": 25.52,
+          "mean_p99_dHdt_nT_min": 100.13
+        },
+        "mid_north": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 50.6,
+          "mean_min_dH_nT": -275.9,
+          "mean_max_abs_dH_nT": 275.9,
+          "mean_rms_dHdt_nT_min": 4.28,
+          "mean_p99_dHdt_nT_min": 17.3
+        },
+        "equatorial": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 14.0,
+          "mean_min_dH_nT": -80.0,
+          "mean_max_abs_dH_nT": 83.7,
+          "mean_rms_dHdt_nT_min": 2.48,
+          "mean_p99_dHdt_nT_min": 10.34
+        },
+        "mid_south": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 41.0,
+          "mean_min_dH_nT": -108.6,
+          "mean_max_abs_dH_nT": 118.5,
+          "mean_rms_dHdt_nT_min": 3.6,
+          "mean_p99_dHdt_nT_min": 15.19
+        },
+        "high_south": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 76.1,
+          "mean_min_dH_nT": -906.7,
+          "mean_max_abs_dH_nT": 906.7,
+          "mean_rms_dHdt_nT_min": 17.82,
+          "mean_p99_dHdt_nT_min": 66.18
+        }
+      },
+      "hemispheric_asymmetry": {
+        "high_lat_complete_N_over_S_rms_dHdt": 1.432,
+        "high_lat_complete_N_over_S_max_abs_dH": 1.029,
+        "high_lat_4st_common_minutes": 2161,
+        "high_lat_4st_common_N_over_S_rms_dHdt": 1.432,
+        "auroral_pair_ABK_over_MAW_common_rms_dHdt": 1.766
+      },
+      "station_metrics": {
+        "abk": {
+          "name": "Abisko",
+          "lat": 68.36,
+          "lon": 18.82,
+          "mlat_dipole": 66.31,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -755.5,
+          "max_abs_dH_nT": 780.4,
+          "rms_dHdt_nT_min": 30.22,
+          "p99_abs_dHdt_nT_min": 123.99,
+          "max_abs_dHdt_nT_min": 282.04
+        },
+        "clf": {
+          "name": "Chambon-la-Foret",
+          "lat": 48.02,
+          "lon": 2.26,
+          "mlat_dipole": 49.61,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -115.1,
+          "max_abs_dH_nT": 115.1,
+          "rms_dHdt_nT_min": 3.05,
+          "p99_abs_dHdt_nT_min": 12.44,
+          "max_abs_dHdt_nT_min": 31.91
+        },
+        "cnb": {
+          "name": "Canberra",
+          "lat": -35.32,
+          "lon": 149.36,
+          "mlat_dipole": -41.95,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -79.5,
+          "max_abs_dH_nT": 109.3,
+          "rms_dHdt_nT_min": 3.88,
+          "p99_abs_dHdt_nT_min": 17.27,
+          "max_abs_dHdt_nT_min": 30.27
+        },
+        "eyr": {
+          "name": "Eyrewell",
+          "lat": -43.47,
+          "lon": 172.39,
+          "mlat_dipole": -46.75,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -106.9,
+          "max_abs_dH_nT": 106.9,
+          "rms_dHdt_nT_min": 4.95,
+          "p99_abs_dHdt_nT_min": 21.33,
+          "max_abs_dHdt_nT_min": 57.09
+        },
+        "frd": {
+          "name": "Fredericksburg",
+          "lat": 38.2,
+          "lon": -77.37,
+          "mlat_dipole": 47.46,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 0.996,
+          "complete_coverage": true,
+          "min_dH_nT": -320.7,
+          "max_abs_dH_nT": 320.7,
+          "rms_dHdt_nT_min": 3.99,
+          "p99_abs_dHdt_nT_min": 16.29,
+          "max_abs_dHdt_nT_min": 44.51
+        },
+        "gua": {
+          "name": "Guam",
+          "lat": 13.59,
+          "lon": 144.87,
+          "mlat_dipole": 6.16,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 0.999,
+          "complete_coverage": true,
+          "min_dH_nT": -90.9,
+          "max_abs_dH_nT": 98.3,
+          "rms_dHdt_nT_min": 2.98,
+          "p99_abs_dHdt_nT_min": 12.9,
+          "max_abs_dHdt_nT_min": 26.8
+        },
+        "her": {
+          "name": "Hermanus",
+          "lat": -34.43,
+          "lon": 19.23,
+          "mlat_dipole": -34.23,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -139.4,
+          "max_abs_dH_nT": 139.4,
+          "rms_dHdt_nT_min": 1.96,
+          "p99_abs_dHdt_nT_min": 6.98,
+          "max_abs_dHdt_nT_min": 20.48
+        },
+        "hon": {
+          "name": "Honolulu",
+          "lat": 21.32,
+          "lon": -158.0,
+          "mlat_dipole": 21.79,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 0.999,
+          "complete_coverage": true,
+          "min_dH_nT": -69.1,
+          "max_abs_dH_nT": 69.1,
+          "rms_dHdt_nT_min": 1.99,
+          "p99_abs_dHdt_nT_min": 7.77,
+          "max_abs_dHdt_nT_min": 21.08
+        },
+        "hrn": {
+          "name": "Hornsund",
+          "lat": 77.0,
+          "lon": 15.55,
+          "mlat_dipole": 74.3,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1084.8,
+          "max_abs_dH_nT": 1084.8,
+          "rms_dHdt_nT_min": 20.82,
+          "p99_abs_dHdt_nT_min": 76.27,
+          "max_abs_dHdt_nT_min": 154.05
+        },
+        "maw": {
+          "name": "Mawson",
+          "lat": -67.6,
+          "lon": 62.88,
+          "mlat_dipole": -73.01,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -917.0,
+          "max_abs_dH_nT": 917.0,
+          "rms_dHdt_nT_min": 17.11,
+          "p99_abs_dHdt_nT_min": 61.47,
+          "max_abs_dHdt_nT_min": 132.63
+        },
+        "ott": {
+          "name": "Ottawa",
+          "lat": 45.4,
+          "lon": -75.55,
+          "mlat_dipole": 54.69,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -391.9,
+          "max_abs_dH_nT": 391.9,
+          "rms_dHdt_nT_min": 5.8,
+          "p99_abs_dHdt_nT_min": 23.18,
+          "max_abs_dHdt_nT_min": 55.03
+        },
+        "sba": {
+          "name": "Scott Base",
+          "lat": -77.85,
+          "lon": 166.78,
+          "mlat_dipole": -79.12,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -896.4,
+          "max_abs_dH_nT": 896.4,
+          "rms_dHdt_nT_min": 18.53,
+          "p99_abs_dHdt_nT_min": 70.89,
+          "max_abs_dHdt_nT_min": 160.89
+        }
+      },
+      "cross_correlation_lags": {
+        "Ey_south_to_SYMH_min": {
+          "lag_min": 40.0,
+          "r_peak": 0.3684,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.0166,
+          "r_ci95_high": 0.4477,
+          "resid_phi1": 0.954,
+          "n_valid": 412
+        },
+        "Ey_south_to_Eq_dH_min": {
+          "lag_min": 280.0,
+          "r_peak": 0.3488,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.021,
+          "r_ci95_high": 0.4062,
+          "resid_phi1": 0.954,
+          "n_valid": 412
+        },
+        "Bmag_to_FD_lowRc_min": {
+          "lag_min": 60.0,
+          "r_peak": 0.7624,
+          "ci95_low_min": -180.0,
+          "ci95_high_min": 230.0,
+          "r_ci95_low": 0.3342,
+          "r_ci95_high": 0.8201,
+          "resid_phi1": 0.972,
+          "n_valid": 412
+        },
+        "SYMH_to_FD_lowRc_min": {
+          "lag_min": 210.0,
+          "r_peak": 0.7691,
+          "ci95_low_min": 139.8,
+          "ci95_high_min": 400.0,
+          "r_ci95_low": 0.3974,
+          "r_ci95_high": 0.7628,
+          "resid_phi1": 0.953,
+          "n_valid": 412
+        },
+        "Eq_dH_to_FD_lowRc_min": {
+          "lag_min": 200.0,
+          "r_peak": 0.6174,
+          "ci95_low_min": -600.0,
+          "ci95_high_min": 400.0,
+          "r_ci95_low": 0.1357,
+          "r_ci95_high": 0.6913,
+          "resid_phi1": 0.971,
+          "n_valid": 412
+        },
+        "Eq_dH_to_high_north_absdH_min": {
+          "lag_min": -250.0,
+          "r_peak": 0.4789,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": 0.0331,
+          "r_ci95_high": 0.4843,
+          "resid_phi1": 0.869,
+          "n_valid": 412
+        },
+        "Eq_dH_to_high_south_absdH_min": {
+          "lag_min": -60.0,
+          "r_peak": 0.4145,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.0327,
+          "r_ci95_high": 0.5607,
+          "resid_phi1": 0.923,
+          "n_valid": 412
+        },
+        "Eq_dH_to_mid_north_absdH_min": {
+          "lag_min": -80.0,
+          "r_peak": 0.4942,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.0561,
+          "r_ci95_high": 0.5878,
+          "resid_phi1": 0.951,
+          "n_valid": 412
+        },
+        "Eq_dH_to_mid_south_absdH_min": {
+          "lag_min": -50.0,
+          "r_peak": 0.5286,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": 0.0006,
+          "r_ci95_high": 0.6122,
+          "resid_phi1": 0.946,
+          "n_valid": 412
+        },
+        "HighNorth_to_HighSouth_absdH_min": {
+          "lag_min": 0.0,
+          "r_peak": 0.7964,
+          "ci95_low_min": -10.0,
+          "ci95_high_min": 0.0,
+          "r_ci95_low": 0.537,
+          "r_ci95_high": 0.7042,
+          "resid_phi1": 0.764,
+          "n_valid": 412
+        }
+      }
+    },
+    {
+      "storm_id": "2024_05_g5",
+      "name": "May 2024 G5 Gannon Superstorm",
+      "season": "NH Summer Approach",
+      "baseline_window_utc": [
+        "2024-05-09T21:54:00Z",
+        "2024-05-10T15:54:00Z"
+      ],
+      "baseline_min_symh_nT": -10.0,
+      "parent_flare_utc": "2024-05-09T09:13:00Z",
+      "parent_flare_xrsb_wm2": 0.0002222,
+      "parent_flare_class": "X2.2",
+      "photon_sync_flare_utc": "2024-05-10T06:54:00Z",
+      "photon_sync_flare_class": "X3.9",
+      "ecallisto_top_station": "AUSTRIA-UNIGRAZ",
+      "ecallisto_top_snr_sigma": 310.13,
+      "ecallisto_peak_utc": "2024-05-10T06:45:22Z",
+      "ecallisto_minus_goes_min": -8.63,
+      "l1_shock_utc": "2024-05-10T17:54:00Z",
+      "icme_transit_hours": 32.68,
+      "ballistic_transit_speed_kms": 1271.4,
+      "l1_peak_vsw_kms": 1025.9,
+      "icme_drag_ratio_vtransit_over_v1au": 1.239,
+      "l1_peak_bmag_nT": 70.0,
+      "l1_min_bz_gsm_nT": -47.9,
+      "sym_h_min_nT": -518.0,
+      "sym_h_min_utc": "2024-05-11T02:14:00Z",
+      "nmdb_fd_by_station": {
+        "SOPO": {
+          "rc_gv": 0.1,
+          "baseline_cps": 269.03,
+          "peak_fd_pct": 14.59,
+          "peak_fd_utc": "2024-05-11T00:00:00Z"
+        },
+        "OULU": {
+          "rc_gv": 0.81,
+          "baseline_cps": 98.88,
+          "peak_fd_pct": 11.29,
+          "peak_fd_utc": "2024-05-11T00:20:00Z"
+        },
+        "KERG": {
+          "rc_gv": 1.14,
+          "baseline_cps": 208.47,
+          "peak_fd_pct": 11.64,
+          "peak_fd_utc": "2024-05-11T22:00:00Z"
+        },
+        "NEWK": {
+          "rc_gv": 2.4,
+          "baseline_cps": 89.13,
+          "peak_fd_pct": 10.51,
+          "peak_fd_utc": "2024-05-11T00:10:00Z"
+        },
+        "JUNG": {
+          "rc_gv": 4.49,
+          "baseline_cps": 151.17,
+          "peak_fd_pct": 9.36,
+          "peak_fd_utc": "2024-05-12T01:00:00Z"
+        },
+        "MXCO": {
+          "rc_gv": 8.28,
+          "baseline_cps": 220.88,
+          "peak_fd_pct": 8.13,
+          "peak_fd_utc": "2024-05-11T00:10:00Z"
+        }
+      },
+      "nmdb_rigidity_fit": {
+        "gamma_apparent": 0.148,
+        "r_squared": 0.926,
+        "p_value": 0.00873,
+        "n_stations_ge_0p8gv": 5,
+        "sopo_0p10gv_fd_pct": 14.59,
+        "oulu_0p81gv_fd_pct": 11.29
+      },
+      "intermagnet_band_summary": {
+        "high_north": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 70.3,
+          "mean_min_dH_nT": -1193.9,
+          "mean_max_abs_dH_nT": 1237.9,
+          "mean_rms_dHdt_nT_min": 45.39,
+          "mean_p99_dHdt_nT_min": 168.93
+        },
+        "mid_north": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 50.6,
+          "mean_min_dH_nT": -816.1,
+          "mean_max_abs_dH_nT": 816.1,
+          "mean_rms_dHdt_nT_min": 21.95,
+          "mean_p99_dHdt_nT_min": 83.88
+        },
+        "equatorial": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 14.0,
+          "mean_min_dH_nT": -494.6,
+          "mean_max_abs_dH_nT": 494.6,
+          "mean_rms_dHdt_nT_min": 6.44,
+          "mean_p99_dHdt_nT_min": 24.27
+        },
+        "mid_south": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 41.0,
+          "mean_min_dH_nT": -503.1,
+          "mean_max_abs_dH_nT": 503.1,
+          "mean_rms_dHdt_nT_min": 11.8,
+          "mean_p99_dHdt_nT_min": 41.19
+        },
+        "high_south": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 76.1,
+          "mean_min_dH_nT": -1347.3,
+          "mean_max_abs_dH_nT": 1347.3,
+          "mean_rms_dHdt_nT_min": 36.53,
+          "mean_p99_dHdt_nT_min": 133.73
+        }
+      },
+      "hemispheric_asymmetry": {
+        "high_lat_complete_N_over_S_rms_dHdt": 1.243,
+        "high_lat_complete_N_over_S_max_abs_dH": 0.919,
+        "high_lat_4st_common_minutes": 2161,
+        "high_lat_4st_common_N_over_S_rms_dHdt": 1.242,
+        "auroral_pair_ABK_over_MAW_common_rms_dHdt": 1.255
+      },
+      "station_metrics": {
+        "abk": {
+          "name": "Abisko",
+          "lat": 68.36,
+          "lon": 18.82,
+          "mlat_dipole": 66.31,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1337.1,
+          "max_abs_dH_nT": 1425.1,
+          "rms_dHdt_nT_min": 57.48,
+          "p99_abs_dHdt_nT_min": 208.27,
+          "max_abs_dHdt_nT_min": 341.2
+        },
+        "clf": {
+          "name": "Chambon-la-Foret",
+          "lat": 48.02,
+          "lon": 2.26,
+          "mlat_dipole": 49.61,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -417.1,
+          "max_abs_dH_nT": 417.1,
+          "rms_dHdt_nT_min": 8.37,
+          "p99_abs_dHdt_nT_min": 29.73,
+          "max_abs_dHdt_nT_min": 98.39
+        },
+        "cnb": {
+          "name": "Canberra",
+          "lat": -35.32,
+          "lon": 149.36,
+          "mlat_dipole": -41.95,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -502.7,
+          "max_abs_dH_nT": 502.7,
+          "rms_dHdt_nT_min": 11.41,
+          "p99_abs_dHdt_nT_min": 41.98,
+          "max_abs_dHdt_nT_min": 141.01
+        },
+        "eyr": {
+          "name": "Eyrewell",
+          "lat": -43.47,
+          "lon": 172.39,
+          "mlat_dipole": -46.75,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -618.9,
+          "max_abs_dH_nT": 618.9,
+          "rms_dHdt_nT_min": 19.56,
+          "p99_abs_dHdt_nT_min": 65.51,
+          "max_abs_dHdt_nT_min": 320.66
+        },
+        "frd": {
+          "name": "Fredericksburg",
+          "lat": 38.2,
+          "lon": -77.37,
+          "mlat_dipole": 47.46,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 0.953,
+          "complete_coverage": true,
+          "min_dH_nT": -720.5,
+          "max_abs_dH_nT": 720.5,
+          "rms_dHdt_nT_min": 16.2,
+          "p99_abs_dHdt_nT_min": 58.2,
+          "max_abs_dHdt_nT_min": 194.11
+        },
+        "gua": {
+          "name": "Guam",
+          "lat": 13.59,
+          "lon": 144.87,
+          "mlat_dipole": 6.16,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -501.9,
+          "max_abs_dH_nT": 501.9,
+          "rms_dHdt_nT_min": 7.34,
+          "p99_abs_dHdt_nT_min": 29.22,
+          "max_abs_dHdt_nT_min": 76.4
+        },
+        "her": {
+          "name": "Hermanus",
+          "lat": -34.43,
+          "lon": 19.23,
+          "mlat_dipole": -34.23,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -387.6,
+          "max_abs_dH_nT": 387.6,
+          "rms_dHdt_nT_min": 4.43,
+          "p99_abs_dHdt_nT_min": 16.07,
+          "max_abs_dHdt_nT_min": 29.3
+        },
+        "hon": {
+          "name": "Honolulu",
+          "lat": 21.32,
+          "lon": -158.0,
+          "mlat_dipole": 21.79,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -487.4,
+          "max_abs_dH_nT": 487.4,
+          "rms_dHdt_nT_min": 5.54,
+          "p99_abs_dHdt_nT_min": 19.33,
+          "max_abs_dHdt_nT_min": 87.23
+        },
+        "hrn": {
+          "name": "Hornsund",
+          "lat": 77.0,
+          "lon": 15.55,
+          "mlat_dipole": 74.3,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1050.8,
+          "max_abs_dH_nT": 1050.8,
+          "rms_dHdt_nT_min": 33.3,
+          "p99_abs_dHdt_nT_min": 129.59,
+          "max_abs_dHdt_nT_min": 213.24
+        },
+        "maw": {
+          "name": "Mawson",
+          "lat": -67.6,
+          "lon": 62.88,
+          "mlat_dipole": -73.01,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1871.7,
+          "max_abs_dH_nT": 1871.7,
+          "rms_dHdt_nT_min": 45.79,
+          "p99_abs_dHdt_nT_min": 161.62,
+          "max_abs_dHdt_nT_min": 616.26
+        },
+        "ott": {
+          "name": "Ottawa",
+          "lat": 45.4,
+          "lon": -75.55,
+          "mlat_dipole": 54.69,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1310.8,
+          "max_abs_dH_nT": 1310.8,
+          "rms_dHdt_nT_min": 41.29,
+          "p99_abs_dHdt_nT_min": 163.72,
+          "max_abs_dHdt_nT_min": 412.5
+        },
+        "sba": {
+          "name": "Scott Base",
+          "lat": -77.85,
+          "lon": 166.78,
+          "mlat_dipole": -79.12,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -822.9,
+          "max_abs_dH_nT": 822.9,
+          "rms_dHdt_nT_min": 27.28,
+          "p99_abs_dHdt_nT_min": 105.84,
+          "max_abs_dHdt_nT_min": 238.6
+        }
+      },
+      "cross_correlation_lags": {
+        "Ey_south_to_SYMH_min": {
+          "lag_min": 90.0,
+          "r_peak": 0.7414,
+          "ci95_low_min": -290.2,
+          "ci95_high_min": 140.0,
+          "r_ci95_low": 0.4301,
+          "r_ci95_high": 0.7009,
+          "resid_phi1": 0.911,
+          "n_valid": 404
+        },
+        "Ey_south_to_Eq_dH_min": {
+          "lag_min": 80.0,
+          "r_peak": 0.7425,
+          "ci95_low_min": -300.0,
+          "ci95_high_min": 110.2,
+          "r_ci95_low": 0.4221,
+          "r_ci95_high": 0.707,
+          "resid_phi1": 0.919,
+          "n_valid": 404
+        },
+        "Bmag_to_FD_lowRc_min": {
+          "lag_min": 150.0,
+          "r_peak": 0.361,
+          "ci95_low_min": -720.0,
+          "ci95_high_min": 720.0,
+          "r_ci95_low": -0.157,
+          "r_ci95_high": 0.7357,
+          "resid_phi1": 0.98,
+          "n_valid": 418
+        },
+        "SYMH_to_FD_lowRc_min": {
+          "lag_min": 120.0,
+          "r_peak": 0.6507,
+          "ci95_low_min": -720.0,
+          "ci95_high_min": 430.0,
+          "r_ci95_low": 0.2023,
+          "r_ci95_high": 0.8299,
+          "resid_phi1": 0.98,
+          "n_valid": 432
+        },
+        "Eq_dH_to_FD_lowRc_min": {
+          "lag_min": 130.0,
+          "r_peak": 0.636,
+          "ci95_low_min": -720.0,
+          "ci95_high_min": 480.2,
+          "r_ci95_low": 0.1665,
+          "r_ci95_high": 0.8265,
+          "resid_phi1": 0.98,
+          "n_valid": 432
+        },
+        "Eq_dH_to_high_north_absdH_min": {
+          "lag_min": -180.0,
+          "r_peak": 0.4593,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.0104,
+          "r_ci95_high": 0.583,
+          "resid_phi1": 0.896,
+          "n_valid": 432
+        },
+        "Eq_dH_to_high_south_absdH_min": {
+          "lag_min": -230.0,
+          "r_peak": 0.5442,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": 0.1206,
+          "r_ci95_high": 0.6145,
+          "resid_phi1": 0.879,
+          "n_valid": 432
+        },
+        "Eq_dH_to_mid_north_absdH_min": {
+          "lag_min": -70.0,
+          "r_peak": 0.8535,
+          "ci95_low_min": -170.0,
+          "ci95_high_min": 160.0,
+          "r_ci95_low": 0.6307,
+          "r_ci95_high": 0.8147,
+          "resid_phi1": 0.872,
+          "n_valid": 432
+        },
+        "Eq_dH_to_mid_south_absdH_min": {
+          "lag_min": -10.0,
+          "r_peak": 0.9139,
+          "ci95_low_min": -20.0,
+          "ci95_high_min": 160.0,
+          "r_ci95_low": 0.7613,
+          "r_ci95_high": 0.8998,
+          "resid_phi1": 0.928,
+          "n_valid": 432
+        },
+        "HighNorth_to_HighSouth_absdH_min": {
+          "lag_min": 0.0,
+          "r_peak": 0.7074,
+          "ci95_low_min": -20.0,
+          "ci95_high_min": 10.0,
+          "r_ci95_low": 0.3357,
+          "r_ci95_high": 0.5993,
+          "resid_phi1": 0.825,
+          "n_valid": 432
+        }
+      }
+    },
+    {
+      "storm_id": "2024_10_g4",
+      "name": "October 2024 G4 Severe Storm",
+      "season": "Autumnal Equinox",
+      "baseline_window_utc": [
+        "2024-10-09T19:42:00Z",
+        "2024-10-10T13:42:00Z"
+      ],
+      "baseline_min_symh_nT": -40.0,
+      "parent_flare_utc": "2024-10-09T01:56:00Z",
+      "parent_flare_xrsb_wm2": 0.0001816,
+      "parent_flare_class": "X1.8",
+      "photon_sync_flare_utc": "2024-10-09T01:56:00Z",
+      "photon_sync_flare_class": "X1.8",
+      "ecallisto_top_station": "Australia-ASSA",
+      "ecallisto_top_snr_sigma": 298.53,
+      "ecallisto_peak_utc": "2024-10-09T01:45:33Z",
+      "ecallisto_minus_goes_min": -10.45,
+      "l1_shock_utc": "2024-10-10T15:42:00Z",
+      "icme_transit_hours": 37.77,
+      "ballistic_transit_speed_kms": 1100.3,
+      "l1_peak_vsw_kms": 842.9,
+      "icme_drag_ratio_vtransit_over_v1au": 1.305,
+      "l1_peak_bmag_nT": 48.0,
+      "l1_min_bz_gsm_nT": -47.0,
+      "sym_h_min_nT": -390.0,
+      "sym_h_min_utc": "2024-10-10T23:14:00Z",
+      "nmdb_fd_by_station": {
+        "SOPO": {
+          "rc_gv": 0.1,
+          "baseline_cps": 246.86,
+          "peak_fd_pct": 11.73,
+          "peak_fd_utc": "2024-10-10T23:20:00Z"
+        },
+        "OULU": {
+          "rc_gv": 0.81,
+          "baseline_cps": 92.54,
+          "peak_fd_pct": 10.3,
+          "peak_fd_utc": "2024-10-11T01:20:00Z"
+        },
+        "KERG": {
+          "rc_gv": 1.14,
+          "baseline_cps": 196.09,
+          "peak_fd_pct": 10.3,
+          "peak_fd_utc": "2024-10-10T23:50:00Z"
+        },
+        "NEWK": {
+          "rc_gv": 2.4,
+          "baseline_cps": 83.86,
+          "peak_fd_pct": 9.72,
+          "peak_fd_utc": "2024-10-11T01:20:00Z"
+        },
+        "JUNG": {
+          "rc_gv": 4.49,
+          "baseline_cps": 140.91,
+          "peak_fd_pct": 7.92,
+          "peak_fd_utc": "2024-10-11T17:40:00Z"
+        },
+        "MXCO": {
+          "rc_gv": 8.28,
+          "baseline_cps": 207.63,
+          "peak_fd_pct": 7.1,
+          "peak_fd_utc": "2024-10-11T00:20:00Z"
+        }
+      },
+      "nmdb_rigidity_fit": {
+        "gamma_apparent": 0.17,
+        "r_squared": 0.9164,
+        "p_value": 0.01053,
+        "n_stations_ge_0p8gv": 5,
+        "sopo_0p10gv_fd_pct": 11.73,
+        "oulu_0p81gv_fd_pct": 10.3
+      },
+      "intermagnet_band_summary": {
+        "high_north": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 70.3,
+          "mean_min_dH_nT": -1151.1,
+          "mean_max_abs_dH_nT": 1151.1,
+          "mean_rms_dHdt_nT_min": 27.8,
+          "mean_p99_dHdt_nT_min": 105.97
+        },
+        "mid_north": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 50.6,
+          "mean_min_dH_nT": -429.3,
+          "mean_max_abs_dH_nT": 429.3,
+          "mean_rms_dHdt_nT_min": 10.21,
+          "mean_p99_dHdt_nT_min": 36.43
+        },
+        "equatorial": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 14.0,
+          "mean_min_dH_nT": -374.8,
+          "mean_max_abs_dH_nT": 374.8,
+          "mean_rms_dHdt_nT_min": 4.12,
+          "mean_p99_dHdt_nT_min": 12.52
+        },
+        "mid_south": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 41.0,
+          "mean_min_dH_nT": -362.7,
+          "mean_max_abs_dH_nT": 362.7,
+          "mean_rms_dHdt_nT_min": 5.68,
+          "mean_p99_dHdt_nT_min": 20.74
+        },
+        "high_south": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 76.1,
+          "mean_min_dH_nT": -890.3,
+          "mean_max_abs_dH_nT": 890.3,
+          "mean_rms_dHdt_nT_min": 17.67,
+          "mean_p99_dHdt_nT_min": 70.8
+        }
+      },
+      "hemispheric_asymmetry": {
+        "high_lat_complete_N_over_S_rms_dHdt": 1.573,
+        "high_lat_complete_N_over_S_max_abs_dH": 1.293,
+        "high_lat_4st_common_minutes": 2161,
+        "high_lat_4st_common_N_over_S_rms_dHdt": 1.572,
+        "auroral_pair_ABK_over_MAW_common_rms_dHdt": 1.962
+      },
+      "station_metrics": {
+        "abk": {
+          "name": "Abisko",
+          "lat": 68.36,
+          "lon": 18.82,
+          "mlat_dipole": 66.31,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1416.9,
+          "max_abs_dH_nT": 1416.9,
+          "rms_dHdt_nT_min": 36.07,
+          "p99_abs_dHdt_nT_min": 127.87,
+          "max_abs_dHdt_nT_min": 347.94
+        },
+        "clf": {
+          "name": "Chambon-la-Foret",
+          "lat": 48.02,
+          "lon": 2.26,
+          "mlat_dipole": 49.61,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -346.7,
+          "max_abs_dH_nT": 346.7,
+          "rms_dHdt_nT_min": 3.68,
+          "p99_abs_dHdt_nT_min": 12.29,
+          "max_abs_dHdt_nT_min": 35.74
+        },
+        "cnb": {
+          "name": "Canberra",
+          "lat": -35.32,
+          "lon": 149.36,
+          "mlat_dipole": -41.95,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -376.6,
+          "max_abs_dH_nT": 376.6,
+          "rms_dHdt_nT_min": 7.04,
+          "p99_abs_dHdt_nT_min": 25.5,
+          "max_abs_dHdt_nT_min": 128.35
+        },
+        "eyr": {
+          "name": "Eyrewell",
+          "lat": -43.47,
+          "lon": 172.39,
+          "mlat_dipole": -46.75,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -399.2,
+          "max_abs_dH_nT": 399.2,
+          "rms_dHdt_nT_min": 7.2,
+          "p99_abs_dHdt_nT_min": 27.12,
+          "max_abs_dHdt_nT_min": 117.08
+        },
+        "frd": {
+          "name": "Fredericksburg",
+          "lat": 38.2,
+          "lon": -77.37,
+          "mlat_dipole": 47.46,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -283.4,
+          "max_abs_dH_nT": 283.4,
+          "rms_dHdt_nT_min": 5.7,
+          "p99_abs_dHdt_nT_min": 20.76,
+          "max_abs_dHdt_nT_min": 78.43
+        },
+        "gua": {
+          "name": "Guam",
+          "lat": 13.59,
+          "lon": 144.87,
+          "mlat_dipole": 6.16,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -420.6,
+          "max_abs_dH_nT": 420.6,
+          "rms_dHdt_nT_min": 4.96,
+          "p99_abs_dHdt_nT_min": 16.03,
+          "max_abs_dHdt_nT_min": 94.07
+        },
+        "her": {
+          "name": "Hermanus",
+          "lat": -34.43,
+          "lon": 19.23,
+          "mlat_dipole": -34.23,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -312.3,
+          "max_abs_dH_nT": 312.3,
+          "rms_dHdt_nT_min": 2.81,
+          "p99_abs_dHdt_nT_min": 9.59,
+          "max_abs_dHdt_nT_min": 38.52
+        },
+        "hon": {
+          "name": "Honolulu",
+          "lat": 21.32,
+          "lon": -158.0,
+          "mlat_dipole": 21.79,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 0.999,
+          "complete_coverage": true,
+          "min_dH_nT": -328.9,
+          "max_abs_dH_nT": 328.9,
+          "rms_dHdt_nT_min": 3.27,
+          "p99_abs_dHdt_nT_min": 9.0,
+          "max_abs_dHdt_nT_min": 60.88
+        },
+        "hrn": {
+          "name": "Hornsund",
+          "lat": 77.0,
+          "lon": 15.55,
+          "mlat_dipole": 74.3,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -885.2,
+          "max_abs_dH_nT": 885.2,
+          "rms_dHdt_nT_min": 19.52,
+          "p99_abs_dHdt_nT_min": 84.07,
+          "max_abs_dHdt_nT_min": 142.37
+        },
+        "maw": {
+          "name": "Mawson",
+          "lat": -67.6,
+          "lon": 62.88,
+          "mlat_dipole": -73.01,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -692.8,
+          "max_abs_dH_nT": 692.8,
+          "rms_dHdt_nT_min": 18.38,
+          "p99_abs_dHdt_nT_min": 64.83,
+          "max_abs_dHdt_nT_min": 164.13
+        },
+        "ott": {
+          "name": "Ottawa",
+          "lat": 45.4,
+          "lon": -75.55,
+          "mlat_dipole": 54.69,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -657.8,
+          "max_abs_dH_nT": 657.8,
+          "rms_dHdt_nT_min": 21.25,
+          "p99_abs_dHdt_nT_min": 76.24,
+          "max_abs_dHdt_nT_min": 330.82
+        },
+        "sba": {
+          "name": "Scott Base",
+          "lat": -77.85,
+          "lon": 166.78,
+          "mlat_dipole": -79.12,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -1087.8,
+          "max_abs_dH_nT": 1087.8,
+          "rms_dHdt_nT_min": 16.97,
+          "p99_abs_dHdt_nT_min": 76.76,
+          "max_abs_dHdt_nT_min": 171.93
+        }
+      },
+      "cross_correlation_lags": {
+        "Ey_south_to_SYMH_min": {
+          "lag_min": 110.0,
+          "r_peak": 0.8357,
+          "ci95_low_min": -110.0,
+          "ci95_high_min": 210.2,
+          "r_ci95_low": 0.6121,
+          "r_ci95_high": 0.8002,
+          "resid_phi1": 0.893,
+          "n_valid": 429
+        },
+        "Ey_south_to_Eq_dH_min": {
+          "lag_min": 130.0,
+          "r_peak": 0.8523,
+          "ci95_low_min": -150.0,
+          "ci95_high_min": 230.0,
+          "r_ci95_low": 0.657,
+          "r_ci95_high": 0.817,
+          "resid_phi1": 0.882,
+          "n_valid": 429
+        },
+        "Bmag_to_FD_lowRc_min": {
+          "lag_min": 710.0,
+          "r_peak": 0.7398,
+          "ci95_low_min": -0.2,
+          "ci95_high_min": 720.0,
+          "r_ci95_low": 0.3168,
+          "r_ci95_high": 0.7943,
+          "resid_phi1": 0.978,
+          "n_valid": 432
+        },
+        "SYMH_to_FD_lowRc_min": {
+          "lag_min": 310.0,
+          "r_peak": 0.8411,
+          "ci95_low_min": -130.0,
+          "ci95_high_min": 580.0,
+          "r_ci95_low": 0.5536,
+          "r_ci95_high": 0.872,
+          "resid_phi1": 0.964,
+          "n_valid": 432
+        },
+        "Eq_dH_to_FD_lowRc_min": {
+          "lag_min": 290.0,
+          "r_peak": 0.7965,
+          "ci95_low_min": -300.0,
+          "ci95_high_min": 630.0,
+          "r_ci95_low": 0.4638,
+          "r_ci95_high": 0.8554,
+          "resid_phi1": 0.967,
+          "n_valid": 432
+        },
+        "Eq_dH_to_high_north_absdH_min": {
+          "lag_min": -360.0,
+          "r_peak": 0.6759,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 110.0,
+          "r_ci95_low": 0.2901,
+          "r_ci95_high": 0.6502,
+          "resid_phi1": 0.841,
+          "n_valid": 432
+        },
+        "Eq_dH_to_high_south_absdH_min": {
+          "lag_min": -360.0,
+          "r_peak": 0.7435,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 90.2,
+          "r_ci95_low": 0.3786,
+          "r_ci95_high": 0.7506,
+          "resid_phi1": 0.894,
+          "n_valid": 432
+        },
+        "Eq_dH_to_mid_north_absdH_min": {
+          "lag_min": -120.0,
+          "r_peak": 0.8985,
+          "ci95_low_min": -340.0,
+          "ci95_high_min": -10.0,
+          "r_ci95_low": 0.7651,
+          "r_ci95_high": 0.8627,
+          "resid_phi1": 0.836,
+          "n_valid": 432
+        },
+        "Eq_dH_to_mid_south_absdH_min": {
+          "lag_min": -80.0,
+          "r_peak": 0.9084,
+          "ci95_low_min": -160.0,
+          "ci95_high_min": 20.0,
+          "r_ci95_low": 0.7693,
+          "r_ci95_high": 0.8946,
+          "resid_phi1": 0.917,
+          "n_valid": 432
+        },
+        "HighNorth_to_HighSouth_absdH_min": {
+          "lag_min": 0.0,
+          "r_peak": 0.6221,
+          "ci95_low_min": -320.0,
+          "ci95_high_min": 350.0,
+          "r_ci95_low": 0.2661,
+          "r_ci95_high": 0.5605,
+          "resid_phi1": 0.887,
+          "n_valid": 432
+        }
+      }
+    },
+    {
+      "storm_id": "2025_01_g4",
+      "name": "New Year 2025 G4 Storm",
+      "season": "SH Summer Solstice",
+      "baseline_window_utc": [
+        "2024-12-30T21:10:00Z",
+        "2024-12-31T15:10:00Z"
+      ],
+      "baseline_min_symh_nT": -10.0,
+      "parent_flare_utc": "2024-12-30T04:14:00Z",
+      "parent_flare_xrsb_wm2": 0.0001601,
+      "parent_flare_class": "X1.6",
+      "photon_sync_flare_utc": "2024-12-29T07:17:00Z",
+      "photon_sync_flare_class": "X1.1",
+      "ecallisto_top_station": "AUSTRIA-UNIGRAZ",
+      "ecallisto_top_snr_sigma": 12.4,
+      "ecallisto_peak_utc": "2024-12-29T07:27:49Z",
+      "ecallisto_minus_goes_min": 10.82,
+      "l1_shock_utc": "2024-12-31T17:10:00Z",
+      "icme_transit_hours": 36.93,
+      "ballistic_transit_speed_kms": 1125.1,
+      "l1_peak_vsw_kms": 578.8,
+      "icme_drag_ratio_vtransit_over_v1au": 1.944,
+      "l1_peak_bmag_nT": 26.2,
+      "l1_min_bz_gsm_nT": -23.1,
+      "sym_h_min_nT": -239.0,
+      "sym_h_min_utc": "2025-01-01T16:40:00Z",
+      "nmdb_fd_by_station": {
+        "SOPO": {
+          "rc_gv": 0.1,
+          "baseline_cps": 249.44,
+          "peak_fd_pct": 5.36,
+          "peak_fd_utc": "2025-01-01T22:10:00Z"
+        },
+        "OULU": {
+          "rc_gv": 0.81,
+          "baseline_cps": 93.84,
+          "peak_fd_pct": 4.71,
+          "peak_fd_utc": "2025-01-01T17:30:00Z"
+        },
+        "KERG": {
+          "rc_gv": 1.14,
+          "baseline_cps": 198.2,
+          "peak_fd_pct": 4.3,
+          "peak_fd_utc": "2025-01-02T14:30:00Z"
+        },
+        "NEWK": {
+          "rc_gv": 2.4,
+          "baseline_cps": 84.71,
+          "peak_fd_pct": 3.92,
+          "peak_fd_utc": "2025-01-03T00:50:00Z"
+        },
+        "JUNG": {
+          "rc_gv": 4.49,
+          "baseline_cps": 142.69,
+          "peak_fd_pct": 3.73,
+          "peak_fd_utc": "2025-01-03T01:10:00Z"
+        },
+        "MXCO": {
+          "rc_gv": 8.28,
+          "baseline_cps": 209.75,
+          "peak_fd_pct": 2.39,
+          "peak_fd_utc": "2025-01-03T00:50:00Z"
+        }
+      },
+      "nmdb_rigidity_fit": {
+        "gamma_apparent": 0.249,
+        "r_squared": 0.8229,
+        "p_value": 0.03348,
+        "n_stations_ge_0p8gv": 5,
+        "sopo_0p10gv_fd_pct": 5.36,
+        "oulu_0p81gv_fd_pct": 4.71
+      },
+      "intermagnet_band_summary": {
+        "high_north": {
+          "n_complete_stations": 2,
+          "mean_abs_mlat": 70.3,
+          "mean_min_dH_nT": -1312.5,
+          "mean_max_abs_dH_nT": 1312.5,
+          "mean_rms_dHdt_nT_min": 20.11,
+          "mean_p99_dHdt_nT_min": 74.86
+        },
+        "mid_north": {
+          "n_complete_stations": 1,
+          "mean_abs_mlat": 49.6,
+          "mean_min_dH_nT": -254.6,
+          "mean_max_abs_dH_nT": 254.6,
+          "mean_rms_dHdt_nT_min": 2.31,
+          "mean_p99_dHdt_nT_min": 8.41
+        },
+        "equatorial": {
+          "n_complete_stations": 1,
+          "mean_abs_mlat": 6.2,
+          "mean_min_dH_nT": -281.3,
+          "mean_max_abs_dH_nT": 281.3,
+          "mean_rms_dHdt_nT_min": 1.78,
+          "mean_p99_dHdt_nT_min": 6.7
+        },
+        "mid_south": {
+          "n_complete_stations": 3,
+          "mean_abs_mlat": 41.0,
+          "mean_min_dH_nT": -255.5,
+          "mean_max_abs_dH_nT": 255.5,
+          "mean_rms_dHdt_nT_min": 3.27,
+          "mean_p99_dHdt_nT_min": 12.89
+        },
+        "high_south": {
+          "n_complete_stations": 1,
+          "mean_abs_mlat": 79.1,
+          "mean_min_dH_nT": -771.8,
+          "mean_max_abs_dH_nT": 771.8,
+          "mean_rms_dHdt_nT_min": 13.42,
+          "mean_p99_dHdt_nT_min": 52.19
+        }
+      },
+      "hemispheric_asymmetry": {
+        "high_lat_complete_N_over_S_rms_dHdt": 1.499,
+        "high_lat_complete_N_over_S_max_abs_dH": 1.701,
+        "high_lat_4st_common_minutes": 410,
+        "high_lat_4st_common_N_over_S_rms_dHdt": 1.245,
+        "auroral_pair_ABK_over_MAW_common_rms_dHdt": 2.736
+      },
+      "station_metrics": {
+        "abk": {
+          "name": "Abisko",
+          "lat": 68.36,
+          "lon": 18.82,
+          "mlat_dipole": 66.31,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -2009.7,
+          "max_abs_dH_nT": 2009.7,
+          "rms_dHdt_nT_min": 30.1,
+          "p99_abs_dHdt_nT_min": 103.69,
+          "max_abs_dHdt_nT_min": 414.48
+        },
+        "clf": {
+          "name": "Chambon-la-Foret",
+          "lat": 48.02,
+          "lon": 2.26,
+          "mlat_dipole": 49.61,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -254.6,
+          "max_abs_dH_nT": 254.6,
+          "rms_dHdt_nT_min": 2.31,
+          "p99_abs_dHdt_nT_min": 8.41,
+          "max_abs_dHdt_nT_min": 23.33
+        },
+        "cnb": {
+          "name": "Canberra",
+          "lat": -35.32,
+          "lon": 149.36,
+          "mlat_dipole": -41.95,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -216.4,
+          "max_abs_dH_nT": 216.4,
+          "rms_dHdt_nT_min": 3.33,
+          "p99_abs_dHdt_nT_min": 12.3,
+          "max_abs_dHdt_nT_min": 21.8
+        },
+        "eyr": {
+          "name": "Eyrewell",
+          "lat": -43.47,
+          "lon": 172.39,
+          "mlat_dipole": -46.75,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -311.5,
+          "max_abs_dH_nT": 311.5,
+          "rms_dHdt_nT_min": 4.29,
+          "p99_abs_dHdt_nT_min": 18.15,
+          "max_abs_dHdt_nT_min": 42.62
+        },
+        "frd": {
+          "name": "Fredericksburg",
+          "lat": 38.2,
+          "lon": -77.37,
+          "mlat_dipole": 47.46,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 0.184,
+          "complete_coverage": false,
+          "min_dH_nT": -54.9,
+          "max_abs_dH_nT": 54.9,
+          "rms_dHdt_nT_min": 1.11,
+          "p99_abs_dHdt_nT_min": 3.48,
+          "max_abs_dHdt_nT_min": 4.3
+        },
+        "gua": {
+          "name": "Guam",
+          "lat": 13.59,
+          "lon": 144.87,
+          "mlat_dipole": 6.16,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 0.996,
+          "complete_coverage": true,
+          "min_dH_nT": -281.3,
+          "max_abs_dH_nT": 281.3,
+          "rms_dHdt_nT_min": 1.78,
+          "p99_abs_dHdt_nT_min": 6.7,
+          "max_abs_dHdt_nT_min": 13.18
+        },
+        "her": {
+          "name": "Hermanus",
+          "lat": -34.43,
+          "lon": 19.23,
+          "mlat_dipole": -34.23,
+          "band": "mid_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -238.7,
+          "max_abs_dH_nT": 238.7,
+          "rms_dHdt_nT_min": 2.19,
+          "p99_abs_dHdt_nT_min": 8.23,
+          "max_abs_dHdt_nT_min": 20.2
+        },
+        "hon": {
+          "name": "Honolulu",
+          "lat": 21.32,
+          "lon": -158.0,
+          "mlat_dipole": 21.79,
+          "band": "equatorial",
+          "hemi": "N",
+          "coverage_frac": 0.19,
+          "complete_coverage": false,
+          "min_dH_nT": -14.3,
+          "max_abs_dH_nT": 44.5,
+          "rms_dHdt_nT_min": 0.67,
+          "p99_abs_dHdt_nT_min": 1.82,
+          "max_abs_dHdt_nT_min": 3.37
+        },
+        "hrn": {
+          "name": "Hornsund",
+          "lat": 77.0,
+          "lon": 15.55,
+          "mlat_dipole": 74.3,
+          "band": "high_north",
+          "hemi": "N",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -615.3,
+          "max_abs_dH_nT": 615.3,
+          "rms_dHdt_nT_min": 10.12,
+          "p99_abs_dHdt_nT_min": 46.02,
+          "max_abs_dHdt_nT_min": 76.82
+        },
+        "maw": {
+          "name": "Mawson",
+          "lat": -67.6,
+          "lon": 62.88,
+          "mlat_dipole": -73.01,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 0.19,
+          "complete_coverage": false,
+          "min_dH_nT": -117.0,
+          "max_abs_dH_nT": 117.0,
+          "rms_dHdt_nT_min": 5.32,
+          "p99_abs_dHdt_nT_min": 14.58,
+          "max_abs_dHdt_nT_min": 21.18
+        },
+        "ott": {
+          "name": "Ottawa",
+          "lat": 45.4,
+          "lon": -75.55,
+          "mlat_dipole": 54.69,
+          "band": "mid_north",
+          "hemi": "N",
+          "coverage_frac": 0.19,
+          "complete_coverage": false,
+          "min_dH_nT": -53.3,
+          "max_abs_dH_nT": 53.3,
+          "rms_dHdt_nT_min": 1.55,
+          "p99_abs_dHdt_nT_min": 4.83,
+          "max_abs_dHdt_nT_min": 6.89
+        },
+        "sba": {
+          "name": "Scott Base",
+          "lat": -77.85,
+          "lon": 166.78,
+          "mlat_dipole": -79.12,
+          "band": "high_south",
+          "hemi": "S",
+          "coverage_frac": 1.0,
+          "complete_coverage": true,
+          "min_dH_nT": -771.8,
+          "max_abs_dH_nT": 771.8,
+          "rms_dHdt_nT_min": 13.42,
+          "p99_abs_dHdt_nT_min": 52.19,
+          "max_abs_dHdt_nT_min": 122.64
+        }
+      },
+      "cross_correlation_lags": {
+        "Ey_south_to_SYMH_min": {
+          "lag_min": 150.0,
+          "r_peak": 0.6445,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 270.0,
+          "r_ci95_low": 0.1424,
+          "r_ci95_high": 0.7173,
+          "resid_phi1": 0.965,
+          "n_valid": 431
+        },
+        "Ey_south_to_Eq_dH_min": {
+          "lag_min": 100.0,
+          "r_peak": 0.7084,
+          "ci95_low_min": -220.2,
+          "ci95_high_min": 220.2,
+          "r_ci95_low": 0.2857,
+          "r_ci95_high": 0.736,
+          "resid_phi1": 0.951,
+          "n_valid": 431
+        },
+        "Bmag_to_FD_lowRc_min": {
+          "lag_min": 300.0,
+          "r_peak": 0.203,
+          "ci95_low_min": -720.0,
+          "ci95_high_min": 720.0,
+          "r_ci95_low": -0.1625,
+          "r_ci95_high": 0.6776,
+          "resid_phi1": 0.969,
+          "n_valid": 433
+        },
+        "SYMH_to_FD_lowRc_min": {
+          "lag_min": 20.0,
+          "r_peak": 0.7685,
+          "ci95_low_min": -710.2,
+          "ci95_high_min": 320.0,
+          "r_ci95_low": 0.4516,
+          "r_ci95_high": 0.806,
+          "resid_phi1": 0.927,
+          "n_valid": 433
+        },
+        "Eq_dH_to_FD_lowRc_min": {
+          "lag_min": 230.0,
+          "r_peak": 0.7071,
+          "ci95_low_min": -720.0,
+          "ci95_high_min": 720.0,
+          "r_ci95_low": 0.324,
+          "r_ci95_high": 0.7806,
+          "resid_phi1": 0.938,
+          "n_valid": 433
+        },
+        "Eq_dH_to_high_north_absdH_min": {
+          "lag_min": 70.0,
+          "r_peak": 0.3969,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.1373,
+          "r_ci95_high": 0.5461,
+          "resid_phi1": 0.876,
+          "n_valid": 433
+        },
+        "Eq_dH_to_high_south_absdH_min": {
+          "lag_min": 70.0,
+          "r_peak": -0.1034,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.2373,
+          "r_ci95_high": 0.5703,
+          "resid_phi1": 0.953,
+          "n_valid": 433
+        },
+        "Eq_dH_to_mid_north_absdH_min": {
+          "lag_min": 70.0,
+          "r_peak": 0.8991,
+          "ci95_low_min": -10.0,
+          "ci95_high_min": 140.0,
+          "r_ci95_low": 0.7259,
+          "r_ci95_high": 0.8896,
+          "resid_phi1": 0.941,
+          "n_valid": 433
+        },
+        "Eq_dH_to_mid_south_absdH_min": {
+          "lag_min": 100.0,
+          "r_peak": 0.8572,
+          "ci95_low_min": -60.0,
+          "ci95_high_min": 190.0,
+          "r_ci95_low": 0.6279,
+          "r_ci95_high": 0.8533,
+          "resid_phi1": 0.941,
+          "n_valid": 433
+        },
+        "HighNorth_to_HighSouth_absdH_min": {
+          "lag_min": 0.0,
+          "r_peak": 0.3845,
+          "ci95_low_min": -360.0,
+          "ci95_high_min": 360.0,
+          "r_ci95_low": -0.0114,
+          "r_ci95_high": 0.4614,
+          "resid_phi1": 0.948,
+          "n_valid": 433
+        }
+      }
+    }
+  ],
+  "synthetic_injection_recovery": {
+    "n_injection_trials": 200,
+    "ar1_phi": 0.9,
+    "overall_mean_bias_min": -1.5,
+    "overall_rmse_min": 45.2,
+    "overall_ci95_coverage": 0.985,
+    "per_lag_recovery": {
+      "-180m": {
+        "mean_bias_min": 2.5,
+        "rmse_min": 32.94,
+        "ci95_coverage": 1.0
+      },
+      "-90m": {
+        "mean_bias_min": 3.75,
+        "rmse_min": 47.57,
+        "ci95_coverage": 0.975
+      },
+      "+0m": {
+        "mean_bias_min": -9.75,
+        "rmse_min": 41.92,
+        "ci95_coverage": 1.0
+      },
+      "+90m": {
+        "mean_bias_min": 8.0,
+        "rmse_min": 50.45,
+        "ci95_coverage": 0.975
+      },
+      "+180m": {
+        "mean_bias_min": -12.0,
+        "rmse_min": 50.65,
+        "ci95_coverage": 0.975
+      }
+    },
+    "null_n_trials": 500,
+    "null_p95_max_r": 0.3582,
+    "null_p99_max_r": 0.458,
+    "null_count_exceeding_0p65": 0,
+    "null_frac_exceeding_0p65": 0.0
+  }
+}

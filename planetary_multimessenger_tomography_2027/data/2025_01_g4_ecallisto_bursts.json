@@ -1,0 +1,129 @@
+{
+  "storm_id": "2025_01_g4",
+  "flare_hint_utc": "2024-12-29T07:18:00Z",
+  "burst_slot_utc": "2024-12-29T07:15:00Z",
+  "baseline_slot_utc": "2024-12-29T06:30:00Z",
+  "stations_evaluated": 12,
+  "detections": [
+    {
+      "station_key": "AUSTRIA-UNIGRAZ_01",
+      "instrument": "AUSTRIA-UNIGRAZ",
+      "burst_file": "AUSTRIA-UNIGRAZ_20241229_071501_01.fit.gz",
+      "baseline_file": "AUSTRIA-UNIGRAZ_20241229_063001_01.fit.gz",
+      "n_valid_channels": 188,
+      "peak_snr_sigma": 12.4,
+      "peak_utc": "2024-12-29T07:27:49Z",
+      "offset_from_flare_hint_min": 9.82
+    },
+    {
+      "station_key": "EGYPT-Alexandria_01",
+      "instrument": "EGYPT-Alexandria",
+      "burst_file": "EGYPT-Alexandria_20241229_071500_01.fit.gz",
+      "baseline_file": "EGYPT-Alexandria_20241229_063000_01.fit.gz",
+      "n_valid_channels": 185,
+      "peak_snr_sigma": 7.92,
+      "peak_utc": "2024-12-29T07:19:08Z",
+      "offset_from_flare_hint_min": 1.13
+    },
+    {
+      "station_key": "HUMAIN_59",
+      "instrument": "HUMAIN",
+      "burst_file": "HUMAIN_20241229_071500_59.fit.gz",
+      "baseline_file": "HUMAIN_20241229_063000_59.fit.gz",
+      "n_valid_channels": 84,
+      "peak_snr_sigma": 5.18,
+      "peak_utc": "2024-12-29T07:17:20Z",
+      "offset_from_flare_hint_min": -0.65
+    },
+    {
+      "station_key": "AUSTRIA-UNIGRAZ_02",
+      "instrument": "AUSTRIA-UNIGRAZ",
+      "burst_file": "AUSTRIA-UNIGRAZ_20241229_071501_02.fit.gz",
+      "baseline_file": "AUSTRIA-UNIGRAZ_20241229_063001_02.fit.gz",
+      "n_valid_channels": 193,
+      "peak_snr_sigma": 4.7,
+      "peak_utc": "2024-12-29T07:27:50Z",
+      "offset_from_flare_hint_min": 9.84
+    },
+    {
+      "station_key": "AUSTRIA-OE3FLB_55",
+      "instrument": "AUSTRIA-OE3FLB",
+      "burst_file": "AUSTRIA-OE3FLB_20241229_071500_55.fit.gz",
+      "baseline_file": "AUSTRIA-OE3FLB_20241229_063000_55.fit.gz",
+      "n_valid_channels": 37,
+      "peak_snr_sigma": 4.44,
+      "peak_utc": "2024-12-29T07:22:14Z",
+      "offset_from_flare_hint_min": 4.24
+    },
+    {
+      "station_key": "ALMATY_58",
+      "instrument": "ALMATY",
+      "burst_file": "ALMATY_20241229_071500_58.fit.gz",
+      "baseline_file": "ALMATY_20241229_063000_58.fit.gz",
+      "n_valid_channels": 199,
+      "peak_snr_sigma": 3.81,
+      "peak_utc": "2024-12-29T07:27:34Z",
+      "offset_from_flare_hint_min": 9.57
+    },
+    {
+      "station_key": "ALMATY_59",
+      "instrument": "ALMATY",
+      "burst_file": "ALMATY_20241229_071500_59.fit.gz",
+      "baseline_file": "ALMATY_20241229_063000_59.fit.gz",
+      "n_valid_channels": 62,
+      "peak_snr_sigma": 3.08,
+      "peak_utc": "2024-12-29T07:18:20Z",
+      "offset_from_flare_hint_min": 0.33
+    },
+    {
+      "station_key": "ALASKA-HAARP_63",
+      "instrument": "ALASKA-HAARP",
+      "burst_file": "ALASKA-HAARP_20241229_071500_63.fit.gz",
+      "baseline_file": "ALASKA-HAARP_20241229_063000_63.fit.gz",
+      "n_valid_channels": 86,
+      "peak_snr_sigma": 1.62,
+      "peak_utc": "2024-12-29T07:24:29Z",
+      "offset_from_flare_hint_min": 6.5
+    },
+    {
+      "station_key": "BIR_01",
+      "instrument": "BIR",
+      "burst_file": "BIR_20241229_071503_01.fit.gz",
+      "baseline_file": "BIR_20241229_063003_01.fit.gz",
+      "n_valid_channels": 64,
+      "peak_snr_sigma": 1.6,
+      "peak_utc": "2024-12-29T07:29:05Z",
+      "offset_from_flare_hint_min": 11.09
+    },
+    {
+      "station_key": "Australia-ASSA_56",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20241229_071500_56.fit.gz",
+      "baseline_file": "Australia-ASSA_20241229_063000_56.fit.gz",
+      "n_valid_channels": 83,
+      "peak_snr_sigma": 1.45,
+      "peak_utc": "2024-12-29T07:15:02Z",
+      "offset_from_flare_hint_min": -2.97
+    },
+    {
+      "station_key": "Australia-ASSA_57",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20241229_071500_57.fit.gz",
+      "baseline_file": "Australia-ASSA_20241229_063000_57.fit.gz",
+      "n_valid_channels": 120,
+      "peak_snr_sigma": 0.47,
+      "peak_utc": "2024-12-29T07:15:16Z",
+      "offset_from_flare_hint_min": -2.73
+    },
+    {
+      "station_key": "Australia-ASSA_62",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20241229_071500_62.fit.gz",
+      "baseline_file": "Australia-ASSA_20241229_063000_62.fit.gz",
+      "n_valid_channels": 158,
+      "peak_snr_sigma": -7.06,
+      "peak_utc": "2024-12-29T07:15:00Z",
+      "offset_from_flare_hint_min": -3.0
+    }
+  ]
+}

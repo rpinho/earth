@@ -1,0 +1,99 @@
+{
+  "storm_id": "2024_10_g4",
+  "flare_hint_utc": "2024-10-09T01:56:00Z",
+  "burst_slot_utc": "2024-10-09T01:45:00Z",
+  "baseline_slot_utc": "2024-10-09T01:00:00Z",
+  "stations_evaluated": 9,
+  "detections": [
+    {
+      "station_key": "Australia-ASSA_62",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20241009_014500_62.fit.gz",
+      "baseline_file": "Australia-ASSA_20241009_010000_62.fit.gz",
+      "n_valid_channels": 182,
+      "peak_snr_sigma": 298.53,
+      "peak_utc": "2024-10-09T01:45:33Z",
+      "offset_from_flare_hint_min": -10.45
+    },
+    {
+      "station_key": "Australia-ASSA_56",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20241009_014500_56.fit.gz",
+      "baseline_file": "Australia-ASSA_20241009_010000_56.fit.gz",
+      "n_valid_channels": 236,
+      "peak_snr_sigma": 57.41,
+      "peak_utc": "2024-10-09T01:56:51Z",
+      "offset_from_flare_hint_min": 0.86
+    },
+    {
+      "station_key": "ALASKA-HAARP_63",
+      "instrument": "ALASKA-HAARP",
+      "burst_file": "ALASKA-HAARP_20241009_014500_63.fit.gz",
+      "baseline_file": "ALASKA-HAARP_20241009_010000_63.fit.gz",
+      "n_valid_channels": 112,
+      "peak_snr_sigma": 53.15,
+      "peak_utc": "2024-10-09T01:47:25Z",
+      "offset_from_flare_hint_min": -8.58
+    },
+    {
+      "station_key": "Malaysia-Banting_01",
+      "instrument": "Malaysia-Banting",
+      "burst_file": "Malaysia-Banting_20241009_014500_01.fit.gz",
+      "baseline_file": "Malaysia-Banting_20241009_010000_01.fit.gz",
+      "n_valid_channels": 141,
+      "peak_snr_sigma": 33.59,
+      "peak_utc": "2024-10-09T01:56:51Z",
+      "offset_from_flare_hint_min": 0.86
+    },
+    {
+      "station_key": "Australia-ASSA_57",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20241009_014500_57.fit.gz",
+      "baseline_file": "Australia-ASSA_20241009_010000_57.fit.gz",
+      "n_valid_channels": 107,
+      "peak_snr_sigma": 32.63,
+      "peak_utc": "2024-10-09T01:50:28Z",
+      "offset_from_flare_hint_min": -5.53
+    },
+    {
+      "station_key": "ALASKA-ANCHORAGE_01",
+      "instrument": "ALASKA-ANCHORAGE",
+      "burst_file": "ALASKA-ANCHORAGE_20241009_014500_01.fit.gz",
+      "baseline_file": "ALASKA-ANCHORAGE_20241009_010000_01.fit.gz",
+      "n_valid_channels": 107,
+      "peak_snr_sigma": 30.43,
+      "peak_utc": "2024-10-09T01:47:27Z",
+      "offset_from_flare_hint_min": -8.54
+    },
+    {
+      "station_key": "KASI_59",
+      "instrument": "KASI",
+      "burst_file": "KASI_20241009_014500_59.fit.gz",
+      "baseline_file": "KASI_20241009_010000_59.fit.gz",
+      "n_valid_channels": 68,
+      "peak_snr_sigma": 28.27,
+      "peak_utc": "2024-10-09T01:56:01Z",
+      "offset_from_flare_hint_min": 0.03
+    },
+    {
+      "station_key": "INDIA-UDAIPUR_02",
+      "instrument": "INDIA-UDAIPUR",
+      "burst_file": "INDIA-UDAIPUR_20241009_014500_02.fit.gz",
+      "baseline_file": "INDIA-UDAIPUR_20241009_010000_02.fit.gz",
+      "n_valid_channels": 117,
+      "peak_snr_sigma": 5.67,
+      "peak_utc": "2024-10-09T01:54:16Z",
+      "offset_from_flare_hint_min": -1.72
+    },
+    {
+      "station_key": "INDIA-UDAIPUR_03",
+      "instrument": "INDIA-UDAIPUR",
+      "burst_file": "INDIA-UDAIPUR_20241009_014500_03.fit.gz",
+      "baseline_file": "INDIA-UDAIPUR_20241009_010000_03.fit.gz",
+      "n_valid_channels": 193,
+      "peak_snr_sigma": 3.0,
+      "peak_utc": "2024-10-09T01:47:16Z",
+      "offset_from_flare_hint_min": -8.73
+    }
+  ]
+}

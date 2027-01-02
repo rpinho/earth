@@ -1,0 +1,109 @@
+{
+  "storm_id": "2024_03_g4",
+  "flare_hint_utc": "2024-03-23T01:33:00Z",
+  "burst_slot_utc": "2024-03-23T01:30:00Z",
+  "baseline_slot_utc": "2024-03-23T00:45:00Z",
+  "stations_evaluated": 10,
+  "detections": [
+    {
+      "station_key": "ALASKA-ANCHORAGE_01",
+      "instrument": "ALASKA-ANCHORAGE",
+      "burst_file": "ALASKA-ANCHORAGE_20240323_013000_01.fit.gz",
+      "baseline_file": "ALASKA-ANCHORAGE_20240323_004500_01.fit.gz",
+      "n_valid_channels": 115,
+      "peak_snr_sigma": 11.65,
+      "peak_utc": "2024-03-23T01:44:41Z",
+      "offset_from_flare_hint_min": 11.68
+    },
+    {
+      "station_key": "Australia-ASSA_62",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20240323_013000_62.fit.gz",
+      "baseline_file": "Australia-ASSA_20240323_004500_62.fit.gz",
+      "n_valid_channels": 151,
+      "peak_snr_sigma": 11.26,
+      "peak_utc": "2024-03-23T01:33:05Z",
+      "offset_from_flare_hint_min": 0.08
+    },
+    {
+      "station_key": "Australia-ASSA_63",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20240323_013000_63.fit.gz",
+      "baseline_file": "Australia-ASSA_20240323_004500_63.fit.gz",
+      "n_valid_channels": 165,
+      "peak_snr_sigma": 10.81,
+      "peak_utc": "2024-03-23T01:33:05Z",
+      "offset_from_flare_hint_min": 0.08
+    },
+    {
+      "station_key": "Malaysia-Banting_01",
+      "instrument": "Malaysia-Banting",
+      "burst_file": "Malaysia-Banting_20240323_013000_01.fit.gz",
+      "baseline_file": "Malaysia-Banting_20240323_004500_01.fit.gz",
+      "n_valid_channels": 134,
+      "peak_snr_sigma": 7.07,
+      "peak_utc": "2024-03-23T01:44:29Z",
+      "offset_from_flare_hint_min": 11.49
+    },
+    {
+      "station_key": "Australia-ASSA_56",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20240323_013000_56.fit.gz",
+      "baseline_file": "Australia-ASSA_20240323_004500_56.fit.gz",
+      "n_valid_channels": 395,
+      "peak_snr_sigma": 4.65,
+      "peak_utc": "2024-03-23T01:44:29Z",
+      "offset_from_flare_hint_min": 11.48
+    },
+    {
+      "station_key": "Finland-Kempele_01",
+      "instrument": "Finland-Kempele",
+      "burst_file": "Finland-Kempele_20240323_013000_01.fit.gz",
+      "baseline_file": "Finland-Kempele_20240323_004500_01.fit.gz",
+      "n_valid_channels": 87,
+      "peak_snr_sigma": 3.09,
+      "peak_utc": "2024-03-23T01:38:44Z",
+      "offset_from_flare_hint_min": 5.74
+    },
+    {
+      "station_key": "MONGOLIA-UB_01",
+      "instrument": "MONGOLIA-UB",
+      "burst_file": "MONGOLIA-UB_20240323_013000_01.fit.gz",
+      "baseline_file": "MONGOLIA-UB_20240323_004500_01.fit.gz",
+      "n_valid_channels": 150,
+      "peak_snr_sigma": 2.05,
+      "peak_utc": "2024-03-23T01:43:58Z",
+      "offset_from_flare_hint_min": 10.97
+    },
+    {
+      "station_key": "Australia-ASSA_57",
+      "instrument": "Australia-ASSA",
+      "burst_file": "Australia-ASSA_20240323_013000_57.fit.gz",
+      "baseline_file": "Australia-ASSA_20240323_004500_57.fit.gz",
+      "n_valid_channels": 96,
+      "peak_snr_sigma": 1.77,
+      "peak_utc": "2024-03-23T01:44:29Z",
+      "offset_from_flare_hint_min": 11.49
+    },
+    {
+      "station_key": "KASI_59",
+      "instrument": "KASI",
+      "burst_file": "KASI_20240323_013000_59.fit.gz",
+      "baseline_file": "KASI_20240323_004500_59.fit.gz",
+      "n_valid_channels": 67,
+      "peak_snr_sigma": 1.67,
+      "peak_utc": "2024-03-23T01:44:24Z",
+      "offset_from_flare_hint_min": 11.4
+    },
+    {
+      "station_key": "GREENLAND_62",
+      "instrument": "GREENLAND",
+      "burst_file": "GREENLAND_20240323_013028_62.fit.gz",
+      "baseline_file": "GREENLAND_20240323_004528_62.fit.gz",
+      "n_valid_channels": 200,
+      "peak_snr_sigma": -0.15,
+      "peak_utc": "2024-03-23T01:30:30Z",
+      "offset_from_flare_hint_min": -2.5
+    }
+  ]
+}

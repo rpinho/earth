@@ -1,0 +1,188 @@
+{
+  "storms": [
+    {
+      "id": "2024_03_g4",
+      "name": "March 2024 G4 Storm",
+      "season": "Vernal Equinox",
+      "start": "2024-03-22T00:00:00Z",
+      "end": "2024-03-26T23:59:00Z",
+      "quiet_satnogs_start": "2024-03-22T14:00:00Z",
+      "storm_satnogs_start": "2024-03-24T14:00:00Z",
+      "flare_hint_utc": "2024-03-23T01:33:00Z"
+    },
+    {
+      "id": "2024_05_g5",
+      "name": "May 2024 G5 Gannon Superstorm",
+      "season": "NH Summer Approach",
+      "start": "2024-05-08T00:00:00Z",
+      "end": "2024-05-13T23:59:00Z",
+      "quiet_satnogs_start": "2024-05-08T17:00:00Z",
+      "storm_satnogs_start": "2024-05-10T17:00:00Z",
+      "flare_hint_utc": "2024-05-10T06:54:00Z"
+    },
+    {
+      "id": "2024_10_g4",
+      "name": "October 2024 G4 Severe Storm",
+      "season": "Autumnal Equinox",
+      "start": "2024-10-08T00:00:00Z",
+      "end": "2024-10-13T23:59:00Z",
+      "quiet_satnogs_start": "2024-10-08T15:00:00Z",
+      "storm_satnogs_start": "2024-10-10T15:00:00Z",
+      "flare_hint_utc": "2024-10-09T01:56:00Z"
+    },
+    {
+      "id": "2025_01_g4",
+      "name": "New Year 2025 G4 Storm",
+      "season": "SH Summer Solstice",
+      "start": "2024-12-29T00:00:00Z",
+      "end": "2025-01-03T23:59:00Z",
+      "quiet_satnogs_start": "2024-12-29T16:00:00Z",
+      "storm_satnogs_start": "2024-12-31T16:00:00Z",
+      "flare_hint_utc": "2024-12-29T07:18:00Z"
+    }
+  ],
+  "intermagnet_stations": [
+    {
+      "code": "hrn",
+      "name": "Hornsund",
+      "lat": 77.0,
+      "lon": 15.55,
+      "band": "high_north",
+      "hemi": "N"
+    },
+    {
+      "code": "abk",
+      "name": "Abisko",
+      "lat": 68.36,
+      "lon": 18.82,
+      "band": "high_north",
+      "hemi": "N"
+    },
+    {
+      "code": "clf",
+      "name": "Chambon-la-Foret",
+      "lat": 48.02,
+      "lon": 2.26,
+      "band": "mid_north",
+      "hemi": "N"
+    },
+    {
+      "code": "ott",
+      "name": "Ottawa",
+      "lat": 45.4,
+      "lon": -75.55,
+      "band": "mid_north",
+      "hemi": "N"
+    },
+    {
+      "code": "frd",
+      "name": "Fredericksburg",
+      "lat": 38.2,
+      "lon": -77.37,
+      "band": "mid_north",
+      "hemi": "N"
+    },
+    {
+      "code": "hon",
+      "name": "Honolulu",
+      "lat": 21.32,
+      "lon": -158.0,
+      "band": "equatorial",
+      "hemi": "N"
+    },
+    {
+      "code": "gua",
+      "name": "Guam",
+      "lat": 13.59,
+      "lon": 144.87,
+      "band": "equatorial",
+      "hemi": "N"
+    },
+    {
+      "code": "her",
+      "name": "Hermanus",
+      "lat": -34.43,
+      "lon": 19.23,
+      "band": "mid_south",
+      "hemi": "S"
+    },
+    {
+      "code": "cnb",
+      "name": "Canberra",
+      "lat": -35.32,
+      "lon": 149.36,
+      "band": "mid_south",
+      "hemi": "S"
+    },
+    {
+      "code": "eyr",
+      "name": "Eyrewell",
+      "lat": -43.47,
+      "lon": 172.39,
+      "band": "mid_south",
+      "hemi": "S"
+    },
+    {
+      "code": "drv",
+      "name": "Dumont dUrville",
+      "lat": -66.67,
+      "lon": 140.01,
+      "band": "high_south",
+      "hemi": "S"
+    },
+    {
+      "code": "maw",
+      "name": "Mawson",
+      "lat": -67.6,
+      "lon": 62.88,
+      "band": "high_south",
+      "hemi": "S"
+    },
+    {
+      "code": "sba",
+      "name": "Scott Base",
+      "lat": -77.85,
+      "lon": 166.78,
+      "band": "high_south",
+      "hemi": "S"
+    }
+  ],
+  "nmdb_stations": [
+    {
+      "code": "SOPO",
+      "name": "South Pole",
+      "rc_gv": 0.1,
+      "lat": -90.0
+    },
+    {
+      "code": "OULU",
+      "name": "Oulu",
+      "rc_gv": 0.81,
+      "lat": 65.05
+    },
+    {
+      "code": "KERG",
+      "name": "Kerguelen",
+      "rc_gv": 1.14,
+      "lat": -49.35
+    },
+    {
+      "code": "NEWK",
+      "name": "Newark",
+      "rc_gv": 2.4,
+      "lat": 39.68
+    },
+    {
+      "code": "JUNG",
+      "name": "Jungfraujoch",
+      "rc_gv": 4.49,
+      "lat": 46.55
+    },
+    {
+      "code": "MXCO",
+      "name": "Mexico City",
+      "rc_gv": 8.28,
+      "lat": 19.33
+    }
+  ]
+}
